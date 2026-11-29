@@ -286,7 +286,45 @@
           "closes": "20:00"
         }
       ]
-    }
+    },
+    "metros": [
+      {
+        "city": "Delhi",
+        "slug": "delhi"
+      },
+      {
+        "city": "Gurugram",
+        "slug": "gurugram"
+      },
+      {
+        "city": "Noida",
+        "slug": "noida"
+      },
+      {
+        "city": "Bengaluru",
+        "slug": "bengaluru"
+      },
+      {
+        "city": "Hyderabad",
+        "slug": "hyderabad"
+      },
+      {
+        "city": "Chennai",
+        "slug": "chennai"
+      },
+      {
+        "city": "Pune",
+        "slug": "pune"
+      },
+      {
+        "city": "Kolkata",
+        "slug": "kolkata"
+      },
+      {
+        "city": "Ahmedabad",
+        "slug": "ahmedabad"
+      }
+    ]
   },
   "pages": {
     "/": {
@@ -1276,6 +1314,1033 @@
       "h1": "Contact GrowWWW",
       "intro": "Call or WhatsApp +91 84540 75281, email support@growwww.in, or send the form - we reply within 24–48 hours.",
       "priority": 0.8
+    },
+    "/software-development-company-delhi": {
+      "title": "Software Development Company in Delhi | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Delhi businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Delhi, software company in Delhi, custom software development Delhi, app development company Delhi, mobile app developers Delhi, CRM software Delhi, ERP software Delhi, web application development Delhi",
+      "h1": "Software development company for Delhi businesses",
+      "intro": "From Nehru Place IT firms to Okhla manufacturers and Connaught Place consultancies, we build the apps, CRMs and internal tools Delhi businesses run on - planned with you over video calls and shipped in fixed-price stages.",
+      "city": "Delhi",
+      "remote": true,
+      "areas": [
+        "Connaught Place",
+        "Nehru Place",
+        "Okhla",
+        "Saket",
+        "Janakpuri",
+        "Dwarka",
+        "Rohini",
+        "Laxmi Nagar"
+      ],
+      "industries": [
+        "Traders and distributors in Chandni Chowk and Karol Bagh moving off registers and Excel",
+        "Consultancies and CA firms that need client portals and document tracking",
+        "Coaching institutes that need student, fee and attendance apps",
+        "Manufacturers in Okhla and Mayapuri tracking orders, stock and dispatch",
+        "Startups building their first Android/iOS app or SaaS"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Delhi companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Delhi and across Delhi NCR."
+        },
+        {
+          "q": "You don't have an office in Delhi. How do we work together?",
+          "a": "We work with Delhi clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-delhi": {
+      "title": "Algo Trading Software Developer in Delhi | GrowWWW",
+      "description": "Algo trading software developer for Delhi traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Delhi, algo trading developer in Delhi, algorithmic trading software Delhi, trading bot developer Delhi, Zerodha API developer Delhi, TradingView automation Delhi, options trading bot Delhi, Python trading bot Delhi",
+      "h1": "Algo trading software developer for Delhi traders",
+      "intro": "For Delhi traders, we turn your strategy into a bot that trades through your broker's official API - backtested first, with risk limits, TradingView alert automation and Telegram updates on every order.",
+      "city": "Delhi",
+      "remote": true,
+      "areas": [
+        "Connaught Place",
+        "Nehru Place",
+        "Okhla",
+        "Saket",
+        "Janakpuri",
+        "Dwarka",
+        "Rohini",
+        "Laxmi Nagar"
+      ],
+      "industries": [
+        "Full-time options and futures traders",
+        "Prop desks and small trading teams",
+        "Analysts who want their own signals automated",
+        "Traders moving from manual execution to Python",
+        "Crypto traders using exchange APIs"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Delhi?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Delhi. How do we work together?",
+          "a": "We work with Delhi clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-gurugram": {
+      "title": "Software Development Company in Gurugram | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Gurugram businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Gurugram, software company in Gurugram, custom software development Gurugram, app development company Gurugram, mobile app developers Gurugram, CRM software Gurugram, ERP software Gurugram, web application development Gurugram",
+      "h1": "Software development company for Gurugram businesses",
+      "intro": "Gurugram's corporates, startups and service firms come to us for custom web apps, mobile apps and integrations - built around your workflow, connected to the tools you already use, and maintained after launch.",
+      "city": "Gurugram",
+      "remote": true,
+      "areas": [
+        "Cyber City",
+        "Udyog Vihar",
+        "Golf Course Road",
+        "Sohna Road",
+        "MG Road",
+        "Sector 44",
+        "Manesar"
+      ],
+      "industries": [
+        "Startups in Cyber City and Udyog Vihar building an MVP",
+        "Corporate teams that need internal dashboards and approval workflows",
+        "Real estate firms tracking leads, site visits and bookings",
+        "Logistics and supply firms around Manesar tracking shipments",
+        "HR, staffing and training companies that need portals"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Gurugram companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Gurugram and across Haryana."
+        },
+        {
+          "q": "You don't have an office in Gurugram. How do we work together?",
+          "a": "We work with Gurugram clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-gurugram": {
+      "title": "Algo Trading Software Developer in Gurugram | GrowWWW",
+      "description": "Algo trading software developer for Gurugram traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Gurugram, algo trading developer in Gurugram, algorithmic trading software Gurugram, trading bot developer Gurugram, Zerodha API developer Gurugram, TradingView automation Gurugram, options trading bot Gurugram, Python trading bot Gurugram",
+      "h1": "Algo trading software developer for Gurugram traders",
+      "intro": "Gurugram professionals who trade alongside a full-time job use our bots to execute their rules automatically - on Zerodha, Upstox, Angel One, Dhan and other broker APIs, with backtesting and a kill switch.",
+      "city": "Gurugram",
+      "remote": true,
+      "areas": [
+        "Cyber City",
+        "Udyog Vihar",
+        "Golf Course Road",
+        "Sohna Road",
+        "MG Road",
+        "Sector 44",
+        "Manesar"
+      ],
+      "industries": [
+        "Working professionals who can't watch the screen all day",
+        "Options sellers who need precise entry and exit timing",
+        "Small funds and family offices",
+        "Traders automating TradingView strategies",
+        "Crypto and forex traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Gurugram?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Gurugram. How do we work together?",
+          "a": "We work with Gurugram clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-noida": {
+      "title": "Software Development Company in Noida | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Noida businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Noida, software company in Noida, custom software development Noida, app development company Noida, mobile app developers Noida, CRM software Noida, ERP software Noida, web application development Noida",
+      "h1": "Software development company for Noida businesses",
+      "intro": "Noida businesses use us for mobile apps, custom software and CRMs without hiring an in-house team - from first sketch to Play Store launch, with a fixed scope and quote.",
+      "city": "Noida",
+      "remote": true,
+      "areas": [
+        "Sector 62",
+        "Sector 18",
+        "Sector 63",
+        "Greater Noida",
+        "Noida Extension",
+        "Sector 125"
+      ],
+      "industries": [
+        "IT and ITES firms that need extra development capacity",
+        "Manufacturers in the industrial sectors tracking production and stock",
+        "Schools and coaching centres that need apps and fee systems",
+        "Healthcare clinics that need booking and patient records",
+        "D2C brands that need order and delivery tools"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Noida companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Noida and across Uttar Pradesh."
+        },
+        {
+          "q": "You don't have an office in Noida. How do we work together?",
+          "a": "We work with Noida clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-noida": {
+      "title": "Algo Trading Software Developer in Noida | GrowWWW",
+      "description": "Algo trading software developer for Noida traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Noida, algo trading developer in Noida, algorithmic trading software Noida, trading bot developer Noida, Zerodha API developer Noida, TradingView automation Noida, options trading bot Noida, Python trading bot Noida",
+      "h1": "Algo trading software developer for Noida traders",
+      "intro": "We build algo trading software for Noida traders - your rules coded in Python, backtested on past data, connected to your broker's API and running 24x7 on a cloud server.",
+      "city": "Noida",
+      "remote": true,
+      "areas": [
+        "Sector 62",
+        "Sector 18",
+        "Sector 63",
+        "Greater Noida",
+        "Noida Extension",
+        "Sector 125"
+      ],
+      "industries": [
+        "Intraday and positional traders",
+        "Options traders running multi-leg strategies",
+        "Traders automating TradingView alerts",
+        "Small trading teams",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Noida?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Noida. How do we work together?",
+          "a": "We work with Noida clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-bengaluru": {
+      "title": "Software Development Company in Bengaluru | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Bengaluru businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Bengaluru, software company in Bengaluru, custom software development Bengaluru, app development company Bengaluru, mobile app developers Bengaluru, CRM software Bengaluru, ERP software Bengaluru, web application development Bengaluru",
+      "h1": "Software development company for Bengaluru businesses",
+      "intro": "Bengaluru founders and growing companies hire us to ship MVPs, mobile apps and internal tools fast - a small senior team, weekly demos and code you own.",
+      "city": "Bengaluru",
+      "remote": true,
+      "areas": [
+        "Koramangala",
+        "Indiranagar",
+        "HSR Layout",
+        "Whitefield",
+        "Electronic City",
+        "Marathahalli",
+        "Jayanagar",
+        "Hebbal"
+      ],
+      "industries": [
+        "Startups in Koramangala and HSR Layout building an MVP or SaaS",
+        "Growing companies that need internal tools their engineers have no time for",
+        "Restaurants, cafes and cloud kitchens that need ordering apps",
+        "Real estate and co-working operators tracking bookings",
+        "Agencies that need a white-label development partner"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Bengaluru companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Bengaluru and across Karnataka."
+        },
+        {
+          "q": "You don't have an office in Bengaluru. How do we work together?",
+          "a": "We work with Bengaluru clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-bengaluru": {
+      "title": "Algo Trading Software Developer in Bengaluru | GrowWWW",
+      "description": "Algo trading software developer for Bengaluru traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Bengaluru, algo trading developer in Bengaluru, algorithmic trading software Bengaluru, trading bot developer Bengaluru, Zerodha API developer Bengaluru, TradingView automation Bengaluru, options trading bot Bengaluru, Python trading bot Bengaluru",
+      "h1": "Algo trading software developer for Bengaluru traders",
+      "intro": "Bengaluru's tech-savvy traders use us to turn strategies into production-grade bots - clean Python, backtesting, broker API integration, risk controls and monitoring on a VPS.",
+      "city": "Bengaluru",
+      "remote": true,
+      "areas": [
+        "Koramangala",
+        "Indiranagar",
+        "HSR Layout",
+        "Whitefield",
+        "Electronic City",
+        "Marathahalli",
+        "Jayanagar",
+        "Hebbal"
+      ],
+      "industries": [
+        "Engineers who trade and want a robust, monitored setup",
+        "Options and futures traders",
+        "Quant hobbyists moving from notebooks to live trading",
+        "Small funds and prop desks",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Bengaluru?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Bengaluru. How do we work together?",
+          "a": "We work with Bengaluru clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-hyderabad": {
+      "title": "Software Development Company in Hyderabad | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Hyderabad businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Hyderabad, software company in Hyderabad, custom software development Hyderabad, app development company Hyderabad, mobile app developers Hyderabad, CRM software Hyderabad, ERP software Hyderabad, web application development Hyderabad",
+      "h1": "Software development company for Hyderabad businesses",
+      "intro": "Hyderabad businesses work with us on custom software, mobile apps and CRMs - from HITEC City startups to pharma suppliers and real estate firms that need their processes in one system.",
+      "city": "Hyderabad",
+      "remote": true,
+      "areas": [
+        "HITEC City",
+        "Gachibowli",
+        "Madhapur",
+        "Kondapur",
+        "Banjara Hills",
+        "Begumpet",
+        "Secunderabad",
+        "Kukatpally"
+      ],
+      "industries": [
+        "Startups in HITEC City and Gachibowli",
+        "Pharma and healthcare suppliers tracking orders and compliance documents",
+        "Real estate developers managing leads and bookings",
+        "Educational institutes that need student and fee apps",
+        "Retail and wholesale businesses that need billing and stock software"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Hyderabad companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Hyderabad and across Telangana."
+        },
+        {
+          "q": "You don't have an office in Hyderabad. How do we work together?",
+          "a": "We work with Hyderabad clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-hyderabad": {
+      "title": "Algo Trading Software Developer in Hyderabad | GrowWWW",
+      "description": "Algo trading software developer for Hyderabad traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Hyderabad, algo trading developer in Hyderabad, algorithmic trading software Hyderabad, trading bot developer Hyderabad, Zerodha API developer Hyderabad, TradingView automation Hyderabad, options trading bot Hyderabad, Python trading bot Hyderabad",
+      "h1": "Algo trading software developer for Hyderabad traders",
+      "intro": "For Hyderabad traders we build trading bots on official broker APIs - strategy coded and backtested, TradingView alerts automated, and every order reported on Telegram.",
+      "city": "Hyderabad",
+      "remote": true,
+      "areas": [
+        "HITEC City",
+        "Gachibowli",
+        "Madhapur",
+        "Kondapur",
+        "Banjara Hills",
+        "Begumpet",
+        "Secunderabad",
+        "Kukatpally"
+      ],
+      "industries": [
+        "Full-time and part-time F&O traders",
+        "IT professionals who trade on the side",
+        "Small trading teams",
+        "Traders automating chart indicators",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Hyderabad?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Hyderabad. How do we work together?",
+          "a": "We work with Hyderabad clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-chennai": {
+      "title": "Software Development Company in Chennai | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Chennai businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Chennai, software company in Chennai, custom software development Chennai, app development company Chennai, mobile app developers Chennai, CRM software Chennai, ERP software Chennai, web application development Chennai",
+      "h1": "Software development company for Chennai businesses",
+      "intro": "Chennai manufacturers, exporters and service companies use our custom software and apps to replace paperwork and spreadsheets - built to fit your process, connected to Tally and your other tools.",
+      "city": "Chennai",
+      "remote": true,
+      "areas": [
+        "OMR",
+        "Guindy",
+        "T. Nagar",
+        "Anna Nagar",
+        "Velachery",
+        "Ambattur",
+        "Adyar",
+        "Porur"
+      ],
+      "industries": [
+        "Manufacturers and auto-component suppliers tracking orders and production",
+        "Exporters that need shipment and document tracking",
+        "Hospitals and clinics that need booking and records",
+        "Startups along OMR building apps and SaaS",
+        "Retail chains that need billing and stock tools"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Chennai companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Chennai and across Tamil Nadu."
+        },
+        {
+          "q": "You don't have an office in Chennai. How do we work together?",
+          "a": "We work with Chennai clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-chennai": {
+      "title": "Algo Trading Software Developer in Chennai | GrowWWW",
+      "description": "Algo trading software developer for Chennai traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Chennai, algo trading developer in Chennai, algorithmic trading software Chennai, trading bot developer Chennai, Zerodha API developer Chennai, TradingView automation Chennai, options trading bot Chennai, Python trading bot Chennai",
+      "h1": "Algo trading software developer for Chennai traders",
+      "intro": "Chennai traders use our algo trading development to automate disciplined strategies - backtested, connected to your broker, with stop-losses, daily loss limits and a kill switch built in.",
+      "city": "Chennai",
+      "remote": true,
+      "areas": [
+        "OMR",
+        "Guindy",
+        "T. Nagar",
+        "Anna Nagar",
+        "Velachery",
+        "Ambattur",
+        "Adyar",
+        "Porur"
+      ],
+      "industries": [
+        "Options and futures traders",
+        "Long-term investors automating rebalancing rules",
+        "Traders automating TradingView alerts",
+        "Small trading teams",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Chennai?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Chennai. How do we work together?",
+          "a": "We work with Chennai clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-pune": {
+      "title": "Software Development Company in Pune | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Pune businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Pune, software company in Pune, custom software development Pune, app development company Pune, mobile app developers Pune, CRM software Pune, ERP software Pune, web application development Pune",
+      "h1": "Software development company for Pune businesses",
+      "intro": "Pune is next door to our Mumbai and Navi Mumbai teams. We build custom software, mobile apps and CRMs for Pune startups, manufacturers and educational institutes - with in-person meetings possible when needed.",
+      "city": "Pune",
+      "remote": true,
+      "areas": [
+        "Hinjewadi",
+        "Kharadi",
+        "Baner",
+        "Viman Nagar",
+        "Magarpatta",
+        "Kothrud",
+        "Wakad",
+        "Pimpri-Chinchwad"
+      ],
+      "industries": [
+        "Startups in Baner, Kharadi and Hinjewadi",
+        "Manufacturers in Pimpri-Chinchwad and Chakan tracking production and dispatch",
+        "Colleges and coaching institutes that need student apps",
+        "Real estate developers managing bookings",
+        "Restaurants and retail brands that need ordering and billing apps"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Pune companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Pune and across Maharashtra."
+        },
+        {
+          "q": "You don't have an office in Pune. How do we work together?",
+          "a": "We work with Pune clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-pune": {
+      "title": "Algo Trading Software Developer in Pune | GrowWWW",
+      "description": "Algo trading software developer for Pune traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Pune, algo trading developer in Pune, algorithmic trading software Pune, trading bot developer Pune, Zerodha API developer Pune, TradingView automation Pune, options trading bot Pune, Python trading bot Pune",
+      "h1": "Algo trading software developer for Pune traders",
+      "intro": "Pune traders get trading bots built on their broker's official API - Zerodha, Upstox, Angel One, Dhan, Fyers - with backtesting, paper trading and Telegram alerts, from a team just a few hours away.",
+      "city": "Pune",
+      "remote": true,
+      "areas": [
+        "Hinjewadi",
+        "Kharadi",
+        "Baner",
+        "Viman Nagar",
+        "Magarpatta",
+        "Kothrud",
+        "Wakad",
+        "Pimpri-Chinchwad"
+      ],
+      "industries": [
+        "Options and futures traders",
+        "IT professionals who trade on the side",
+        "Prop desks and small funds",
+        "Traders moving from Excel to code",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Pune?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Pune. How do we work together?",
+          "a": "We work with Pune clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-kolkata": {
+      "title": "Software Development Company in Kolkata | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Kolkata businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Kolkata, software company in Kolkata, custom software development Kolkata, app development company Kolkata, mobile app developers Kolkata, CRM software Kolkata, ERP software Kolkata, web application development Kolkata",
+      "h1": "Software development company for Kolkata businesses",
+      "intro": "Kolkata trading houses, manufacturers and service firms use us to move from registers and Excel to proper software - billing, stock, CRM and mobile apps built around how you already work.",
+      "city": "Kolkata",
+      "remote": true,
+      "areas": [
+        "Salt Lake Sector V",
+        "New Town",
+        "Park Street",
+        "Ballygunge",
+        "Howrah",
+        "Dalhousie",
+        "Rajarhat"
+      ],
+      "industries": [
+        "Trading and distribution businesses moving off registers",
+        "Tea, jute and manufacturing firms tracking orders and stock",
+        "Startups in Salt Lake Sector V and New Town",
+        "Schools and coaching centres",
+        "Healthcare clinics and diagnostic centres"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Kolkata companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Kolkata and across West Bengal."
+        },
+        {
+          "q": "You don't have an office in Kolkata. How do we work together?",
+          "a": "We work with Kolkata clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-kolkata": {
+      "title": "Algo Trading Software Developer in Kolkata | GrowWWW",
+      "description": "Algo trading software developer for Kolkata traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Kolkata, algo trading developer in Kolkata, algorithmic trading software Kolkata, trading bot developer Kolkata, Zerodha API developer Kolkata, TradingView automation Kolkata, options trading bot Kolkata, Python trading bot Kolkata",
+      "h1": "Algo trading software developer for Kolkata traders",
+      "intro": "Kolkata has a long trading tradition - we help traders automate it. Your strategy becomes a bot on your broker's API, backtested first, with risk limits and Telegram alerts.",
+      "city": "Kolkata",
+      "remote": true,
+      "areas": [
+        "Salt Lake Sector V",
+        "New Town",
+        "Park Street",
+        "Ballygunge",
+        "Howrah",
+        "Dalhousie",
+        "Rajarhat"
+      ],
+      "industries": [
+        "Experienced traders automating proven setups",
+        "Options and futures traders",
+        "Family trading businesses",
+        "Traders automating TradingView alerts",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Kolkata?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Kolkata. How do we work together?",
+          "a": "We work with Kolkata clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/software-development-company-ahmedabad": {
+      "title": "Software Development Company in Ahmedabad | GrowWWW",
+      "description": "Custom software, mobile app and CRM development for Ahmedabad businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
+      "keywords": "software development company in Ahmedabad, software company in Ahmedabad, custom software development Ahmedabad, app development company Ahmedabad, mobile app developers Ahmedabad, CRM software Ahmedabad, ERP software Ahmedabad, web application development Ahmedabad",
+      "h1": "Software development company for Ahmedabad businesses",
+      "intro": "Ahmedabad's manufacturers, traders and exporters work with us on ERP-style software, CRMs and mobile apps - practical tools for orders, stock, dispatch and payments, with a fixed quote.",
+      "city": "Ahmedabad",
+      "remote": true,
+      "areas": [
+        "SG Highway",
+        "Prahlad Nagar",
+        "Satellite",
+        "Navrangpura",
+        "Bodakdev",
+        "Vastrapur",
+        "Gandhinagar",
+        "GIFT City"
+      ],
+      "industries": [
+        "Textile, chemical and engineering manufacturers",
+        "Traders and distributors that need billing and stock software",
+        "Exporters tracking shipments and documents",
+        "Diamond and jewellery businesses",
+        "Startups building apps and SaaS"
+      ],
+      "service": "Custom Software & App Development",
+      "serviceBase": "/services/software-solutions",
+      "formService": "Custom software / CRM",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Custom web applications, dashboards and customer portals",
+        "CRM, ERP, inventory and billing software built around your process",
+        "Admin panels so your team can update content without a developer",
+        "API integrations with payment gateways, WhatsApp, Tally, Google Sheets and more",
+        "Play Store and App Store publishing, analytics and crash reporting",
+        "Maintenance, updates and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build custom software and apps for Ahmedabad companies?",
+          "a": "Yes. We build web apps, CRMs, ERPs, client portals and Android/iOS apps for businesses in Ahmedabad and across Gujarat."
+        },
+        {
+          "q": "You don't have an office in Ahmedabad. How do we work together?",
+          "a": "We work with Ahmedabad clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Can you connect new software to the tools we already use?",
+          "a": "Usually, yes - Tally, Zoho, Google Sheets, payment gateways, WhatsApp and most tools with an API can be connected so data isn't typed twice."
+        },
+        {
+          "q": "How do you price software projects?",
+          "a": "After a free consultation we send a written scope with features, timeline and a fixed quote or monthly plan - no hidden charges."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-ahmedabad": {
+      "title": "Algo Trading Software Developer in Ahmedabad | GrowWWW",
+      "description": "Algo trading software developer for Ahmedabad traders - custom trading bots on Zerodha, Upstox, Angel One and Dhan APIs, TradingView automation and backtesting.",
+      "keywords": "algo trading software developer Ahmedabad, algo trading developer in Ahmedabad, algorithmic trading software Ahmedabad, trading bot developer Ahmedabad, Zerodha API developer Ahmedabad, TradingView automation Ahmedabad, options trading bot Ahmedabad, Python trading bot Ahmedabad",
+      "h1": "Algo trading software developer for Ahmedabad traders",
+      "intro": "Ahmedabad and Gujarat are home to some of India's most active traders. We build their algo trading software - strategies coded and backtested, broker API integration, options strategies and 24x7 monitoring.",
+      "city": "Ahmedabad",
+      "remote": true,
+      "areas": [
+        "SG Highway",
+        "Prahlad Nagar",
+        "Satellite",
+        "Navrangpura",
+        "Bodakdev",
+        "Vastrapur",
+        "Gandhinagar",
+        "GIFT City"
+      ],
+      "industries": [
+        "Active options and futures traders",
+        "Family trading offices",
+        "Prop desks and small funds",
+        "Traders automating TradingView strategies",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "included": [
+        "Your strategy rules written into a trading bot (Python)",
+        "Backtesting on past data before any real money is used",
+        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
+        "TradingView and Pine Script alerts turned into automatic orders",
+        "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
+        "Paper trading mode to test the bot live without real orders",
+        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
+        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Ahmedabad?",
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, Excel or as a TradingView indicator - and we write, backtest and deploy them on your broker's API."
+        },
+        {
+          "q": "You don't have an office in Ahmedabad. How do we work together?",
+          "a": "We work with Ahmedabad clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
     }
   },
   "faqs": [

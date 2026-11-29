@@ -20,7 +20,7 @@ import NotFound from "./NotFound";
  */
 type CityPage = {
   h1: string; intro: string; city: string; areas: string[]; industries: string[];
-  service?: string; serviceBase?: string; formService?: string; included?: string[]; faqs?: { q: string; a: string }[];
+  service?: string; serviceBase?: string; remote?: boolean; formService?: string; included?: string[]; faqs?: { q: string; a: string }[];
 };
 const PAGES = seo.pages as Record<string, Partial<CityPage>>;
 
@@ -55,7 +55,9 @@ export default function LocationPage() {
   const office = contact.offices.find((o) => o.city === page.city);
   const faqs = isService ? [...(page.faqs || []), { q: "How soon will you respond?", a: "We reply to every enquiry within 24–48 hours. For anything urgent, call or WhatsApp us." }] : cityFaqs(page.city);
   const thisService = services.find((s) => s.href === page.serviceBase);
-  const otherCities = seo.site.offices.filter((o) => o.city !== page.city);
+  // Other cities with a page for the same service (offices first, then metros served remotely)
+  const otherCities = [...seo.site.offices.map((o) => ({ city: o.city, slug: o.slug })), ...(seo.site.metros || []).map((m) => ({ city: m.city, slug: "" }))]
+    .filter((o) => o.city !== page.city);
   const title = page.h1.charAt(0).toUpperCase() + page.h1.slice(1);
 
   return (
@@ -63,7 +65,7 @@ export default function LocationPage() {
       <Seo
         path={pathname}
         schema={[
-          {
+          ...(page.remote ? [] : [{
             "@context": "https://schema.org",
             "@type": "ProfessionalService",
             "@id": `https://www.growwww.in${pathname}#office`,
@@ -76,7 +78,7 @@ export default function LocationPage() {
             address: { "@type": "PostalAddress", streetAddress: office?.address || undefined, addressLocality: page.city, addressRegion: office?.region, addressCountry: "IN" },
             areaServed: [{ "@type": "City", name: page.city }, ...page.areas.map((a) => ({ "@type": "Place", name: `${a}, ${page.city}` }))],
             knowsAbout: isService ? [page.service] : services.map((s) => s.title),
-          },
+          }]),
           ...(isService
             ? [{ "@context": "https://schema.org", "@type": "Service", name: page.service, url: `https://www.growwww.in${pathname}`, provider: { "@id": "https://www.growwww.in/#organization" }, areaServed: { "@type": "City", name: page.city } }]
             : []),
@@ -102,7 +104,7 @@ export default function LocationPage() {
             <a href={telLink(contact.phone)} className={secondaryBtn}>
               <Phone className="h-4 w-4" /> {contact.phone}
             </a>
-            <a href={waLink(contact.whatsapp, `Hi GrowWWW ${page.city}, I'd like to discuss ${isService ? page.service?.toLowerCase() : "a project"}.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+            <a href={waLink(contact.whatsapp, `Hi GrowWWW${page.remote ? "" : ` ${page.city}`}, I'd like to discuss ${isService ? page.service?.toLowerCase() : "a project"}.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
               <MessageCircle className="h-4 w-4" /> WhatsApp
             </a>
           </>
@@ -189,7 +191,7 @@ export default function LocationPage() {
             <h2 className="font-display text-2xl">{isService ? `${page.service} in other cities` : "Our other offices"}</h2>
             <ul className="mt-4 space-y-2 text-sm">
               {otherCities.map((o) => {
-                const url = isService && thisService ? cityServiceUrl(thisService.city, o.city) : o.slug;
+                const url = isService && thisService ? cityServiceUrl(thisService.city, o.city) : o.slug || undefined;
                 return url ? (
                   <li key={o.city}><Link to={url} className="text-muted-foreground hover:text-primary">{isService ? `${page.service} in ${o.city}` : `GrowWWW ${o.city}`}</Link></li>
                 ) : null;

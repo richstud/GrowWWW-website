@@ -180,6 +180,24 @@ export const Footer = () => {
           })}
         </div>
 
+        {/* Other metro cities we serve remotely */}
+        <div className="mt-6 grid gap-4 text-sm leading-relaxed text-muted-foreground sm:grid-cols-2">
+          {([
+            ["Software development in", "software-development-company"],
+            ["Algo trading software in", "algo-trading-software-developer"],
+          ] as const).map(([label, prefix]) => (
+            <p key={prefix}>
+              <span className="font-medium text-foreground">{label} </span>
+              {seo.site.metros.map((m, i) => (
+                <span key={m.slug}>
+                  <Link to={`/${prefix}-${m.slug}`} className="hover:text-primary">{m.city}</Link>
+                  {i < seo.site.metros.length - 1 ? ", " : ""}
+                </span>
+              ))}
+            </p>
+          ))}
+        </div>
+
         <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-border pt-8 text-center text-sm text-muted-foreground md:flex-row md:text-left">
           <p>© {new Date().getFullYear()} GrowWWW. All rights reserved.</p>
           <p>Websites, software, AI automation, algo trading software and digital marketing - for businesses across India.</p>

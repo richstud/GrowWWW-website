@@ -161,7 +161,8 @@ for (const [path, page] of Object.entries(pages)) {
   if (page.city) {
     // City + service pages carry their own FAQs (above); the web design city pages use the general city FAQs.
     const list = page.serviceBase ? [] : cityFaqs(page.city);
-    schemas.push({
+    // Cities without an office ("remote") only get the Service schema above - no local address is claimed.
+    if (!page.remote) schemas.push({
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "@id": `${site.origin}${path}#office`,
