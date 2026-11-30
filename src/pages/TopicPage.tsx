@@ -1,0 +1,181 @@
+import { Link, useLocation } from "react-router-dom";
+import { ArrowRight, ArrowUpRight, MessageCircle } from "lucide-react";
+import { Navbar } from "@/components/Navbar";
+import { Footer } from "@/components/Footer";
+import { Seo } from "@/components/Seo";
+import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
+import { QuoteLink } from "@/components/QuoteLink";
+import { InlineContactForm } from "@/components/InlineContactForm";
+import { Figure, TopicSection, type FigureData, type TopicSectionData } from "@/components/TopicContent";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { useSiteContent, waLink } from "@/lib/content";
+import seo from "@/seo/seo.config.json";
+import NotFound from "./NotFound";
+
+/**
+ * Keyword pages driven by src/seo/seo.config.json (`topic: "platform" | "guide"`):
+ * algo trading platform pages (/algo-trading/...) and guides (/guides/...).
+ * scripts/prerender-seo.mjs writes the same content into the page's HTML for search engines.
+ */
+type Topic = {
+  topic: "platform" | "guide";
+  h1: string; intro: string; description: string; keywords?: string;
+  service?: string; serviceBase?: string; label?: string;
+  published?: string; updated?: string;
+  figure?: FigureData;
+  sections: TopicSectionData[];
+  faqs?: { q: string; a: string }[];
+  related?: string[];
+};
+const PAGES = seo.pages as Record<string, Partial<Topic>>;
+const ORIGIN = seo.site.origin;
+const ORG = { "@id": `${ORIGIN}/#organization` };
+
+const formatDate = (iso?: string) =>
+  iso ? new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }) : "";
+
+export default function TopicPage() {
+  const { pathname } = useLocation();
+  const page = PAGES[pathname] as Topic | undefined;
+  const contact = useSiteContent("contact");
+  if (!page?.topic) return <NotFound />;
+
+  const isGuide = page.topic === "guide";
+  const base = page.serviceBase ? PAGES[page.serviceBase] : undefined;
+  const baseLabel = base?.label || base?.h1 || "Services";
+  const url = ORIGIN + pathname;
+  const related = (page.related || []).filter((r) => PAGES[r]);
+
+  const schema: object[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { name: "Home", item: ORIGIN + "/" },
+        ...(page.serviceBase ? [{ name: baseLabel, item: ORIGIN + page.serviceBase }] : []),
+        { name: page.h1, item: url },
+      ].map((c, i) => ({ "@type": "ListItem", position: i + 1, ...c })),
+    },
+    isGuide
+      ? {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: page.h1,
+          description: page.description,
+          url,
+          mainEntityOfPage: url,
+          image: ORIGIN + (page.figure?.src || seo.site.shareImage),
+          datePublished: page.published,
+          dateModified: page.updated,
+          author: ORG,
+          publisher: ORG,
+          keywords: page.keywords,
+        }
+      : {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: page.service,
+          description: page.description,
+          url,
+          provider: ORG,
+          areaServed: { "@type": "Country", name: "India" },
+        },
+    ...(page.faqs?.length
+      ? [{
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: page.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        }]
+      : []),
+  ];
+
+  return (
+    <div className="min-h-screen bg-background">
+      <Seo path={pathname} schema={schema} />
+      <Navbar />
+
+      <PageHero
+        title={page.h1}
+        intro={page.intro}
+        trail={page.serviceBase ? [{ label: baseLabel, to: page.serviceBase }] : []}
+        current={isGuide ? "Guide" : page.service}
+        actions={
+          <>
+            <QuoteLink className={primaryBtn}>
+              {isGuide ? "Talk to an algo developer" : "Get a free quote"} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </QuoteLink>
+            <a href={waLink(contact.whatsapp, `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my strategy.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+              <MessageCircle className="h-4 w-4" /> WhatsApp us
+            </a>
+          </>
+        }
+        aside={page.figure ? <Figure figure={page.figure} /> : undefined}
+      >
+        {isGuide && page.updated && (
+          <p className="mt-6 text-sm text-muted-foreground">
+            Updated <time dateTime={page.updated}>{formatDate(page.updated)}</time> by the GrowWWW algo team
+          </p>
+        )}
+      </PageHero>
+
+      {page.sections.map((s, i) => (
+        <TopicSection key={s.h2} section={s} paper={i % 2 === 0} />
+      ))}
+
+      <div className="px-4 pb-4 pt-2">
+        <p className="container mx-auto max-w-7xl border-l-2 border-primary pl-5 text-sm leading-relaxed text-muted-foreground">
+          Trading involves risk. GrowWWW builds and maintains software; we don't give investment advice, manage money or promise returns.
+          {isGuide && " This guide is general information, not legal or financial advice."}
+        </p>
+      </div>
+
+      {page.faqs?.length ? (
+        <section className="px-4 py-16 md:py-20">
+          <div className="container mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+            <h2 className="font-display text-4xl md:text-5xl">Common questions</h2>
+            <Accordion type="single" collapsible defaultValue="f-0" className="w-full">
+              {page.faqs.map((f, i) => (
+                <AccordionItem key={f.q} value={`f-${i}`} className="border-border">
+                  <AccordionTrigger className="py-5 text-left text-base font-semibold hover:no-underline md:text-lg">{f.q}</AccordionTrigger>
+                  <AccordionContent className="text-base leading-relaxed text-muted-foreground">{f.a}</AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+          </div>
+        </section>
+      ) : null}
+
+      {related.length > 0 && (
+        <section className="border-t border-border px-4 py-16">
+          <div className="container mx-auto max-w-7xl">
+            <h2 className="font-display text-3xl md:text-4xl">Read next</h2>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {[...related, ...(page.serviceBase ? [page.serviceBase] : [])].map((r) => (
+                <li key={r}>
+                  <Link to={r} className="group flex h-full items-start justify-between gap-3 rounded-2xl border border-border p-5 transition-colors hover:border-primary">
+                    <span>
+                      <span className="block text-xs text-muted-foreground">{PAGES[r]?.topic === "guide" ? "Guide" : "Service"}</span>
+                      <span className="mt-1 block font-display text-xl leading-snug">{PAGES[r]?.label || PAGES[r]?.h1}</span>
+                    </span>
+                    <ArrowUpRight className="mt-1 h-5 w-5 flex-shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      <section className="px-4 pt-4">
+        <div className="container mx-auto max-w-7xl">
+          <InlineContactForm
+            service="Algo trading software"
+            heading={isGuide ? "Tell us about the strategy you want automated" : `Talk to us about ${page.service?.toLowerCase()}`}
+            subheading="Share a few details. We'll reply within 24–48 hours with a plan and a clear quote."
+          />
+        </div>
+      </section>
+      <Footer />
+    </div>
+  );
+}

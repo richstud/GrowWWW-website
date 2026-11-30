@@ -11,6 +11,7 @@ import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { telLink, useSiteContent, waLink } from "@/lib/content";
 import seo from "@/seo/seo.config.json";
+import { TopicSection, type TopicSectionData } from "@/components/TopicContent";
 import NotFound from "./NotFound";
 
 /**
@@ -59,6 +60,8 @@ export default function LocationPage() {
   const otherCities = [...seo.site.offices.map((o) => ({ city: o.city, slug: o.slug })), ...(seo.site.metros || []).map((m) => ({ city: m.city, slug: "" }))]
     .filter((o) => o.city !== page.city);
   const title = page.h1.charAt(0).toUpperCase() + page.h1.slice(1);
+  // Algo city pages link to the platform pages listed on the algo service page.
+  const platformLinks = (PAGES[page.serviceBase || ""] as { sections?: TopicSectionData[] } | undefined)?.sections?.find((s) => s.links && s.h2.includes("platform"));
 
   return (
     <div className="min-h-screen bg-background">
@@ -160,6 +163,10 @@ export default function LocationPage() {
           </FadeIn>
         </div>
       </section>
+
+      {platformLinks && (
+        <TopicSection section={{ ...platformLinks, h2: `Algo development by platform for ${page.city} traders` }} paper />
+      )}
 
       {isService && <ProcessBand />}
 

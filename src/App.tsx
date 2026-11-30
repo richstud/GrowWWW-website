@@ -27,9 +27,12 @@ const AlgoTrading = lazy(() => import("./pages/services/AlgoTrading"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const PortfolioDetail = lazy(() => import("./pages/PortfolioDetail"));
 const LocationPage = lazy(() => import("./pages/LocationPage"));
+const TopicPage = lazy(() => import("./pages/TopicPage"));
 
 /** Every city page in the SEO config (web design + one page per service per city). */
 const CITY_PAGES = Object.entries(seo.pages as Record<string, { city?: string }>).filter(([, p]) => p.city).map(([path]) => path);
+/** Algo trading platform pages and guides in the SEO config. */
+const TOPIC_PAGES = Object.entries(seo.pages as Record<string, { topic?: string }>).filter(([, p]) => p.topic).map(([path]) => path);
 
 /** Same logo screen as the one in index.html, shown while a page's file downloads. */
 const PageLoading = () => (
@@ -54,6 +57,9 @@ const App = () => (
           <Route path="/portfolio/:slug" element={<PortfolioDetail />} />
           {CITY_PAGES.map((p) => (
             <Route key={p} path={p} element={<LocationPage />} />
+          ))}
+          {TOPIC_PAGES.map((p) => (
+            <Route key={p} path={p} element={<TopicPage />} />
           ))}
           <Route path="/services" element={<Services />} />
           <Route path="/services/web-design" element={<WebDesign />} />

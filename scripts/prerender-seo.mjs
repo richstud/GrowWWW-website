@@ -90,6 +90,47 @@ const faqLd = (list) => ({
   "@type": "FAQPage",
   mainEntity: list.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
 });
+// Topic pages (algo platform pages and guides): body sections with inline [label](/path) links.
+const inline = (text) => esc(text).replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
+const plain = (text) => String(text ?? "").replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, "$1");
+const figureHtml = (f) => `<figure><img src="${f.src}" alt="${esc(f.alt)}" width="${f.width}" height="${f.height}" loading="lazy" /></figure>`;
+function sectionHtml(sec) {
+  let h = `<h2>${esc(sec.h2)}</h2>`;
+  if (sec.intro) h += `<p>${inline(sec.intro)}</p>`;
+  for (const p of sec.paras || []) h += `<p>${inline(p)}</p>`;
+  if (sec.bullets) h += `<ul>${sec.bullets.map((b) => `<li>${inline(b)}</li>`).join("")}</ul>`;
+  if (sec.steps) h += `<ol>${sec.steps.map((st) => `<li><h3>${esc(st.title)}</h3><p>${inline(st.text)}</p></li>`).join("")}</ol>`;
+  if (sec.links) h += `<ul>${sec.links.map((l) => `<li><a href="${l.to}">${esc(l.label)}</a>${l.text ? ` - ${esc(l.text)}` : ""}</li>`).join("")}</ul>`;
+  return h;
+}
+function topicSchemas(path, page) {
+  const base = pages[page.serviceBase];
+  const crumbs = [
+    { name: "Home", item: site.origin + "/" },
+    ...(base ? [{ name: base.label || base.h1, item: site.origin + page.serviceBase }] : []),
+    { name: page.h1, item: site.origin + path },
+  ];
+  const list = [{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.item })),
+  }];
+  if (page.topic === "guide") list.push({
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: page.h1,
+    description: page.description,
+    url: site.origin + path,
+    mainEntityOfPage: site.origin + path,
+    image: site.origin + (page.figure?.src || site.shareImage),
+    datePublished: page.published,
+    dateModified: page.updated,
+    author: { "@id": site.organization["@id"] },
+    publisher: { "@id": site.organization["@id"] },
+    keywords: page.keywords,
+  });
+  return list;
+}
 const faqHtml = (list) => `<h2>Frequently asked questions</h2>${list.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}`;
 
 function head({ path, title, description, noindex, keywords, image }) {
@@ -154,6 +195,9 @@ for (const [path, page] of Object.entries(pages)) {
   let extra = "";
   if (page.service) schemas.push(serviceSchema(path, page));
   if (page.included) extra += `<h2>What's included</h2><ul>${page.included.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`;
+  if (page.figure) extra += figureHtml(page.figure);
+  if (page.sections) extra += page.sections.map(sectionHtml).join("");
+  if (page.topic) schemas.push(...topicSchemas(path, page));
   if (page.faqs) {
     schemas.push(faqLd(page.faqs));
     extra += faqHtml(page.faqs);
@@ -177,6 +221,12 @@ for (const [path, page] of Object.entries(pages)) {
     });
     if (list.length) schemas.push(faqLd(list));
     extra += `<h2>Areas we serve in ${esc(page.city)}</h2><p>${page.areas.map(esc).join(", ")}</p><h2>${page.serviceBase ? "Who we help" : "Industries"}</h2><ul>${page.industries.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>${faqHtml(list)}`;
+    // Algo city pages: the same platform links as the algo service page.
+    const platforms = pages[page.serviceBase]?.sections?.find((s) => s.links && s.h2.includes("platform"));
+    if (platforms) extra += sectionHtml({ ...platforms, h2: `Algo development by platform for ${page.city} traders` });
+  }
+  if (page.related) {
+    extra += `<h2>Related</h2><ul>${page.related.filter((r) => pages[r]).map((r) => `<li><a href="${r}">${esc(pages[r].h1)}</a></li>`).join("")}</ul>`;
   }
   if (path === "/") {
     schemas.push(faqLd(faqs));

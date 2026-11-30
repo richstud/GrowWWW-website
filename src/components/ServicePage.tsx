@@ -11,8 +11,9 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { useSiteContent, waLink } from "@/lib/content";
 import seo from "@/seo/seo.config.json";
 import { QuoteLink } from "@/components/QuoteLink";
+import { Figure, TopicSection, type FigureData, type TopicSectionData } from "@/components/TopicContent";
 
-type Cfg = { h1: string; intro: string; included?: string[]; faqs?: { q: string; a: string }[] };
+type Cfg = { h1: string; label?: string; intro: string; included?: string[]; faqs?: { q: string; a: string }[]; sections?: TopicSectionData[]; figure?: FigureData };
 
 export const SERVICE_LINKS = [
   { to: "/services/web-design", label: "Websites & online stores" },
@@ -82,6 +83,9 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
   const cfg = (seo.pages as Record<string, Cfg>)[path];
   const contact = useSiteContent("contact");
   const others = SERVICE_LINKS.filter((s) => s.to !== path);
+  const label = cfg.label || cfg.h1;
+  // A page with its own step-by-step section doesn't need the generic process band.
+  const ownProcess = cfg.sections?.some((s) => s.steps);
 
   return (
     <div className="min-h-screen bg-background">
@@ -92,13 +96,13 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
         title={title || cfg.h1}
         intro={cfg.intro}
         trail={[{ label: "Services", to: "/services" }]}
-        current={cfg.h1}
+        current={label}
         actions={
           <>
             <QuoteLink className={primaryBtn}>
               Get a free quote <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </QuoteLink>
-            <a href={waLink(contact.whatsapp, `Hi GrowWWW, I'm interested in ${cfg.h1.toLowerCase()}.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+            <a href={waLink(contact.whatsapp, `Hi GrowWWW, I'm interested in ${label.toLowerCase()}.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
               <MessageCircle className="h-4 w-4" /> WhatsApp us
             </a>
           </>
@@ -121,13 +125,25 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
         </div>
       )}
 
+      {cfg.sections?.map((s, i) => (
+        <TopicSection key={s.h2} section={s} paper={i % 2 === 1} />
+      ))}
+
+      {cfg.figure && (
+        <div className="px-4 pb-16">
+          <div className="container mx-auto max-w-5xl">
+            <Figure figure={cfg.figure} />
+          </div>
+        </div>
+      )}
+
       {note && (
         <div className="px-4 pb-16">
           <p className="container mx-auto max-w-7xl border-l-2 border-primary pl-5 text-sm leading-relaxed text-muted-foreground">{note}</p>
         </div>
       )}
 
-      <ProcessBand />
+      {!ownProcess && <ProcessBand />}
 
       {cfg.faqs && (
         <section className="px-4 py-20 md:py-24">
@@ -138,7 +154,7 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
                 {seo.site.offices.map((o) => (
                   <li key={o.city}>
                     <Link to={o.slug} className="text-muted-foreground hover:text-primary">
-                      {cfg.h1} in {o.city}
+                      {label} in {o.city}
                     </Link>
                   </li>
                 ))}

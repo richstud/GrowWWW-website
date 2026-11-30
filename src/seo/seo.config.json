@@ -485,41 +485,174 @@
       ]
     },
     "/services/algo-trading": {
-      "title": "Algo Trading Software Development in India | GrowWWW",
-      "description": "Custom algo trading software and trading bots - Zerodha, Upstox and Angel One API integration, TradingView alerts, backtesting and Telegram alerts.",
-      "keywords": "algo trading software development, algorithmic trading software, trading bot development, algo trading developer India, Zerodha Kite Connect API developer, Upstox API, Angel One SmartAPI, TradingView to broker automation, Pine Script developer, backtesting software, options trading bot, crypto trading bot, automated trading system, Python trading bot, algo trading Mumbai, algo trading Lucknow, algo trading software India, algo trading developer India, trading bot developer India, algorithmic trading software company India, NSE algo trading software",
-      "h1": "Algo Trading Software Development",
-      "intro": "We turn your trading strategy into software that watches the market, places orders through your broker and keeps you informed - with backtesting, risk limits and Telegram alerts built in.",
-      "service": "Algo Trading Software Development",
+      "title": "Algo Trading Software Developer in India | Algorithmic Trading Bots | GrowWWW",
+      "description": "Algo trading software developer in India: custom algorithmic trading bots for Zerodha, Dhan, TradingView, Amibroker, MT5 and IBKR, backtested and risk-controlled.",
+      "keywords": "algo trading software developer, algo developer India, algorithmic trading software development, algorithmic trading bot developer, trading bot development company India, algo trading software India, Zerodha Kite Connect API developer, TradingView to Zerodha automation, Pine Script developer, Amibroker AFL developer, MT5 expert advisor developer, Interactive Brokers API developer, options trading bot developer, backtesting software development, automated trading system, Python trading bot, NSE algo trading software",
+      "h1": "Algo Trading Software Developer in India",
+      "intro": "GrowWWW is an algo trading software developer in India. We turn your trading strategy into an algorithmic trading bot that watches the market, places orders through your broker's official API and reports every trade to you, with backtesting and risk limits built in.",
+      "service": "Algorithmic Trading Software Development",
       "priority": 0.8,
       "included": [
-        "Your strategy rules written into a trading bot (Python)",
-        "Backtesting on past data before any real money is used",
-        "Broker API integration - Zerodha Kite Connect, Upstox, Angel One, Dhan, Fyers and more",
-        "TradingView and Pine Script alerts turned into automatic orders",
+        "Your strategy rules written into an algorithmic trading bot (usually Python)",
+        "Backtesting on past data, with brokerage, taxes and slippage counted",
+        "Broker API integration: Zerodha Kite Connect, Dhan, Upstox, Angel One, Fyers, Interactive Brokers and more",
+        "TradingView, Pine Script and Amibroker AFL signals turned into automatic orders",
         "Risk controls: position size, stop-loss, daily loss limit and a kill switch",
         "Paper trading mode to test the bot live without real orders",
-        "Telegram alerts for every signal, order and exit, plus daily P&L reports",
-        "Set-up on a cloud server (VPS) so it runs 24x7, with monitoring and support"
+        "Telegram alerts for every signal, order and exit, plus a daily P&L report",
+        "Set-up on a cloud server (VPS) with a static IP, monitoring and support"
       ],
       "faqs": [
         {
           "q": "Can you build a trading bot for my own strategy?",
-          "a": "Yes. Share your entry, exit and risk rules - even in plain words or as a TradingView indicator - and we write them into software, backtest them and run them through your broker's official API."
+          "a": "Yes. Share your entry, exit and risk rules - in plain words, a spreadsheet or a TradingView indicator - and we write them into software, backtest them and run them through your broker's official API."
         },
         {
-          "q": "Which brokers and markets do you support?",
-          "a": "Indian brokers with official APIs such as Zerodha, Upstox, Angel One, Dhan and Fyers for equity, F&O, currency and commodity; plus Interactive Brokers and crypto exchange APIs for international markets."
+          "q": "Which brokers and platforms do you work with?",
+          "a": "Indian brokers with official APIs such as Zerodha Kite Connect, Dhan, Upstox, Angel One and Fyers; TradingView, Pine Script and Amibroker for signals; and MetaTrader 5, Interactive Brokers and crypto exchange APIs for international markets."
         },
         {
-          "q": "Is algo trading allowed for retail traders in India?",
-          "a": "Yes, through your broker and within SEBI's framework for retail algo trading, which brokers now apply to API orders. We set the bot up to follow your broker's rules for API access and strategy registration."
+          "q": "Is algo trading legal for retail traders in India?",
+          "a": "Yes. Under SEBI's framework for retail algo trading, in full effect from 1 April 2026, API orders go through your broker, are tagged by the exchange and come from a registered static IP. We set your bot up to follow your broker's process."
+        },
+        {
+          "q": "How do I choose the best algo developer in India?",
+          "a": "Ask to see a backtest report and a live demo, check that they use your broker's official API, that risk limits and a kill switch are included, who owns the code and what support costs after launch. Be wary of anyone who promises returns."
+        },
+        {
+          "q": "How much does algo trading software cost in India?",
+          "a": "It depends on the strategy, the number of instruments and brokers, and whether you need backtesting and a dashboard. We send a fixed quote after a free call. Running costs such as broker API fees, data and a cloud server are separate and paid by you."
+        },
+        {
+          "q": "Can you connect TradingView alerts to Zerodha or Dhan?",
+          "a": "Yes. TradingView sends the alert by webhook to a small server we set up for you, which checks it and places the order through your broker's API. Webhooks need a paid TradingView plan and two-factor login on your TradingView account."
+        },
+        {
+          "q": "Do you write Pine Script, Amibroker AFL and MT5 Expert Advisors?",
+          "a": "Yes. We write and fix Pine Script indicators and strategies, Amibroker AFL systems and MQL5 Expert Advisors, and connect their signals to a broker when you want them automated."
+        },
+        {
+          "q": "How long does it take to build an algo trading bot?",
+          "a": "A single-signal TradingView-to-broker setup is much quicker than a multi-leg options bot with backtesting and a dashboard. You get a timeline with the quote, and paper trading is part of it."
+        },
+        {
+          "q": "Will the bot run when my computer is off?",
+          "a": "Yes. We host it on a cloud server (VPS) with a static IP, automatic restarts and daily logs, and it sends every signal, order and error to your Telegram."
         },
         {
           "q": "Do you guarantee profits?",
           "a": "No. We build and maintain the software; the strategy and trading decisions are yours, and trading always carries risk. That is why every bot includes backtesting, paper trading and hard risk limits."
         }
-      ]
+      ],
+      "sections": [
+        {
+          "h2": "Algo development by platform",
+          "intro": "Pick the broker or tool you already use. Each page explains what we build on it and what it needs.",
+          "links": [
+            {
+              "to": "/algo-trading/zerodha-kite-api-developer",
+              "label": "Zerodha Kite Connect API developer",
+              "text": "Python bots on Kite Connect: orders, GTT, live ticks and historical data."
+            },
+            {
+              "to": "/algo-trading/tradingview-to-zerodha-dhan-automation",
+              "label": "TradingView to Zerodha and Dhan automation",
+              "text": "TradingView alerts sent by webhook to your own server, which places the order."
+            },
+            {
+              "to": "/algo-trading/pine-script-developer",
+              "label": "Pine Script developer",
+              "text": "Custom TradingView indicators and strategies, ready for alerts and automation."
+            },
+            {
+              "to": "/algo-trading/amibroker-afl-developer",
+              "label": "Amibroker AFL developer",
+              "text": "AFL coding, backtests and optimisation, with signals sent on to your broker."
+            },
+            {
+              "to": "/algo-trading/mt5-expert-advisor-developer",
+              "label": "MT5 Expert Advisor developer",
+              "text": "MQL5 Expert Advisors and indicators, tested in the MT5 Strategy Tester."
+            },
+            {
+              "to": "/algo-trading/interactive-brokers-api-developer",
+              "label": "Interactive Brokers API developer",
+              "text": "Bots on the TWS API or IB Gateway for US, UK and global markets."
+            },
+            {
+              "to": "/algo-trading/options-trading-bot-developer",
+              "label": "Options trading bot developer",
+              "text": "Straddles, strangles, spreads and hedges on NIFTY and BANKNIFTY options."
+            },
+            {
+              "to": "/algo-trading/backtesting-software-development",
+              "label": "Backtesting software development",
+              "text": "Test a strategy on years of data before a single rupee is at risk."
+            }
+          ]
+        },
+        {
+          "h2": "How we build your algo",
+          "steps": [
+            {
+              "title": "Strategy call",
+              "text": "You explain the idea in plain words, a spreadsheet or a TradingView chart. We write it down as exact rules and send a fixed quote."
+            },
+            {
+              "title": "Backtest",
+              "text": "We test the rules on past data with costs included, so you see drawdowns and losing streaks before going live."
+            },
+            {
+              "title": "Build and connect",
+              "text": "We write the bot, connect it to your broker's official API and add risk limits, logs and Telegram alerts."
+            },
+            {
+              "title": "Paper trade",
+              "text": "The bot runs on live prices without real orders, so we can compare its signals with the backtest."
+            },
+            {
+              "title": "Go live small",
+              "text": "You switch on real orders with a small size first. The bot runs on a cloud server with a static IP, as brokers now require."
+            },
+            {
+              "title": "Monitor and support",
+              "text": "We watch the logs, fix issues and update the bot when your broker or the exchange changes its rules."
+            }
+          ]
+        },
+        {
+          "h2": "Guides for traders",
+          "links": [
+            {
+              "to": "/guides/how-to-choose-algo-developer-india",
+              "label": "How to choose an algo developer in India",
+              "text": "A checklist of questions to ask before you hire anyone."
+            },
+            {
+              "to": "/guides/algo-trading-software-cost-india",
+              "label": "Algo trading software cost in India",
+              "text": "What drives the price, and the running costs to plan for."
+            },
+            {
+              "to": "/guides/is-algo-trading-legal-in-india",
+              "label": "Is algo trading legal in India?",
+              "text": "SEBI's retail algo rules that apply from 1 April 2026, in plain words."
+            },
+            {
+              "to": "/guides/connect-tradingview-alerts-to-zerodha",
+              "label": "How to connect TradingView alerts to Zerodha",
+              "text": "The setup, step by step, and the mistakes to avoid."
+            }
+          ]
+        }
+      ],
+      "figure": {
+        "src": "/images/algo-trading-flow.svg",
+        "alt": "How an algo trading bot works: a signal from TradingView, Amibroker or Python goes to the bot on a cloud server, which checks risk limits, places the order through the broker API (Zerodha, Dhan, Upstox) and sends a Telegram alert",
+        "width": 1200,
+        "height": 520
+      },
+      "label": "Algo Trading Software Developer"
     },
     "/web-design-company-mumbai": {
       "title": "Website Design & Development Company in Mumbai | GrowWWW",
@@ -2341,6 +2474,836 @@
         }
       ],
       "priority": 0.7
+    },
+    "/algo-trading/zerodha-kite-api-developer": {
+      "title": "Zerodha Kite Connect API Developer | Algo Trading Bots for Zerodha | GrowWWW",
+      "description": "Hire a Zerodha Kite Connect API developer. We build Python algo trading bots for Zerodha with live data, GTT orders, risk limits and Telegram alerts.",
+      "keywords": "Zerodha Kite Connect API developer, Kite Connect developer, Zerodha algo trading, Zerodha API trading bot, Kite API Python, Zerodha automated trading, Kite Connect websocket, algo developer for Zerodha",
+      "h1": "Zerodha Kite Connect API Developer",
+      "intro": "We build algo trading bots for Zerodha on the official Kite Connect API. Your strategy reads live prices, places and manages orders in your Zerodha account and reports every trade to your Telegram.",
+      "service": "Zerodha Kite Connect API Development",
+      "sections": [
+        {
+          "h2": "What we build on Kite Connect",
+          "bullets": [
+            "Python trading bots that place market, limit, stop-loss and GTT orders",
+            "Live tick data over the Kite WebSocket for intraday strategies",
+            "Historical candles for backtesting and indicators",
+            "Position, margin and P&L checks before every order",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts and a simple dashboard of today's trades"
+          ]
+        },
+        {
+          "h2": "Kite Connect plans, explained",
+          "paras": [
+            "Zerodha offers two API options. Kite Connect Personal is free and lets a bot place and manage orders, but it doesn't include live or historical market data. The paid Kite Connect plan adds live data over WebSockets and historical candles, at ₹500 per app per month at the time of writing (check Zerodha's current pricing).",
+            "If your signals come from TradingView or Amibroker, the free plan can be enough because the data comes from there. If the bot calculates its own signals from live prices, you need the paid plan. We help you pick the right one before we start."
+          ]
+        },
+        {
+          "h2": "Daily login and the static IP rule",
+          "paras": [
+            "A Kite Connect session has to be logged in each trading day; the access token expires the next morning. We set up a simple daily login step so the bot is ready before the market opens.",
+            "Under SEBI's retail algo framework, API orders must come from a static IP registered with your broker. We host the bot on a cloud server with a fixed IP and help you add it in your Kite developer console. Read more in our guide on [whether algo trading is legal in India](/guides/is-algo-trading-legal-in-india)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need the paid Kite Connect plan?",
+          "a": "Only if the bot needs live or historical market data from Zerodha. For orders driven by TradingView or Amibroker signals, the free Kite Connect Personal API can be enough."
+        },
+        {
+          "q": "Can the bot trade F&O, commodities and currency on Zerodha?",
+          "a": "Yes. Kite Connect supports equity, futures and options, commodity and currency segments, as long as they are enabled on your Zerodha account."
+        },
+        {
+          "q": "Does Zerodha allow automated trading through Kite Connect?",
+          "a": "Yes, through the official API and within SEBI's retail algo rules, including a registered static IP. We set the bot up to follow Zerodha's API process."
+        },
+        {
+          "q": "Can I see the code?",
+          "a": "Yes. The bot runs on a server in your control, and you can see what it does, every order it places and every log line."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/backtesting-software-development",
+        "/guides/connect-tradingview-alerts-to-zerodha"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/tradingview-to-zerodha-dhan-automation": {
+      "title": "TradingView to Zerodha & Dhan Automation | Webhook Trading Bot | GrowWWW",
+      "description": "Automate TradingView alerts to Zerodha, Dhan, Upstox or Angel One. We build the webhook server that turns your alert into a real order, with risk checks and logs.",
+      "keywords": "TradingView to Zerodha automation, TradingView to Dhan, TradingView webhook to broker, TradingView alert automation, TradingView auto trading India, TradingView Upstox automation, TradingView Angel One automation, webhook trading bot",
+      "h1": "TradingView to Zerodha and Dhan Automation",
+      "intro": "Your TradingView alert fires, and the order is placed in your broker account within seconds. We build and host the webhook server in between, with risk checks, logs and Telegram alerts.",
+      "service": "TradingView Alert Automation",
+      "sections": [
+        {
+          "h2": "How TradingView automation works",
+          "steps": [
+            {
+              "title": "Alert",
+              "text": "Your Pine Script indicator or strategy triggers an alert on TradingView."
+            },
+            {
+              "title": "Webhook",
+              "text": "TradingView sends the alert message to a private web address on your own server."
+            },
+            {
+              "title": "Checks",
+              "text": "The server checks a secret key, the trading time, your position and your daily loss limit."
+            },
+            {
+              "title": "Order",
+              "text": "It places the order through your broker's API: Zerodha Kite Connect, Dhan, Upstox, Angel One or Fyers."
+            },
+            {
+              "title": "Report",
+              "text": "You get a Telegram message with the fill price, and every step is logged."
+            }
+          ]
+        },
+        {
+          "h2": "What you need",
+          "bullets": [
+            "A paid TradingView plan: webhooks aren't available on the free plan",
+            "Two-factor login turned on for your TradingView account, which TradingView requires for webhooks",
+            "API access from your broker, such as Kite Connect for Zerodha or the DhanHQ API for Dhan",
+            "A cloud server with a static IP registered with your broker - we set this up for you"
+          ]
+        },
+        {
+          "h2": "Why not use a free bridge?",
+          "paras": [
+            "Many TradingView bridges share one server between hundreds of users. Since April 2026, retail API orders have to come from a static IP registered with your broker, and third-party algo providers have to be empanelled with the exchange. A bot on your own server, running your own rules, keeps you in control of the account and the logs.",
+            "For a full walkthrough, read [how to connect TradingView alerts to Zerodha](/guides/connect-tradingview-alerts-to-zerodha)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How fast is the order after the alert?",
+          "a": "Usually a few seconds. TradingView sends the webhook when the alert fires and the server places the order straight away; timing depends on TradingView and your broker's API."
+        },
+        {
+          "q": "Can one alert place orders in more than one account?",
+          "a": "It can, but each account needs its own API access and must follow the broker's rules for that account. We'll check what's allowed for your setup."
+        },
+        {
+          "q": "Can you write the Pine Script too?",
+          "a": "Yes. Our Pine Script developers can write or fix the indicator so its alerts carry the right symbol, side and quantity."
+        },
+        {
+          "q": "Which brokers work with TradingView automation?",
+          "a": "Any broker with an official order API, including Zerodha, Dhan, Upstox, Angel One and Fyers in India and Interactive Brokers abroad."
+        }
+      ],
+      "related": [
+        "/algo-trading/pine-script-developer",
+        "/algo-trading/zerodha-kite-api-developer",
+        "/guides/connect-tradingview-alerts-to-zerodha",
+        "/guides/is-algo-trading-legal-in-india"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "figure": {
+        "src": "/images/algo-trading-flow.svg",
+        "alt": "How an algo trading bot works: a signal from TradingView, Amibroker or Python goes to the bot on a cloud server, which checks risk limits, places the order through the broker API (Zerodha, Dhan, Upstox) and sends a Telegram alert",
+        "width": 1200,
+        "height": 520
+      }
+    },
+    "/algo-trading/pine-script-developer": {
+      "title": "Pine Script Developer India | TradingView Indicator & Strategy Coding | GrowWWW",
+      "description": "Hire a Pine Script developer for custom TradingView indicators and strategies, backtests and alerts that can be automated to your broker.",
+      "keywords": "Pine Script developer, Pine Script developer India, TradingView indicator developer, TradingView strategy coding, Pine Script v6, convert indicator to Pine Script, TradingView alert script",
+      "h1": "Pine Script Developer for TradingView",
+      "intro": "We write custom TradingView indicators and strategies in Pine Script, fix scripts that repaint or misbehave, and set up alerts that can place real orders through your broker.",
+      "service": "Pine Script Development",
+      "sections": [
+        {
+          "h2": "Pine Script work we do",
+          "bullets": [
+            "Custom indicators: your rules drawn on the chart, with labels and signals",
+            "Strategies with entries, exits, stop-loss and targets, ready for the Strategy Tester",
+            "Converting indicators from Amibroker AFL, MT4/MT5 or Python into Pine Script",
+            "Fixing repainting, so signals don't change after the candle closes",
+            "Updating older scripts to the current Pine Script version",
+            "Alert messages in a format a webhook server can turn into orders"
+          ]
+        },
+        {
+          "h2": "From chart to automatic orders",
+          "paras": [
+            "A Pine Script strategy can only show trades on the chart. To place real orders, its alerts are sent by webhook to a server that talks to your broker. We build both parts, so the alert format and the order logic match. See [TradingView to Zerodha and Dhan automation](/algo-trading/tradingview-to-zerodha-dhan-automation)."
+          ]
+        },
+        {
+          "h2": "A note on TradingView backtests",
+          "paras": [
+            "The Strategy Tester is a quick first check, but its results depend on settings like commission, slippage and how orders fill inside a bar. We set these to realistic values, and for serious strategies we recommend a separate [backtest in Python](/algo-trading/backtesting-software-development) on clean data."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you convert my Amibroker or MT5 indicator to Pine Script?",
+          "a": "Usually, yes. We rewrite the logic in Pine Script and compare signals on the same chart to make sure they match."
+        },
+        {
+          "q": "Why do my TradingView signals change after the fact?",
+          "a": "That's repainting, often caused by using unconfirmed bar data or higher-timeframe values without the right settings. We find and fix the cause."
+        },
+        {
+          "q": "Will I own the Pine Script code?",
+          "a": "Yes. The script is published to your TradingView account, as open or protected source, as you prefer."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/amibroker-afl-developer",
+        "/guides/connect-tradingview-alerts-to-zerodha"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/amibroker-afl-developer": {
+      "title": "Amibroker AFL Developer India | AFL Coding & Auto Trading | GrowWWW",
+      "description": "Amibroker AFL developer for custom systems, scanners, backtests and optimisation, with signals sent to Zerodha, Dhan or other brokers for automated trading.",
+      "keywords": "Amibroker AFL developer, AFL coding, Amibroker developer India, Amibroker auto trading, AFL to broker, Amibroker backtesting, Amibroker scanner, AFL programmer",
+      "h1": "Amibroker AFL Developer",
+      "intro": "We write Amibroker AFL systems, scanners and explorations, backtest and optimise them properly, and connect their signals to your broker's API when you want them automated.",
+      "service": "Amibroker AFL Development",
+      "sections": [
+        {
+          "h2": "AFL work we do",
+          "bullets": [
+            "Trading systems with entry, exit, stop and position-size rules in AFL",
+            "Scanners and explorations that list stocks meeting your conditions",
+            "Portfolio backtests with realistic commission and slippage",
+            "Walk-forward optimisation instead of curve-fitting to one period",
+            "Converting Pine Script, MQL or Excel logic into AFL",
+            "Sending AFL signals to a broker API for automatic orders"
+          ]
+        },
+        {
+          "h2": "Automating Amibroker signals",
+          "paras": [
+            "Amibroker runs on Windows, so an automated AFL system usually runs on a Windows cloud server with your data feed. When a signal fires, it's passed to a small program that checks your risk limits and places the order through Zerodha Kite Connect, Dhan, Upstox or another broker's API. The server's static IP is registered with your broker, as SEBI's retail algo rules require."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need a live data feed for Amibroker automation?",
+          "a": "Yes. Amibroker needs a real-time data feed for intraday signals. We work with the feed you already use or help you choose one."
+        },
+        {
+          "q": "Can you fix my existing AFL?",
+          "a": "Yes. Send the file and tell us what it should do; we'll find the bug or explain why the backtest and live results differ."
+        },
+        {
+          "q": "Should I move from Amibroker to Python?",
+          "a": "Not always. Amibroker is fast for testing ideas; Python is more flexible for complex logic and hosting. We'll tell you honestly which fits your strategy."
+        }
+      ],
+      "related": [
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/zerodha-kite-api-developer",
+        "/algo-trading/pine-script-developer",
+        "/guides/how-to-choose-algo-developer-india"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/mt5-expert-advisor-developer": {
+      "title": "MT5 Expert Advisor Developer | MQL5 EA Programming | GrowWWW",
+      "description": "MT5 Expert Advisor developer for custom MQL5 EAs, indicators and scripts, tested in the MT5 Strategy Tester and hosted on a VPS.",
+      "keywords": "MT5 expert advisor developer, MQL5 developer, MetaTrader 5 EA programmer, custom expert advisor, MT5 indicator developer, convert MT4 to MT5, EA developer India",
+      "h1": "MT5 Expert Advisor Developer",
+      "intro": "We write Expert Advisors, indicators and scripts for MetaTrader 5 in MQL5, test them in the MT5 Strategy Tester and set them up on a VPS so they run around the clock.",
+      "service": "MT5 Expert Advisor Development",
+      "sections": [
+        {
+          "h2": "MQL5 work we do",
+          "bullets": [
+            "Expert Advisors with your entries, exits, stop-loss, trailing stop and money management",
+            "Custom indicators and dashboards for MT5 charts",
+            "Converting MT4 (MQL4) code or TradingView indicators to MQL5",
+            "Strategy Tester runs on tick data, with optimisation and forward testing",
+            "Equity protection: maximum drawdown, daily loss limit and trading-hours filters",
+            "VPS set-up with monitoring and Telegram alerts"
+          ]
+        },
+        {
+          "h2": "Who this is for",
+          "paras": [
+            "MT5 is mostly used with international brokers for forex, CFDs, metals and futures. We build EAs for traders in the US, UK, Australia, New Zealand, the Middle East and elsewhere, working your hours over video calls.",
+            "If you live in India, note that the RBI allows forex trading only in permitted currency pairs through authorised Indian brokers and exchanges, and keeps an alert list of unauthorised forex platforms. For Indian markets, we usually build on a [broker API such as Zerodha Kite Connect](/algo-trading/zerodha-kite-api-developer) instead."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you convert my MT4 EA to MT5?",
+          "a": "Yes. MQL5 handles orders and positions differently from MQL4, so we rewrite the trading logic rather than copy it, then compare results in the Strategy Tester."
+        },
+        {
+          "q": "Do you sell ready-made EAs?",
+          "a": "No. We build EAs to your rules, so you know exactly what the code does."
+        },
+        {
+          "q": "Can the EA be locked to my account?",
+          "a": "Yes. We can add account-number and expiry checks if you plan to share the EA with others."
+        }
+      ],
+      "related": [
+        "/algo-trading/interactive-brokers-api-developer",
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/pine-script-developer",
+        "/guides/how-to-choose-algo-developer-india"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/interactive-brokers-api-developer": {
+      "title": "Interactive Brokers API Developer | IBKR Trading Bots in Python | GrowWWW",
+      "description": "Interactive Brokers API developer for Python trading bots on the TWS API and IB Gateway: stocks, options, futures and forex across global markets.",
+      "keywords": "Interactive Brokers API developer, IBKR API developer, TWS API Python, IB Gateway trading bot, Interactive Brokers algo trading, IBKR automated trading, ib_async developer",
+      "h1": "Interactive Brokers API Developer",
+      "intro": "We build trading bots for Interactive Brokers in Python on the TWS API and IB Gateway, for stocks, options, futures and forex in the US, UK, Europe and Asia.",
+      "service": "Interactive Brokers API Development",
+      "sections": [
+        {
+          "h2": "What we build on IBKR",
+          "bullets": [
+            "Python bots on the TWS API, running against IB Gateway on a cloud server",
+            "Equity, options, futures and forex orders, including bracket and OCO orders",
+            "Options chains, Greeks and multi-leg combo orders",
+            "Portfolio rebalancing and scheduled orders",
+            "Testing on an IBKR paper trading account before going live",
+            "Automatic reconnects, daily restarts and Telegram alerts"
+          ]
+        },
+        {
+          "h2": "Working with international clients",
+          "paras": [
+            "Our team is in India and works your hours for calls and launches. We set the bot up on a server in a region close to your markets, and you keep full control of your IBKR account and API settings.",
+            "Market data on IBKR needs the right subscriptions for each exchange. We list exactly which ones your strategy needs before we start, so there are no surprises."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need TWS running all the time?",
+          "a": "The API needs TWS or IB Gateway running. We use IB Gateway on a cloud server, with automatic restarts after IBKR's daily reset."
+        },
+        {
+          "q": "Can I test without real money?",
+          "a": "Yes. IBKR offers a paper trading account, and every bot we build runs there first."
+        },
+        {
+          "q": "Do you work with clients in the US, UK and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before we start."
+        }
+      ],
+      "related": [
+        "/algo-trading/mt5-expert-advisor-developer",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/backtesting-software-development",
+        "/guides/how-to-choose-algo-developer-india"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/options-trading-bot-developer": {
+      "title": "Options Trading Bot Developer India | NIFTY & BANKNIFTY Algo | GrowWWW",
+      "description": "Options trading bot developer for NIFTY, BANKNIFTY and stock options: straddles, strangles, spreads, hedges and adjustments, with strict risk limits.",
+      "keywords": "options trading bot developer, options algo trading India, NIFTY options bot, BANKNIFTY algo, straddle bot, short strangle algo, iron condor bot, option selling algo, F&O algo developer",
+      "h1": "Options Trading Bot Developer",
+      "intro": "We build options trading bots for NIFTY, BANKNIFTY, FINNIFTY and stock options: straddles, strangles, spreads and hedged strategies with rule-based adjustments and strict risk limits.",
+      "service": "Options Trading Bot Development",
+      "sections": [
+        {
+          "h2": "Options strategies we automate",
+          "bullets": [
+            "Short or long straddles and strangles with time-based entries",
+            "Credit and debit spreads, iron condors and iron flies",
+            "Strike selection by premium, delta or distance from the spot price",
+            "Per-leg and combined stop-loss, trailing stop and target",
+            "Adjustments and rolls when the market moves against a leg",
+            "Hedge-first order placement to keep margin requirements low"
+          ]
+        },
+        {
+          "h2": "Built for how F&O actually works",
+          "paras": [
+            "Lot sizes, expiry days and freeze quantities change from time to time. The bot reads them from the exchange's instrument list each day instead of hard-coding them, and splits large orders into slices within the freeze limit.",
+            "Multi-leg orders can partly fill. The bot checks every leg, and if one fails it follows the rule you choose: retry, exit the other legs, or alert you and stop. Every decision is logged and sent to Telegram.",
+            "Options selling can lose more than you expect on a sharp move. We always add a daily loss limit and a kill switch, and we [backtest the strategy](/algo-trading/backtesting-software-development) on past expiries before it goes live."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which brokers can run an options bot?",
+          "a": "Any broker with an official API that supports F&O orders, such as Zerodha Kite Connect, Dhan, Upstox, Angel One and Fyers, and Interactive Brokers abroad."
+        },
+        {
+          "q": "Can the bot backtest options strategies?",
+          "a": "Yes, with historical options data. Options data is larger and costlier than stock data, so we tell you what's needed for your strategy up front."
+        },
+        {
+          "q": "Will the bot handle expiry day?",
+          "a": "Yes. Expiry-day rules, like exiting by a set time or avoiding new positions, are written in as part of your strategy."
+        }
+      ],
+      "related": [
+        "/algo-trading/zerodha-kite-api-developer",
+        "/algo-trading/backtesting-software-development",
+        "/guides/is-algo-trading-legal-in-india",
+        "/guides/algo-trading-software-cost-india"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/backtesting-software-development": {
+      "title": "Backtesting Software Development | Custom Strategy Backtester in Python | GrowWWW",
+      "description": "Custom backtesting software for trading strategies: Python backtests with brokerage, taxes and slippage, walk-forward tests and clear reports.",
+      "keywords": "backtesting software development, custom backtester, Python backtesting, trading strategy backtest India, walk forward testing, options backtesting software, NSE backtesting tool",
+      "h1": "Backtesting Software Development",
+      "intro": "Before your strategy trades real money, we test it on years of past data with brokerage, taxes and slippage counted, and give you a clear report of how it would have done.",
+      "service": "Backtesting Software Development",
+      "sections": [
+        {
+          "h2": "What a proper backtest includes",
+          "bullets": [
+            "Clean historical data for the exact instruments you trade",
+            "Brokerage, STT, exchange charges, GST and stamp duty counted on every trade",
+            "Slippage and realistic fills, not perfect prices",
+            "No look-ahead bias: decisions use only data available at that moment",
+            "Walk-forward and out-of-sample tests to catch curve-fitting",
+            "A report with return, maximum drawdown, win rate, losing streaks and an equity curve"
+          ]
+        },
+        {
+          "h2": "One codebase for testing and live trading",
+          "paras": [
+            "We write the strategy once, in Python, and run the same code in the backtester, in paper trading and live. That keeps the live bot honest: if it behaves differently from the backtest, the logs show why.",
+            "Already testing in TradingView or Amibroker? We can rebuild a [Pine Script](/algo-trading/pine-script-developer) or [AFL](/algo-trading/amibroker-afl-developer) strategy in Python to check the results independently."
+          ]
+        },
+        {
+          "h2": "What a backtest can't tell you",
+          "paras": [
+            "Good past results don't guarantee future profits. Markets change, and a strategy tuned too closely to the past usually fails live. We'd rather show you a weak backtest now than a losing bot later."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where does the historical data come from?",
+          "a": "From your broker's historical API where available, or a data vendor for longer histories and options data. We tell you the cost before we start."
+        },
+        {
+          "q": "Can you backtest options strategies?",
+          "a": "Yes, with historical options data for the strikes and expiries the strategy uses."
+        },
+        {
+          "q": "Will I get the backtesting code?",
+          "a": "Yes. You get the code and the report, so you can rerun the test with new data or settings."
+        }
+      ],
+      "related": [
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/zerodha-kite-api-developer",
+        "/algo-trading/pine-script-developer",
+        "/algo-trading/amibroker-afl-developer"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/guides/how-to-choose-algo-developer-india": {
+      "title": "How to Choose an Algo Developer in India: 12-Point Checklist | GrowWWW",
+      "description": "How to choose the best algo developer in India for your strategy: a 12-point checklist covering backtests, broker APIs, risk controls, code ownership and SEBI rules.",
+      "keywords": "how to choose algo developer India, best algo developer in India, hire algo trading developer, algo developer checklist, algo trading developer India, questions to ask algo developer",
+      "h1": "How to Choose an Algo Developer in India",
+      "intro": "Looking for the best algo developer in India for your strategy? This checklist covers what to ask before you hire anyone, including us, so the bot you pay for is safe, testable and yours.",
+      "sections": [
+        {
+          "h2": "The 12-point checklist",
+          "steps": [
+            {
+              "title": "They ask about your rules, not just your budget",
+              "text": "A good developer turns your idea into exact rules - entry, exit, stop-loss, position size - and writes them down before quoting."
+            },
+            {
+              "title": "They show a backtest report",
+              "text": "Ask for a sample report with costs, slippage and drawdowns. A screenshot of a rising equity curve isn't enough."
+            },
+            {
+              "title": "They use your broker's official API",
+              "text": "Zerodha Kite Connect, DhanHQ, Upstox, Angel One SmartAPI and similar. Avoid anything that needs your login password or screen-scrapes the broker's website."
+            },
+            {
+              "title": "Risk limits are included",
+              "text": "Daily loss limit, maximum trades, position size checks and a kill switch should be standard, not extras."
+            },
+            {
+              "title": "There's a paper trading stage",
+              "text": "The bot should run on live prices without real orders before it touches your money."
+            },
+            {
+              "title": "You know who owns the code",
+              "text": "Agree in writing who owns the code and the strategy, and whether the developer can reuse it."
+            },
+            {
+              "title": "Your strategy stays confidential",
+              "text": "Ask how your rules are stored and who can see them. Sign an NDA if that matters to you."
+            },
+            {
+              "title": "They follow SEBI's retail algo rules",
+              "text": "Since 1 April 2026, API orders need a registered static IP and go through your broker's algo process. A good developer explains this without being asked."
+            },
+            {
+              "title": "Hosting is planned",
+              "text": "Where will the bot run, what does the server cost, and what happens if it crashes mid-trade?"
+            },
+            {
+              "title": "You get logs and alerts",
+              "text": "Every signal, order and error should be logged and sent to you, for example on Telegram."
+            },
+            {
+              "title": "Support after launch is clear",
+              "text": "Brokers change their APIs and exchanges change lot sizes. Ask what support costs and how fast issues are fixed."
+            },
+            {
+              "title": "No one promises returns",
+              "text": "Software can follow rules; it can't guarantee profits. Walk away from anyone who sells a 'sure-shot' bot."
+            }
+          ]
+        },
+        {
+          "h2": "Red flags",
+          "bullets": [
+            "Guaranteed monthly returns or 'no-loss' strategies",
+            "Asking for your broker password or to trade from their own account",
+            "A ready-made 'black box' bot whose logic you can't see",
+            "No written scope, price or timeline",
+            "Pressure to go live without a backtest or paper trading"
+          ]
+        },
+        {
+          "h2": "Questions to ask on the first call",
+          "bullets": [
+            "Which brokers and platforms have you built on?",
+            "Can I see a sample backtest report and a live bot's logs?",
+            "How do you handle a partial fill or a broker API outage?",
+            "What does the server cost each month, and who pays for it?",
+            "What happens when the exchange changes lot sizes or expiry days?"
+          ]
+        },
+        {
+          "h2": "Where GrowWWW fits",
+          "paras": [
+            "We build custom [algo trading software](/services/algo-trading) on official broker APIs, with backtesting, paper trading and risk limits in every project, and a fixed quote after a free call. See how much it typically costs in our [algo trading software cost guide](/guides/algo-trading-software-cost-india)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Who is the best algo developer in India?",
+          "a": "The best one for you is the one who understands your strategy, uses your broker's official API, shows real backtests and risk controls, and is clear about cost, code ownership and support. Use the checklist above to compare."
+        },
+        {
+          "q": "Should I hire a freelancer or a company?",
+          "a": "A freelancer can be cheaper for a small script; a company is usually better for bots that must run every day and need support when something breaks. Either way, the checklist applies."
+        },
+        {
+          "q": "Can an algo developer guarantee profits?",
+          "a": "No. A developer builds the software; results depend on the strategy and the market. Promises of guaranteed returns are a warning sign."
+        }
+      ],
+      "related": [
+        "/guides/algo-trading-software-cost-india",
+        "/guides/is-algo-trading-legal-in-india",
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/zerodha-kite-api-developer"
+      ],
+      "priority": 0.6,
+      "topic": "guide",
+      "serviceBase": "/services/algo-trading",
+      "updated": "2026-11-30",
+      "published": "2026-11-30"
+    },
+    "/guides/algo-trading-software-cost-india": {
+      "title": "Algo Trading Software Cost in India (2026): What You'll Pay | GrowWWW",
+      "description": "What algo trading software costs in India: the factors that set the build price, plus running costs like broker API fees, TradingView, data and a cloud server.",
+      "keywords": "algo trading software cost India, algo trading bot price, cost to build trading bot, algo developer charges, Kite Connect price, algo trading running costs",
+      "h1": "Algo Trading Software Cost in India",
+      "intro": "There's no single price for algo trading software, because a one-alert TradingView bot and a multi-leg options system are very different builds. Here's what drives the cost, and the running costs to plan for.",
+      "sections": [
+        {
+          "h2": "What sets the build price",
+          "bullets": [
+            "How complex the rules are: one indicator, or many conditions, filters and adjustments",
+            "Number of instruments and timeframes the bot watches",
+            "Number of brokers or accounts it connects to",
+            "Whether it calculates its own signals or follows TradingView or Amibroker alerts",
+            "Backtesting: a quick check, or years of data with walk-forward tests",
+            "Options logic: strike selection, multi-leg orders, adjustments",
+            "Extras like a web dashboard, reports or user management"
+          ]
+        },
+        {
+          "h2": "Running costs to plan for",
+          "paras": [
+            "These are paid to other companies, not to the developer, and they continue every month the bot runs. Prices change, so check each provider's current rates."
+          ],
+          "bullets": [
+            "Broker API: Zerodha's Kite Connect Personal is free for orders without market data; the full Kite Connect plan with live and historical data is ₹500 per app per month at the time of writing. Other brokers have their own terms.",
+            "TradingView: webhook alerts need a paid plan; the free plan doesn't support them.",
+            "Cloud server (VPS) with a static IP, which SEBI's retail algo rules now require for API orders. Costs vary by provider and size.",
+            "Market data: needed for Amibroker, longer histories and options backtests.",
+            "Support and updates, for when brokers change their APIs or the exchange changes contract details."
+          ]
+        },
+        {
+          "h2": "Ways to keep the cost down",
+          "bullets": [
+            "Write your rules down clearly before the first call",
+            "Start with one instrument and one broker, then add more",
+            "Use TradingView or Amibroker for signals if you already pay for them",
+            "Paper trade for a few weeks instead of adding features you may not need"
+          ]
+        },
+        {
+          "h2": "How GrowWWW prices a project",
+          "paras": [
+            "We don't sell bots off the shelf. After a free call about your strategy, we send a fixed quote with the scope, timeline and expected running costs in writing. [Ask for a quote](/services/algo-trading) or read [how to choose an algo developer](/guides/how-to-choose-algo-developer-india) first."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is there a monthly fee for an algo trading bot?",
+          "a": "Usually yes, but mostly to third parties: the broker's API plan if you need its data, a cloud server, and any data or TradingView subscription. Ongoing support is optional and agreed up front."
+        },
+        {
+          "q": "Is a cheap ready-made bot a good idea?",
+          "a": "Be careful. Many ready-made bots are black boxes whose logic you can't check, and SEBI now requires third-party algo providers to be empanelled with the exchange."
+        },
+        {
+          "q": "Why can't you give a price on this page?",
+          "a": "Because the work varies too much between strategies. A fixed quote after a short call is more honest than a range that doesn't fit your case."
+        }
+      ],
+      "related": [
+        "/guides/how-to-choose-algo-developer-india",
+        "/guides/is-algo-trading-legal-in-india",
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/zerodha-kite-api-developer"
+      ],
+      "priority": 0.6,
+      "topic": "guide",
+      "serviceBase": "/services/algo-trading",
+      "updated": "2026-11-30",
+      "published": "2026-11-30"
+    },
+    "/guides/is-algo-trading-legal-in-india": {
+      "title": "Is Algo Trading Legal in India? SEBI Retail Algo Rules 2026 | GrowWWW",
+      "description": "Yes, algo trading is legal in India. Here's what SEBI's retail algo framework, in force from 1 April 2026, means for traders: static IPs, algo IDs, providers and limits.",
+      "keywords": "is algo trading legal in India, SEBI algo trading rules 2026, SEBI retail algo framework, static IP algo trading, algo trading regulations India, API trading rules India, white box black box algo SEBI",
+      "h1": "Is Algo Trading Legal in India?",
+      "intro": "Yes. Retail traders in India can use algorithmic trading through their broker. Since 1 April 2026, SEBI's framework for retail algo trading applies in full, and it changes how API trading is set up.",
+      "sections": [
+        {
+          "h2": "The short answer",
+          "paras": [
+            "Algo trading is legal for retail traders in India when orders go through a SEBI-registered broker and follow that broker's algo process. SEBI set out the framework in a circular dated 4 February 2025. After extensions, it has applied to all brokers since 1 April 2026."
+          ]
+        },
+        {
+          "h2": "What the 2026 rules mean for you",
+          "bullets": [
+            "Your broker is responsible: algo orders reach the exchange through your broker, who must approve and monitor them.",
+            "Static IP: API orders must come from a static IP registered with your broker. You can usually register a primary and a backup IP.",
+            "Algo ID tagging: every algo order carries an identifier from the exchange, so it can be traced back to the strategy.",
+            "Order-rate threshold: strategies placing fewer than 10 orders per second are treated as low-frequency and don't need separate exchange registration; your broker's own checks still apply.",
+            "Algo providers: companies that offer ready-made algos to retail clients must be empanelled with the exchange.",
+            "Black-box algos: where the logic isn't shown to the user, the provider faces extra SEBI requirements, including registration as a research analyst."
+          ]
+        },
+        {
+          "h2": "Building your own algo",
+          "paras": [
+            "Traders who write or commission algos for their own account, run them from their own static IP and stay below the order-rate threshold are the simplest case. NSE has said static IP access is meant for clients who develop their own algos, and brokers now ask such clients for an undertaking confirming this.",
+            "When we build a bot for you, it's your strategy, running on a server you control, through your own broker account. We set it up to match your broker's process and help you register the static IP. Read [how to choose an algo developer](/guides/how-to-choose-algo-developer-india) for what to check."
+          ]
+        },
+        {
+          "h2": "What's not allowed",
+          "bullets": [
+            "Sharing your API keys or letting someone else trade your account",
+            "Using unregistered IPs or routing orders through a shared bridge server",
+            "Selling or offering algos to the public without exchange empanelment",
+            "Promising guaranteed returns from an algo"
+          ]
+        },
+        {
+          "h2": "Check the latest rules",
+          "paras": [
+            "SEBI and the exchanges update these rules through circulars, and each broker applies them in its own way. Check your broker's current API and algo policy, and SEBI's and NSE's websites, before going live. This page is general information, not legal advice."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need SEBI registration to use my own trading bot?",
+          "a": "No, not to trade your own account through your broker. You follow your broker's algo process, including a registered static IP. Registration requirements apply to those who provide algos to others."
+        },
+        {
+          "q": "Is TradingView automation legal in India?",
+          "a": "Yes, when the alert goes to your own server and the order goes through your broker's official API from a registered static IP. Shared third-party bridges are harder to fit within the new rules."
+        },
+        {
+          "q": "When did SEBI's retail algo rules start?",
+          "a": "SEBI issued the framework on 4 February 2025. After extensions, it has applied in full to all brokers since 1 April 2026."
+        },
+        {
+          "q": "Can I use a bot on a home internet connection?",
+          "a": "Most home connections don't have a static IP. A small cloud server with a fixed IP is the usual solution."
+        }
+      ],
+      "related": [
+        "/guides/how-to-choose-algo-developer-india",
+        "/guides/connect-tradingview-alerts-to-zerodha",
+        "/algo-trading/zerodha-kite-api-developer",
+        "/guides/algo-trading-software-cost-india"
+      ],
+      "priority": 0.6,
+      "topic": "guide",
+      "serviceBase": "/services/algo-trading",
+      "updated": "2026-11-30",
+      "published": "2026-11-30"
+    },
+    "/guides/connect-tradingview-alerts-to-zerodha": {
+      "title": "How to Connect TradingView Alerts to Zerodha (Step by Step) | GrowWWW",
+      "description": "How to connect TradingView alerts to Zerodha: webhook, server, Kite Connect, static IP and risk checks explained step by step, with the mistakes to avoid.",
+      "keywords": "how to connect TradingView to Zerodha, TradingView Zerodha integration, TradingView webhook Zerodha, TradingView alert to Kite, automate TradingView alerts Zerodha, TradingView auto trade Zerodha",
+      "h1": "How to Connect TradingView Alerts to Zerodha",
+      "intro": "TradingView and Zerodha don't talk to each other directly for automatic orders. You need a small server in between that receives the TradingView alert and places the order through Kite Connect. Here's how it works.",
+      "sections": [
+        {
+          "h2": "What you need",
+          "bullets": [
+            "A paid TradingView plan, since webhook alerts aren't on the free plan",
+            "Two-factor login on your TradingView account, which TradingView requires before it sends webhooks",
+            "A Zerodha account with Kite Connect API access",
+            "A cloud server with a static IP registered in your Kite developer console",
+            "A Pine Script indicator or strategy that fires the alerts"
+          ]
+        },
+        {
+          "h2": "Step by step",
+          "steps": [
+            {
+              "title": "Create a Kite Connect app",
+              "text": "In Zerodha's developer console, create an app to get your API key and secret, and add your server's static IP."
+            },
+            {
+              "title": "Set up the server",
+              "text": "Run a small web app on the cloud server that can receive webhooks, check them and talk to Kite Connect."
+            },
+            {
+              "title": "Log in each day",
+              "text": "Kite Connect sessions expire daily, so the server needs a fresh access token every trading morning."
+            },
+            {
+              "title": "Write the alert message",
+              "text": "Put the symbol, side, quantity and a secret key in the alert message, usually as JSON, so the server knows exactly what to do."
+            },
+            {
+              "title": "Add the webhook URL",
+              "text": "In the TradingView alert settings, turn on Webhook URL and paste your server's address."
+            },
+            {
+              "title": "Add risk checks",
+              "text": "Before placing an order, the server checks the secret, trading hours, current position, maximum quantity and daily loss."
+            },
+            {
+              "title": "Test with paper trades",
+              "text": "Log what the server would have ordered for a week or two before switching on real orders."
+            },
+            {
+              "title": "Go live and monitor",
+              "text": "Start with a small quantity, and send every order and error to Telegram."
+            }
+          ]
+        },
+        {
+          "h2": "Mistakes to avoid",
+          "bullets": [
+            "No secret key in the alert, so anyone who finds the URL can place orders",
+            "Alerts that fire on every tick instead of once per bar close, causing duplicate orders",
+            "No position check, so a repeated alert doubles your position",
+            "Forgetting the daily login, so the first alert of the day fails",
+            "Using a shared bridge without a registered static IP"
+          ]
+        },
+        {
+          "h2": "Want it done for you?",
+          "paras": [
+            "We set up the whole chain - Pine Script alerts, the webhook server, Kite Connect, static IP and Telegram alerts - and test it with you. See [TradingView to Zerodha and Dhan automation](/algo-trading/tradingview-to-zerodha-dhan-automation) or our [Zerodha Kite Connect API developer](/algo-trading/zerodha-kite-api-developer) page."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can TradingView place orders in Zerodha without a server?",
+          "a": "Not for fully automatic orders. TradingView sends a webhook; something has to receive it and call Kite Connect. That's the server."
+        },
+        {
+          "q": "Does this work with Dhan, Upstox or Angel One?",
+          "a": "Yes. The steps are the same; only the broker API on the server changes."
+        },
+        {
+          "q": "Do I need the paid Kite Connect plan?",
+          "a": "Not always. If TradingView provides the signals, the free Kite Connect Personal API, which handles orders without market data, can be enough."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/pine-script-developer",
+        "/algo-trading/zerodha-kite-api-developer",
+        "/guides/is-algo-trading-legal-in-india"
+      ],
+      "priority": 0.6,
+      "topic": "guide",
+      "serviceBase": "/services/algo-trading",
+      "updated": "2026-11-30",
+      "published": "2026-11-30",
+      "figure": {
+        "src": "/images/algo-trading-flow.svg",
+        "alt": "How an algo trading bot works: a signal from TradingView, Amibroker or Python goes to the bot on a cloud server, which checks risk limits, places the order through the broker API (Zerodha, Dhan, Upstox) and sends a Telegram alert",
+        "width": 1200,
+        "height": 520
+      }
     }
   },
   "faqs": [
