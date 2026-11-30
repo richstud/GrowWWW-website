@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t d">
+  <title id="t">How an algo trading bot works</title>
+  <desc id="d">A trading signal from TradingView, Amibroker or Python goes to the bot on a cloud server with a static IP. The bot checks risk limits and places the order through the broker API, such as Zerodha Kite Connect, Dhan or Upstox, which sends it to the exchange. Every order is reported on Telegram.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10z" fill="#DDAF64"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" fill="#110F0D"/>
+  <g font-family="'Hanken Grotesk','Segoe UI',Helvetica,Arial,sans-serif" fill="#F1EADC">
+    <!-- 1 signal -->
+    <rect x="40" y="110" width="230" height="170" rx="22" fill="#1A1714" stroke="#3A332A" stroke-width="2"/>
+    <text x="64" y="152" font-size="15" fill="#DDAF64">1  Signal</text>
+    <text x="64" y="190" font-size="24" font-weight="600">TradingView alert</text>
+    <text x="64" y="222" font-size="17" fill="#B8AE9C">Pine Script, Amibroker</text>
+    <text x="64" y="248" font-size="17" fill="#B8AE9C">AFL or Python</text>
+    <!-- 2 bot -->
+    <rect x="330" y="90" width="270" height="210" rx="22" fill="#241D12" stroke="#DDAF64" stroke-width="2.5"/>
+    <text x="356" y="132" font-size="15" fill="#DDAF64">2  Your bot</text>
+    <text x="356" y="170" font-size="24" font-weight="600">Cloud server</text>
+    <text x="356" y="202" font-size="17" fill="#B8AE9C">Registered static IP</text>
+    <text x="356" y="232" font-size="17" fill="#B8AE9C">Risk limits, kill switch</text>
+    <text x="356" y="262" font-size="17" fill="#B8AE9C">Logs every decision</text>
+    <!-- 3 broker -->
+    <rect x="660" y="110" width="230" height="170" rx="22" fill="#1A1714" stroke="#3A332A" stroke-width="2"/>
+    <text x="684" y="152" font-size="15" fill="#DDAF64">3  Broker API</text>
+    <text x="684" y="190" font-size="24" font-weight="600">Zerodha, Dhan</text>
+    <text x="684" y="222" font-size="17" fill="#B8AE9C">Upstox, Angel One,</text>
+    <text x="684" y="248" font-size="17" fill="#B8AE9C">Fyers or IBKR</text>
+    <!-- 4 exchange -->
+    <rect x="950" y="110" width="210" height="170" rx="22" fill="#1A1714" stroke="#3A332A" stroke-width="2"/>
+    <text x="974" y="152" font-size="15" fill="#DDAF64">4  Exchange</text>
+    <text x="974" y="190" font-size="24" font-weight="600">NSE, BSE</text>
+    <text x="974" y="222" font-size="17" fill="#B8AE9C">Order tagged with</text>
+    <text x="974" y="248" font-size="17" fill="#B8AE9C">an algo ID</text>
+    <!-- arrows -->
+    <g stroke="#DDAF64" stroke-width="2.5" fill="none" marker-end="url(#a)">
+      <path d="M272 195H322"/>
+      <path d="M602 195H652"/>
+      <path d="M892 195H942"/>
+      <path d="M465 302V380"/>
+    </g>
+    <text x="280" y="182" font-size="13" fill="#8F8676">webhook</text>
+    <text x="610" y="182" font-size="13" fill="#8F8676">order</text>
+    <!-- telegram -->
+    <rect x="330" y="388" width="270" height="92" rx="22" fill="#1A1714" stroke="#3A332A" stroke-width="2"/>
+    <text x="356" y="426" font-size="20" font-weight="600">Telegram alert</text>
+    <text x="356" y="456" font-size="16" fill="#B8AE9C">Signal, fill price, daily P&amp;L</text>
+    <text x="660" y="420" font-size="15" fill="#8F8676">You stay in control of your broker account.</text>
+    <text x="660" y="446" font-size="15" fill="#8F8676">The bot only follows the rules you set.</text>
+  </g>
+</svg>
