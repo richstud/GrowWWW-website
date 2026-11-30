@@ -170,7 +170,7 @@ export default function TopicPage() {
         <div className="container mx-auto max-w-7xl">
           <InlineContactForm
             service="Algo trading software"
-            heading={isGuide ? "Tell us about the strategy you want automated" : `Talk to us about ${page.service?.toLowerCase()}`}
+            heading={isGuide ? "Tell us about the strategy you want automated" : `Talk to us about ${page.service}`}
             subheading="Share a few details. We'll reply within 24–48 hours with a plan and a clear quote."
           />
         </div>
