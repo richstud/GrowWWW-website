@@ -68,9 +68,21 @@ function VideoPlayer({ url }: { url: string }) {
   );
 }
 
+/** Product data written into the page at build time (see scripts/prerender-seo.mjs). */
+function builtInProduct(slug?: string) {
+  try {
+    const el = document.getElementById("product-data");
+    const data = el ? JSON.parse(el.textContent || "null") : null;
+    return data && data.slug === slug ? data : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 export default function ProductDetail() {
   const { slug } = useParams();
-  const { data: product, isLoading, isSuccess } = useQuery({
+  const fallback = builtInProduct(slug);
+  const { data: fetched, isLoading, isSuccess } = useQuery({
     queryKey: ["product", slug],
     queryFn: async () => {
       const { data, error } = await supabase.from("products").select("*").eq("slug", slug!).maybeSingle();
@@ -79,6 +91,8 @@ export default function ProductDetail() {
     },
     enabled: !!slug,
   });
+  // Live data when it arrives; otherwise the copy built into the page.
+  const product = fetched ?? (isSuccess ? null : fallback);
 
   return (
     <div className="min-h-screen bg-background">
@@ -104,12 +118,14 @@ export default function ProductDetail() {
         }
       />
       <Navbar />
-      {isLoading ? (
+      {isLoading && !product ? (
         <div className="container mx-auto max-w-5xl px-4 pt-36">
           <div className="h-12 w-2/3 animate-pulse rounded bg-card" />
         </div>
       ) : !product ? (
-        <PageHero title="Product not found" intro="It may have been renamed or removed." trail={[{ label: "Products", to: "/products" }]} actions={<Link to="/products" className={secondaryBtn}>See all products</Link>} />
+        <PageHero
+          title={isSuccess ? "Product not found" : "This product is taking a moment to load"}
+          intro={isSuccess ? "It may have been renamed or removed." : "Please refresh the page, or see all our products."} trail={[{ label: "Products", to: "/products" }]} actions={<Link to="/products" className={secondaryBtn}>See all products</Link>} />
       ) : (
         <>
           <PageHero

@@ -264,13 +264,16 @@ const products = await fetchRows("products", "select=*&is_active=eq.true&order=d
 for (const p of products) {
   const path = `/products/${p.slug}`;
   const desc = (p.short_description || p.description || `${p.name} by GrowWWW`).slice(0, 155);
+  // The product's own data goes into the page, so it shows even if the browser (or Google's
+  // renderer) can't reach Supabase. Without it, a failed request looked like "Product not found".
+  const data = JSON.stringify({ slug: p.slug, name: p.name, short_description: p.short_description, description: p.description, video_url: p.video_url, thumbnail_url: p.thumbnail_url, cta_url: p.cta_url, price_label: p.price_label }).replace(/</g, "\\u003c");
   write(
     join(DIST, path.slice(1) + ".html"),
     render({
       path,
       page: { title: `${p.name.trim()} | GrowWWW`, description: desc, h1: p.name, intro: p.description || desc, image: p.thumbnail_url || undefined },
       schemas: [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: p.name, description: desc, applicationCategory: "BusinessApplication", url: site.origin + path, publisher: { "@id": site.organization["@id"] } }],
-    })
+    }).replace(/<\/head>/i, `<script id="product-data" type="application/json">${data}</script>\n  </head>`)
   );
   extraUrls.push({ path, priority: 0.6, lastmod: (p.updated_at || "").slice(0, 10) });
 }
