@@ -3432,7 +3432,7 @@
             },
             {
               "title": "Async updates",
-              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+              "text": "Progress, questions and decisions over WhatsApp or email, so nothing waits for a meeting."
             },
             {
               "title": "Launch and support",
@@ -3505,7 +3505,7 @@
         },
         {
           "q": "How do we communicate during the project?",
-          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+          "a": "A weekly video demo plus written updates over WhatsApp or email. You always have one person who knows your project."
         },
         {
           "q": "Can you sign a US contract?",
@@ -3577,7 +3577,7 @@
             },
             {
               "title": "Async updates",
-              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+              "text": "Progress, questions and decisions over WhatsApp or email, so nothing waits for a meeting."
             },
             {
               "title": "Launch and support",
@@ -3650,7 +3650,7 @@
         },
         {
           "q": "How do we communicate during the project?",
-          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+          "a": "A weekly video demo plus written updates over WhatsApp or email. You always have one person who knows your project."
         }
       ],
       "related": [
@@ -3718,7 +3718,7 @@
             },
             {
               "title": "Async updates",
-              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+              "text": "Progress, questions and decisions over WhatsApp or email, so nothing waits for a meeting."
             },
             {
               "title": "Launch and support",
@@ -3729,7 +3729,7 @@
         {
           "h2": "Personal data and GDPR",
           "paras": [
-            "If your project handles personal data of people in the EU, we build it to the data-protection requirements you set: hosting in the region you choose, access limited to the people who need it, and personal data kept out of test environments. We can work under your data processing agreement."
+            "If your project handles personal data of people in the EU, we build it to the data-protection requirements you set: hosting in the region you choose, access limited to the people who need it, and personal data kept out of test environments."
           ]
         },
         {
@@ -3797,7 +3797,7 @@
         },
         {
           "q": "How do we communicate during the project?",
-          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+          "a": "A weekly video demo plus written updates over WhatsApp or email. You always have one person who knows your project."
         }
       ],
       "related": [
@@ -3865,7 +3865,7 @@
             },
             {
               "title": "Async updates",
-              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+              "text": "Progress, questions and decisions over WhatsApp or email, so nothing waits for a meeting."
             },
             {
               "title": "Launch and support",
@@ -3938,7 +3938,7 @@
         },
         {
           "q": "How do we communicate during the project?",
-          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+          "a": "A weekly video demo plus written updates over WhatsApp or email. You always have one person who knows your project."
         }
       ],
       "related": [
@@ -4050,7 +4050,7 @@
         },
         {
           "q": "How do we communicate during the project?",
-          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+          "a": "A weekly video demo plus written updates over WhatsApp or email. You always have one person who knows your project."
         }
       ],
       "related": [
