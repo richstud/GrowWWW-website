@@ -15,6 +15,10 @@ import { useSiteContent, waLink } from "@/lib/content";
 import { QuoteLink } from "@/components/QuoteLink";
 import { GoldSilk } from "@/components/GoldSilk";
 import { ServiceMarquee } from "@/components/home/ServiceMarquee";
+import { TopicSection, type TopicSectionData } from "@/components/TopicContent";
+
+// Links to the international pages (USA, UK, Europe, Australia and New Zealand).
+const INTERNATIONAL = (seoConfig.pages as Record<string, { sections?: TopicSectionData[] }>)["/international"]?.sections?.[0];
 
 const industries = [
   { name: "Manufacturers & exporters", need: "Product catalogues and export enquiry forms buyers can find on Google." },
@@ -210,6 +214,17 @@ export default function Home() {
           </ul>
         </div>
       </section>
+
+      {INTERNATIONAL && (
+        <TopicSection
+          paper
+          section={{
+            ...INTERNATIONAL,
+            h2: "Working with clients outside India",
+            intro: "We build software, AI automation and algo trading tools for businesses in the USA, UK, Europe, Australia and New Zealand.",
+          }}
+        />
+      )}
 
       {/* FAQ */}
       <section className="border-t border-border px-4 py-20 md:py-24">

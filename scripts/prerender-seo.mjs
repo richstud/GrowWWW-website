@@ -67,6 +67,14 @@ function faqSchema() {
   };
 }
 
+// Where a service is offered: a city page names its city, an international page its region,
+// and every other page the full list in site.serviceArea (India plus the countries we work with).
+function areaFor(page) {
+  if (page.city) return { "@type": "City", name: page.city };
+  if (page.areaServed && page.areaServed !== "all") return site.regionAreas[page.areaServed];
+  return site.serviceArea;
+}
+
 function serviceSchema(path, page) {
   return {
     "@context": "https://schema.org",
@@ -75,7 +83,7 @@ function serviceSchema(path, page) {
     description: page.description,
     url: site.origin + path,
     provider: { "@id": site.organization["@id"] },
-    areaServed: page.city ? { "@type": "City", name: page.city } : { "@type": "Country", name: "India" },
+    areaServed: areaFor(page),
   };
 }
 
@@ -229,6 +237,9 @@ for (const [path, page] of Object.entries(pages)) {
     extra += `<h2>Related</h2><ul>${page.related.filter((r) => pages[r]).map((r) => `<li><a href="${r}">${esc(pages[r].h1)}</a></li>`).join("")}</ul>`;
   }
   if (path === "/") {
+    // Links to the international pages, in the page body.
+    const intl = pages["/international"]?.sections?.[0];
+    if (intl) extra += sectionHtml({ ...intl, h2: "Working with clients outside India", intro: "We build software, AI automation and algo trading tools for businesses in the USA, UK, Europe, Australia and New Zealand." });
     schemas.push(faqLd(faqs));
     extra += faqHtml(faqs);
   }

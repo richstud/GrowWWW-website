@@ -324,7 +324,75 @@
         "city": "Ahmedabad",
         "slug": "ahmedabad"
       }
-    ]
+    ],
+    "serviceArea": [
+      {
+        "@type": "Country",
+        "name": "India"
+      },
+      {
+        "@type": "Country",
+        "name": "United States"
+      },
+      {
+        "@type": "Country",
+        "name": "United Kingdom"
+      },
+      {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      {
+        "@type": "Country",
+        "name": "Australia"
+      },
+      {
+        "@type": "Country",
+        "name": "New Zealand"
+      },
+      {
+        "@type": "Place",
+        "name": "Europe"
+      }
+    ],
+    "regionAreas": {
+      "us": [
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
+        }
+      ],
+      "uk": [
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
+        },
+        {
+          "@type": "Country",
+          "name": "Ireland"
+        }
+      ],
+      "eu": [
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "au": [
+        {
+          "@type": "Country",
+          "name": "Australia"
+        },
+        {
+          "@type": "Country",
+          "name": "New Zealand"
+        }
+      ]
+    }
   },
   "pages": {
     "/": {
@@ -3304,6 +3372,693 @@
         "width": 1200,
         "height": 520
       }
+    },
+    "/international/software-development-company-usa": {
+      "topic": "region",
+      "serviceBase": "/international",
+      "title": "Software Development Company for US Businesses | India Team | GrowWWW",
+      "description": "Offshore software development for US businesses: custom apps, AI automation and algo trading software from an Indian team, from US$1,000 with a fixed quote.",
+      "keywords": "software development company USA, offshore software development India, hire Indian developers, outsource app development India, AI automation agency for US businesses, Interactive Brokers developer, custom software development for startups",
+      "h1": "Software Development for US Businesses",
+      "intro": "GrowWWW is an Indian software development company working with US startups and small businesses. We build custom apps, AI automation and algo trading software at a fraction of US agency rates, with a fixed quote and weekly demos.",
+      "service": "Software development for the USA",
+      "areaServed": "us",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What we build for the USA clients",
+          "links": [
+            {
+              "to": "/services/software-solutions",
+              "label": "Custom software and mobile apps",
+              "text": "Web apps, Android and iOS apps, dashboards, portals and internal tools."
+            },
+            {
+              "to": "/services/automations",
+              "label": "AI and business automation",
+              "text": "AI agents, chatbots, CRM and email automation, document processing and workflow tools."
+            },
+            {
+              "to": "/services/algo-trading",
+              "label": "Algo trading software",
+              "text": "Trading bots, broker API integrations, backtesting and TradingView automation."
+            },
+            {
+              "to": "/services/web-design",
+              "label": "Websites and online stores",
+              "text": "Fast, mobile-first websites and e-commerce stores built to bring in enquiries."
+            },
+            {
+              "to": "/services/digital-marketing",
+              "label": "SEO and digital marketing",
+              "text": "Technical SEO, content and Google Ads for businesses selling online."
+            }
+          ]
+        },
+        {
+          "h2": "How we work across time zones",
+          "steps": [
+            {
+              "title": "Discovery call",
+              "text": "A video call to understand what you need. We schedule calls in your morning, which is our evening in India."
+            },
+            {
+              "title": "Written scope and fixed quote",
+              "text": "You get the features, milestones, timeline and price in writing before any work starts."
+            },
+            {
+              "title": "Weekly demos",
+              "text": "You see working software every week on a shared link, not just status reports."
+            },
+            {
+              "title": "Async updates",
+              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+            },
+            {
+              "title": "Launch and support",
+              "text": "We deploy to your servers or a host you choose, hand over the code and documentation, and stay on for support."
+            }
+          ]
+        },
+        {
+          "h2": "Pricing",
+          "paras": [
+            "Projects start from US$1,000, and our hourly rate is under US$25. That's the same team and the same quality we deliver to clients in India, at a fraction of typical local agency rates.",
+            "Every project gets a fixed quote with the scope, milestones and timeline in writing before we start, so the price doesn't change halfway through. Ask for the quote in your own currency."
+          ]
+        },
+        {
+          "h2": "Algo trading software for the USA traders",
+          "paras": [
+            "We build trading bots for US traders on Interactive Brokers, plus MetaTrader 5, TradingView and Python backtesting. You keep full control of your brokerage account."
+          ],
+          "links": [
+            {
+              "to": "/algo-trading/interactive-brokers-api-developer",
+              "label": "Interactive Brokers API developer",
+              "text": "Python bots on the TWS API and IB Gateway."
+            },
+            {
+              "to": "/algo-trading/mt5-expert-advisor-developer",
+              "label": "MT5 Expert Advisor developer",
+              "text": "MQL5 Expert Advisors for forex, CFDs and futures brokers."
+            },
+            {
+              "to": "/algo-trading/pine-script-developer",
+              "label": "Pine Script developer",
+              "text": "TradingView indicators, strategies and alerts."
+            },
+            {
+              "to": "/algo-trading/backtesting-software-development",
+              "label": "Backtesting software",
+              "text": "Test a strategy on years of data before it trades."
+            }
+          ]
+        },
+        {
+          "h2": "Why work with an Indian development team",
+          "bullets": [
+            "A small team in Navi Mumbai, building websites, apps and automation since 2015",
+            "One point of contact who handles your project from first call to launch",
+            "Client reviews on Clutch, and past projects in our [portfolio](/portfolio)",
+            "Your code, your accounts and your data stay yours; we can work under your NDA",
+            "Plain English, written decisions and no surprises on price"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you work with clients in the USA?",
+          "a": "Yes. GrowWWW builds software, AI automation and algo trading tools for businesses in the USA from our team in India, over video calls, chat and email."
+        },
+        {
+          "q": "How much does a project cost?",
+          "a": "Projects start from US$1,000 and our hourly rate is under US$25. After a call we send a fixed quote with the scope, milestones and timeline in writing."
+        },
+        {
+          "q": "What time do you work?",
+          "a": "Our team is in India (IST). For US clients we hold calls in your morning, which overlaps our evening, and work through the rest of the day on async updates, so you often wake up to progress."
+        },
+        {
+          "q": "Who owns the code?",
+          "a": "You do. You get the source code and access to every account we set up, and we're happy to sign your NDA before you share anything."
+        },
+        {
+          "q": "How do we communicate during the project?",
+          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+        },
+        {
+          "q": "Can you sign a US contract?",
+          "a": "Yes. We work to a written agreement covering scope, price, milestones, confidentiality and code ownership, and can review your own template."
+        }
+      ],
+      "related": [
+        "/international/software-development-company-uk",
+        "/international/software-development-company-europe",
+        "/international/software-development-company-australia-new-zealand"
+      ]
+    },
+    "/international/software-development-company-uk": {
+      "topic": "region",
+      "serviceBase": "/international",
+      "title": "Software Development Company for UK Businesses | India Team | GrowWWW",
+      "description": "Offshore software development for UK businesses: custom apps, AI automation and algo trading software from an Indian team with a strong time-zone overlap.",
+      "keywords": "software development company UK, offshore software development India, outsource software development UK, hire Indian developers UK, AI automation agency UK, app development company for UK startups",
+      "h1": "Software Development for UK Businesses",
+      "intro": "GrowWWW is an Indian software development company working with UK businesses. Our working day overlaps most of your morning and early afternoon, so we can build custom apps, AI automation and algo trading tools with you in real time.",
+      "service": "Software development for the UK",
+      "areaServed": "uk",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What we build for the UK clients",
+          "links": [
+            {
+              "to": "/services/software-solutions",
+              "label": "Custom software and mobile apps",
+              "text": "Web apps, Android and iOS apps, dashboards, portals and internal tools."
+            },
+            {
+              "to": "/services/automations",
+              "label": "AI and business automation",
+              "text": "AI agents, chatbots, CRM and email automation, document processing and workflow tools."
+            },
+            {
+              "to": "/services/algo-trading",
+              "label": "Algo trading software",
+              "text": "Trading bots, broker API integrations, backtesting and TradingView automation."
+            },
+            {
+              "to": "/services/web-design",
+              "label": "Websites and online stores",
+              "text": "Fast, mobile-first websites and e-commerce stores built to bring in enquiries."
+            },
+            {
+              "to": "/services/digital-marketing",
+              "label": "SEO and digital marketing",
+              "text": "Technical SEO, content and Google Ads for businesses selling online."
+            }
+          ]
+        },
+        {
+          "h2": "How we work across time zones",
+          "steps": [
+            {
+              "title": "Discovery call",
+              "text": "A video call to understand what you need. Our working day overlaps your morning and early afternoon."
+            },
+            {
+              "title": "Written scope and fixed quote",
+              "text": "You get the features, milestones, timeline and price in writing before any work starts."
+            },
+            {
+              "title": "Weekly demos",
+              "text": "You see working software every week on a shared link, not just status reports."
+            },
+            {
+              "title": "Async updates",
+              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+            },
+            {
+              "title": "Launch and support",
+              "text": "We deploy to your servers or a host you choose, hand over the code and documentation, and stay on for support."
+            }
+          ]
+        },
+        {
+          "h2": "Pricing",
+          "paras": [
+            "Projects start from US$1,000, and our hourly rate is under US$25. That's the same team and the same quality we deliver to clients in India, at a fraction of typical local agency rates.",
+            "Every project gets a fixed quote with the scope, milestones and timeline in writing before we start, so the price doesn't change halfway through. Ask for the quote in your own currency."
+          ]
+        },
+        {
+          "h2": "Algo trading software for the UK traders",
+          "paras": [
+            "We build trading bots for UK traders on Interactive Brokers, MetaTrader 5 and TradingView, with backtesting and risk limits built in."
+          ],
+          "links": [
+            {
+              "to": "/algo-trading/interactive-brokers-api-developer",
+              "label": "Interactive Brokers API developer",
+              "text": "Python bots on the TWS API and IB Gateway."
+            },
+            {
+              "to": "/algo-trading/mt5-expert-advisor-developer",
+              "label": "MT5 Expert Advisor developer",
+              "text": "MQL5 Expert Advisors for forex, CFDs and futures brokers."
+            },
+            {
+              "to": "/algo-trading/pine-script-developer",
+              "label": "Pine Script developer",
+              "text": "TradingView indicators, strategies and alerts."
+            },
+            {
+              "to": "/algo-trading/backtesting-software-development",
+              "label": "Backtesting software",
+              "text": "Test a strategy on years of data before it trades."
+            }
+          ]
+        },
+        {
+          "h2": "Why work with an Indian development team",
+          "bullets": [
+            "A small team in Navi Mumbai, building websites, apps and automation since 2015",
+            "One point of contact who handles your project from first call to launch",
+            "Client reviews on Clutch, and past projects in our [portfolio](/portfolio)",
+            "Your code, your accounts and your data stay yours; we can work under your NDA",
+            "Plain English, written decisions and no surprises on price"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you work with clients in the UK?",
+          "a": "Yes. GrowWWW builds software, AI automation and algo trading tools for businesses in the UK from our team in India, over video calls, chat and email."
+        },
+        {
+          "q": "How much does a project cost?",
+          "a": "Projects start from US$1,000 and our hourly rate is under US$25. After a call we send a fixed quote with the scope, milestones and timeline in writing."
+        },
+        {
+          "q": "What time do you work?",
+          "a": "Our team is in India (IST), 4.5 to 5.5 hours ahead of the UK depending on the season. Our working day covers your morning and early afternoon, so live calls are easy to schedule."
+        },
+        {
+          "q": "Who owns the code?",
+          "a": "You do. You get the source code and access to every account we set up, and we're happy to sign your NDA before you share anything."
+        },
+        {
+          "q": "How do we communicate during the project?",
+          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+        }
+      ],
+      "related": [
+        "/international/software-development-company-usa",
+        "/international/software-development-company-europe",
+        "/international/software-development-company-australia-new-zealand"
+      ]
+    },
+    "/international/software-development-company-europe": {
+      "topic": "region",
+      "serviceBase": "/international",
+      "title": "Software Development Company for European Businesses | India Team | GrowWWW",
+      "description": "Offshore software development for European businesses: custom apps, AI automation and algo trading software from an Indian team, with GDPR-aware delivery.",
+      "keywords": "software development company Europe, offshore software development India for Europe, nearshore alternative, hire Indian developers Europe, AI automation agency Europe, GDPR compliant app development",
+      "h1": "Software Development for European Businesses",
+      "intro": "GrowWWW is an Indian software development company working with businesses across Europe. We build custom apps, AI automation and algo trading tools in English, with a good overlap with your working day.",
+      "service": "Software development for Europe",
+      "areaServed": "eu",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What we build for Europe clients",
+          "links": [
+            {
+              "to": "/services/software-solutions",
+              "label": "Custom software and mobile apps",
+              "text": "Web apps, Android and iOS apps, dashboards, portals and internal tools."
+            },
+            {
+              "to": "/services/automations",
+              "label": "AI and business automation",
+              "text": "AI agents, chatbots, CRM and email automation, document processing and workflow tools."
+            },
+            {
+              "to": "/services/algo-trading",
+              "label": "Algo trading software",
+              "text": "Trading bots, broker API integrations, backtesting and TradingView automation."
+            },
+            {
+              "to": "/services/web-design",
+              "label": "Websites and online stores",
+              "text": "Fast, mobile-first websites and e-commerce stores built to bring in enquiries."
+            },
+            {
+              "to": "/services/digital-marketing",
+              "label": "SEO and digital marketing",
+              "text": "Technical SEO, content and Google Ads for businesses selling online."
+            }
+          ]
+        },
+        {
+          "h2": "How we work across time zones",
+          "steps": [
+            {
+              "title": "Discovery call",
+              "text": "A video call to understand what you need. Our working day overlaps your morning and early afternoon."
+            },
+            {
+              "title": "Written scope and fixed quote",
+              "text": "You get the features, milestones, timeline and price in writing before any work starts."
+            },
+            {
+              "title": "Weekly demos",
+              "text": "You see working software every week on a shared link, not just status reports."
+            },
+            {
+              "title": "Async updates",
+              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+            },
+            {
+              "title": "Launch and support",
+              "text": "We deploy to your servers or a host you choose, hand over the code and documentation, and stay on for support."
+            }
+          ]
+        },
+        {
+          "h2": "Personal data and GDPR",
+          "paras": [
+            "If your project handles personal data of people in the EU, we build it to the data-protection requirements you set: hosting in the region you choose, access limited to the people who need it, and personal data kept out of test environments. We can work under your data processing agreement."
+          ]
+        },
+        {
+          "h2": "Pricing",
+          "paras": [
+            "Projects start from US$1,000, and our hourly rate is under US$25. That's the same team and the same quality we deliver to clients in India, at a fraction of typical local agency rates.",
+            "Every project gets a fixed quote with the scope, milestones and timeline in writing before we start, so the price doesn't change halfway through. Ask for the quote in your own currency."
+          ]
+        },
+        {
+          "h2": "Algo trading software for Europe traders",
+          "paras": [
+            "We build trading bots for European traders on Interactive Brokers, MetaTrader 5 and TradingView, with backtesting and risk limits built in."
+          ],
+          "links": [
+            {
+              "to": "/algo-trading/interactive-brokers-api-developer",
+              "label": "Interactive Brokers API developer",
+              "text": "Python bots on the TWS API and IB Gateway."
+            },
+            {
+              "to": "/algo-trading/mt5-expert-advisor-developer",
+              "label": "MT5 Expert Advisor developer",
+              "text": "MQL5 Expert Advisors for forex, CFDs and futures brokers."
+            },
+            {
+              "to": "/algo-trading/pine-script-developer",
+              "label": "Pine Script developer",
+              "text": "TradingView indicators, strategies and alerts."
+            },
+            {
+              "to": "/algo-trading/backtesting-software-development",
+              "label": "Backtesting software",
+              "text": "Test a strategy on years of data before it trades."
+            }
+          ]
+        },
+        {
+          "h2": "Why work with an Indian development team",
+          "bullets": [
+            "A small team in Navi Mumbai, building websites, apps and automation since 2015",
+            "One point of contact who handles your project from first call to launch",
+            "Client reviews on Clutch, and past projects in our [portfolio](/portfolio)",
+            "Your code, your accounts and your data stay yours; we can work under your NDA",
+            "Plain English, written decisions and no surprises on price"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you work with clients in Europe?",
+          "a": "Yes. GrowWWW builds software, AI automation and algo trading tools for businesses in Europe from our team in India, over video calls, chat and email."
+        },
+        {
+          "q": "How much does a project cost?",
+          "a": "Projects start from US$1,000 and our hourly rate is under US$25. After a call we send a fixed quote with the scope, milestones and timeline in writing."
+        },
+        {
+          "q": "What time do you work?",
+          "a": "Our team is in India (IST), 3.5 to 4.5 hours ahead of Central European Time depending on the season. Our working day covers your morning and early afternoon."
+        },
+        {
+          "q": "Who owns the code?",
+          "a": "You do. You get the source code and access to every account we set up, and we're happy to sign your NDA before you share anything."
+        },
+        {
+          "q": "How do we communicate during the project?",
+          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+        }
+      ],
+      "related": [
+        "/international/software-development-company-usa",
+        "/international/software-development-company-uk",
+        "/international/software-development-company-australia-new-zealand"
+      ]
+    },
+    "/international/software-development-company-australia-new-zealand": {
+      "topic": "region",
+      "serviceBase": "/international",
+      "title": "Software Development Company for Australia & New Zealand | GrowWWW",
+      "description": "Offshore software development for businesses in Australia and New Zealand: custom apps, AI automation and algo trading software from an Indian team.",
+      "keywords": "software development company Australia, software development New Zealand, offshore developers India Australia, outsource app development Australia, AI automation agency Australia, MT5 developer Australia",
+      "h1": "Software Development for Australia and New Zealand",
+      "intro": "GrowWWW is an Indian software development company working with businesses in Australia and New Zealand. Our morning is your afternoon, so we can build custom apps, AI automation and algo trading tools with plenty of time for live calls.",
+      "service": "Software development for Australia and New Zealand",
+      "areaServed": "au",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What we build for Australia and New Zealand clients",
+          "links": [
+            {
+              "to": "/services/software-solutions",
+              "label": "Custom software and mobile apps",
+              "text": "Web apps, Android and iOS apps, dashboards, portals and internal tools."
+            },
+            {
+              "to": "/services/automations",
+              "label": "AI and business automation",
+              "text": "AI agents, chatbots, CRM and email automation, document processing and workflow tools."
+            },
+            {
+              "to": "/services/algo-trading",
+              "label": "Algo trading software",
+              "text": "Trading bots, broker API integrations, backtesting and TradingView automation."
+            },
+            {
+              "to": "/services/web-design",
+              "label": "Websites and online stores",
+              "text": "Fast, mobile-first websites and e-commerce stores built to bring in enquiries."
+            },
+            {
+              "to": "/services/digital-marketing",
+              "label": "SEO and digital marketing",
+              "text": "Technical SEO, content and Google Ads for businesses selling online."
+            }
+          ]
+        },
+        {
+          "h2": "How we work across time zones",
+          "steps": [
+            {
+              "title": "Discovery call",
+              "text": "A video call to understand what you need. Our morning overlaps your afternoon."
+            },
+            {
+              "title": "Written scope and fixed quote",
+              "text": "You get the features, milestones, timeline and price in writing before any work starts."
+            },
+            {
+              "title": "Weekly demos",
+              "text": "You see working software every week on a shared link, not just status reports."
+            },
+            {
+              "title": "Async updates",
+              "text": "Progress, questions and decisions in Slack, WhatsApp or email, so nothing waits for a meeting."
+            },
+            {
+              "title": "Launch and support",
+              "text": "We deploy to your servers or a host you choose, hand over the code and documentation, and stay on for support."
+            }
+          ]
+        },
+        {
+          "h2": "Pricing",
+          "paras": [
+            "Projects start from US$1,000, and our hourly rate is under US$25. That's the same team and the same quality we deliver to clients in India, at a fraction of typical local agency rates.",
+            "Every project gets a fixed quote with the scope, milestones and timeline in writing before we start, so the price doesn't change halfway through. Ask for the quote in your own currency."
+          ]
+        },
+        {
+          "h2": "Algo trading software for Australia and New Zealand traders",
+          "paras": [
+            "We build trading bots for Australian and New Zealand traders on Interactive Brokers, MetaTrader 5 and TradingView, with backtesting and risk limits built in."
+          ],
+          "links": [
+            {
+              "to": "/algo-trading/interactive-brokers-api-developer",
+              "label": "Interactive Brokers API developer",
+              "text": "Python bots on the TWS API and IB Gateway."
+            },
+            {
+              "to": "/algo-trading/mt5-expert-advisor-developer",
+              "label": "MT5 Expert Advisor developer",
+              "text": "MQL5 Expert Advisors for forex, CFDs and futures brokers."
+            },
+            {
+              "to": "/algo-trading/pine-script-developer",
+              "label": "Pine Script developer",
+              "text": "TradingView indicators, strategies and alerts."
+            },
+            {
+              "to": "/algo-trading/backtesting-software-development",
+              "label": "Backtesting software",
+              "text": "Test a strategy on years of data before it trades."
+            }
+          ]
+        },
+        {
+          "h2": "Why work with an Indian development team",
+          "bullets": [
+            "A small team in Navi Mumbai, building websites, apps and automation since 2015",
+            "One point of contact who handles your project from first call to launch",
+            "Client reviews on Clutch, and past projects in our [portfolio](/portfolio)",
+            "Your code, your accounts and your data stay yours; we can work under your NDA",
+            "Plain English, written decisions and no surprises on price"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you work with clients in Australia and New Zealand?",
+          "a": "Yes. GrowWWW builds software, AI automation and algo trading tools for businesses in Australia and New Zealand from our team in India, over video calls, chat and email."
+        },
+        {
+          "q": "How much does a project cost?",
+          "a": "Projects start from US$1,000 and our hourly rate is under US$25. After a call we send a fixed quote with the scope, milestones and timeline in writing."
+        },
+        {
+          "q": "What time do you work?",
+          "a": "Our team is in India (IST), several hours behind Australia and New Zealand. Our morning overlaps your afternoon, so calls are easy to fit into your working day."
+        },
+        {
+          "q": "Who owns the code?",
+          "a": "You do. You get the source code and access to every account we set up, and we're happy to sign your NDA before you share anything."
+        },
+        {
+          "q": "How do we communicate during the project?",
+          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+        }
+      ],
+      "related": [
+        "/international/software-development-company-usa",
+        "/international/software-development-company-uk",
+        "/international/software-development-company-europe"
+      ]
+    },
+    "/international": {
+      "topic": "region",
+      "title": "Software Development for International Clients | GrowWWW",
+      "description": "GrowWWW builds custom software, AI automation and algo trading tools for clients in the USA, UK, Europe, Australia and New Zealand from our team in India.",
+      "keywords": "offshore software development India, international software development company, hire Indian developers, outsource software development, AI automation agency India",
+      "h1": "Software Development for International Clients",
+      "intro": "GrowWWW works with startups and small businesses outside India as well as at home. We build custom software, AI automation and algo trading tools, with a fixed quote, weekly demos and one point of contact.",
+      "service": "International software development",
+      "areaServed": "all",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Choose your region",
+          "links": [
+            {
+              "to": "/international/software-development-company-usa",
+              "label": "USA",
+              "text": "Calls in your morning; async progress overnight."
+            },
+            {
+              "to": "/international/software-development-company-uk",
+              "label": "United Kingdom",
+              "text": "Our day covers your morning and early afternoon."
+            },
+            {
+              "to": "/international/software-development-company-europe",
+              "label": "Europe",
+              "text": "Good overlap with your working day; GDPR-aware delivery."
+            },
+            {
+              "to": "/international/software-development-company-australia-new-zealand",
+              "label": "Australia and New Zealand",
+              "text": "Our morning is your afternoon."
+            }
+          ]
+        },
+        {
+          "h2": "What we build for international clients",
+          "links": [
+            {
+              "to": "/services/software-solutions",
+              "label": "Custom software and mobile apps",
+              "text": "Web apps, Android and iOS apps, dashboards, portals and internal tools."
+            },
+            {
+              "to": "/services/automations",
+              "label": "AI and business automation",
+              "text": "AI agents, chatbots, CRM and email automation, document processing and workflow tools."
+            },
+            {
+              "to": "/services/algo-trading",
+              "label": "Algo trading software",
+              "text": "Trading bots, broker API integrations, backtesting and TradingView automation."
+            },
+            {
+              "to": "/services/web-design",
+              "label": "Websites and online stores",
+              "text": "Fast, mobile-first websites and e-commerce stores built to bring in enquiries."
+            },
+            {
+              "to": "/services/digital-marketing",
+              "label": "SEO and digital marketing",
+              "text": "Technical SEO, content and Google Ads for businesses selling online."
+            }
+          ]
+        },
+        {
+          "h2": "Pricing",
+          "paras": [
+            "Projects start from US$1,000, and our hourly rate is under US$25. That's the same team and the same quality we deliver to clients in India, at a fraction of typical local agency rates.",
+            "Every project gets a fixed quote with the scope, milestones and timeline in writing before we start, so the price doesn't change halfway through. Ask for the quote in your own currency."
+          ]
+        },
+        {
+          "h2": "Why work with an Indian development team",
+          "bullets": [
+            "A small team in Navi Mumbai, building websites, apps and automation since 2015",
+            "One point of contact who handles your project from first call to launch",
+            "Client reviews on Clutch, and past projects in our [portfolio](/portfolio)",
+            "Your code, your accounts and your data stay yours; we can work under your NDA",
+            "Plain English, written decisions and no surprises on price"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you work with clients in the USA, UK, Europe, Australia and New Zealand?",
+          "a": "Yes. GrowWWW builds software, AI automation and algo trading tools for businesses in the USA, UK, Europe, Australia and New Zealand from our team in India, over video calls, chat and email."
+        },
+        {
+          "q": "How much does a project cost?",
+          "a": "Projects start from US$1,000 and our hourly rate is under US$25. After a call we send a fixed quote with the scope, milestones and timeline in writing."
+        },
+        {
+          "q": "What time do you work?",
+          "a": "Our team is in India (IST), Monday to Friday. We schedule calls in the hours that overlap your day and keep everything else moving through written updates."
+        },
+        {
+          "q": "Who owns the code?",
+          "a": "You do. You get the source code and access to every account we set up, and we're happy to sign your NDA before you share anything."
+        },
+        {
+          "q": "How do we communicate during the project?",
+          "a": "A weekly video demo plus written updates in Slack, WhatsApp or email. You always have one person who knows your project."
+        }
+      ],
+      "related": [
+        "/international/software-development-company-usa",
+        "/international/software-development-company-uk",
+        "/international/software-development-company-europe",
+        "/international/software-development-company-australia-new-zealand"
+      ]
     }
   },
   "faqs": [

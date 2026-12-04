@@ -18,7 +18,7 @@ import NotFound from "./NotFound";
  * scripts/prerender-seo.mjs writes the same content into the page's HTML for search engines.
  */
 type Topic = {
-  topic: "platform" | "guide";
+  topic: "platform" | "guide" | "region";
   h1: string; intro: string; description: string; keywords?: string;
   service?: string; serviceBase?: string; label?: string;
   published?: string; updated?: string;
@@ -56,8 +56,8 @@ export default function TopicPage() {
         { name: page.h1, item: url },
       ].map((c, i) => ({ "@type": "ListItem", position: i + 1, ...c })),
     },
-    isGuide
-      ? {
+    ...(isGuide
+      ? [{
           "@context": "https://schema.org",
           "@type": "Article",
           headline: page.h1,
@@ -70,16 +70,8 @@ export default function TopicPage() {
           author: ORG,
           publisher: ORG,
           keywords: page.keywords,
-        }
-      : {
-          "@context": "https://schema.org",
-          "@type": "Service",
-          name: page.service,
-          description: page.description,
-          url,
-          provider: ORG,
-          areaServed: { "@type": "Country", name: "India" },
-        },
+        }]
+      : []),
     ...(page.faqs?.length
       ? [{
           "@context": "https://schema.org",
@@ -122,12 +114,12 @@ export default function TopicPage() {
         <TopicSection key={s.h2} section={s} paper={i % 2 === 0} />
       ))}
 
-      <div className="px-4 pb-4 pt-2">
+      {page.topic !== "region" && <div className="px-4 pb-4 pt-2">
         <p className="container mx-auto max-w-7xl border-l-2 border-primary pl-5 text-sm leading-relaxed text-muted-foreground">
           Trading involves risk. GrowWWW builds and maintains software; we don't give investment advice, manage money or promise returns.
           {isGuide && " This guide is general information, not legal or financial advice."}
         </p>
-      </div>
+      </div>}
 
       {page.faqs?.length ? (
         <section className="px-4 py-16 md:py-20">
@@ -169,7 +161,7 @@ export default function TopicPage() {
       <section className="px-4 pt-4">
         <div className="container mx-auto max-w-7xl">
           <InlineContactForm
-            service="Algo trading software"
+            service={page.topic === "region" ? undefined : "Algo trading software"}
             heading={isGuide ? "Tell us about the strategy you want automated" : `Talk to us about ${page.service}`}
             subheading="Share a few details. We'll reply within 24–48 hours with a plan and a clear quote."
           />
