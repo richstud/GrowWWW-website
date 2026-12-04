@@ -3386,7 +3386,7 @@
       "priority": 0.7,
       "sections": [
         {
-          "h2": "What we build for the USA clients",
+          "h2": "What we build for clients in the USA",
           "links": [
             {
               "to": "/services/software-solutions",
@@ -3448,7 +3448,7 @@
           ]
         },
         {
-          "h2": "Algo trading software for the USA traders",
+          "h2": "Algo trading software for traders in the USA",
           "paras": [
             "We build trading bots for US traders on Interactive Brokers, plus MetaTrader 5, TradingView and Python backtesting. You keep full control of your brokerage account."
           ],
@@ -3531,7 +3531,7 @@
       "priority": 0.7,
       "sections": [
         {
-          "h2": "What we build for the UK clients",
+          "h2": "What we build for clients in the UK",
           "links": [
             {
               "to": "/services/software-solutions",
@@ -3593,7 +3593,7 @@
           ]
         },
         {
-          "h2": "Algo trading software for the UK traders",
+          "h2": "Algo trading software for traders in the UK",
           "paras": [
             "We build trading bots for UK traders on Interactive Brokers, MetaTrader 5 and TradingView, with backtesting and risk limits built in."
           ],
@@ -3672,7 +3672,7 @@
       "priority": 0.7,
       "sections": [
         {
-          "h2": "What we build for Europe clients",
+          "h2": "What we build for clients in Europe",
           "links": [
             {
               "to": "/services/software-solutions",
@@ -3740,7 +3740,7 @@
           ]
         },
         {
-          "h2": "Algo trading software for Europe traders",
+          "h2": "Algo trading software for traders in Europe",
           "paras": [
             "We build trading bots for European traders on Interactive Brokers, MetaTrader 5 and TradingView, with backtesting and risk limits built in."
           ],
@@ -3819,7 +3819,7 @@
       "priority": 0.7,
       "sections": [
         {
-          "h2": "What we build for Australia and New Zealand clients",
+          "h2": "What we build for clients in Australia and New Zealand",
           "links": [
             {
               "to": "/services/software-solutions",
@@ -3881,7 +3881,7 @@
           ]
         },
         {
-          "h2": "Algo trading software for Australia and New Zealand traders",
+          "h2": "Algo trading software for traders in Australia and New Zealand",
           "paras": [
             "We build trading bots for Australian and New Zealand traders on Interactive Brokers, MetaTrader 5 and TradingView, with backtesting and risk limits built in."
           ],
