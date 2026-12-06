@@ -224,10 +224,19 @@ for (const [path, page] of Object.entries(pages)) {
       telephone: site.organization.telephone,
       image: site.origin + site.shareImage,
       priceRange: "₹₹",
-      address: { "@type": "PostalAddress", addressLocality: page.city, addressCountry: "IN" },
+      // The staffed office's street address matches the Google Business Profile exactly.
+      address: (() => {
+        const o = site.offices.find((x) => x.city === page.city);
+        return o?.streetAddress
+          ? { "@type": "PostalAddress", streetAddress: o.streetAddress, addressLocality: o.locality, addressRegion: o.region, postalCode: o.postalCode, addressCountry: "IN" }
+          : { "@type": "PostalAddress", addressLocality: page.city, addressCountry: "IN" };
+      })(),
+      ...(site.offices.find((x) => x.city === page.city)?.mapsUrl ? { hasMap: site.offices.find((x) => x.city === page.city).mapsUrl } : {}),
       areaServed: [{ "@type": "City", name: page.city }, ...page.areas.map((a) => ({ "@type": "Place", name: `${a}, ${page.city}` }))],
     });
     if (list.length) schemas.push(faqLd(list));
+    const officeAddr = !page.remote && site.offices.find((x) => x.city === page.city)?.address;
+    if (officeAddr) extra += `<p>Office: GrowWWW, ${esc(officeAddr)}. Phone: ${esc(site.phone)}.</p>`;
     extra += `<h2>Areas we serve in ${esc(page.city)}</h2><p>${page.areas.map(esc).join(", ")}</p><h2>${page.serviceBase ? "Who we help" : "Industries"}</h2><ul>${page.industries.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>${faqHtml(list)}`;
     // Algo city pages: the same platform links as the algo service page.
     const platforms = pages[page.serviceBase]?.sections?.find((s) => s.links && s.h2.includes("platform"));

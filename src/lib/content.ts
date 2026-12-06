@@ -41,7 +41,7 @@ export const DEFAULTS = {
     whatsapp: seo.site.whatsapp,
     email: seo.site.email,
     hours: "Mon–Fri 8 AM–8 PM · Sat–Sun closed",
-    offices: seo.site.offices.map(({ city, region }) => ({ city, region, address: "" })),
+    offices: seo.site.offices.map((o) => ({ city: o.city, region: o.region, address: (o as { address?: string }).address || "" })),
   } as Contact,
   testimonials: [] as Testimonial[],
   form: {

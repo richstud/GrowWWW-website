@@ -78,7 +78,13 @@ export default function LocationPage() {
             telephone: "+91-8454075281",
             image: "https://www.growwww.in/images/og-image.jpg",
             priceRange: "₹₹",
-            address: { "@type": "PostalAddress", streetAddress: office?.address || undefined, addressLocality: page.city, addressRegion: office?.region, addressCountry: "IN" },
+            address: (() => {
+              // The staffed office's address as written on the Google Business Profile.
+              const o = (seo.site.offices as { city: string; streetAddress?: string; locality?: string; postalCode?: string }[]).find((x) => x.city === page.city);
+              return o?.streetAddress
+                ? { "@type": "PostalAddress", streetAddress: o.streetAddress, addressLocality: o.locality, addressRegion: office?.region, postalCode: o.postalCode, addressCountry: "IN" }
+                : { "@type": "PostalAddress", streetAddress: office?.address || undefined, addressLocality: page.city, addressRegion: office?.region, addressCountry: "IN" };
+            })(),
             areaServed: [{ "@type": "City", name: page.city }, ...page.areas.map((a) => ({ "@type": "Place", name: `${a}, ${page.city}` }))],
             knowsAbout: isService ? [page.service] : services.map((s) => s.title),
           }]),

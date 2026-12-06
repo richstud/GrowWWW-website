@@ -32,7 +32,12 @@
       {
         "city": "Navi Mumbai",
         "region": "Maharashtra",
-        "slug": "/web-design-company-navi-mumbai"
+        "slug": "/web-design-company-navi-mumbai",
+        "address": "Bema Office Complex, D-3088, Sector AWC, Kalamboli, Panvel, Maharashtra 410218",
+        "streetAddress": "Bema Office Complex, D-3088, Sector AWC, Kalamboli",
+        "locality": "Panvel",
+        "postalCode": "410218",
+        "mapsUrl": "https://maps.google.com/?cid=3302399141880285139"
       },
       {
         "city": "Lucknow",
@@ -255,7 +260,8 @@
       "sameAs": [
         "https://www.facebook.com/growwww",
         "https://www.instagram.com/growwwwonline/",
-        "https://www.youtube.com/@GrowWWWonline"
+        "https://www.youtube.com/@GrowWWWonline",
+        "https://maps.google.com/?cid=3302399141880285139"
       ],
       "contactPoint": {
         "@type": "ContactPoint",
@@ -285,7 +291,8 @@
           "opens": "08:00",
           "closes": "20:00"
         }
-      ]
+      ],
+      "hasMap": "https://maps.google.com/?cid=3302399141880285139"
     },
     "metros": [
       {
