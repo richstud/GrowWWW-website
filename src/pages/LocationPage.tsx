@@ -151,9 +151,15 @@ export default function LocationPage() {
           <FadeIn>
             <h2 className="font-display text-3xl md:text-4xl">Areas we serve in {page.city}</h2>
             <div className="mt-5 flex flex-wrap gap-2">
-              {page.areas.map((a) => (
-                <span key={a} className="rounded-full border border-border bg-background/60 px-3 py-1.5 text-sm text-muted-foreground">{a}</span>
-              ))}
+              {page.areas.map((a) => {
+                const to = (seo.site.areaPages as Record<string, string> | undefined)?.[a];
+                const cls = "rounded-full border border-border bg-background/60 px-3 py-1.5 text-sm text-muted-foreground";
+                return to ? (
+                  <Link key={a} to={to} className={`${cls} transition-colors hover:border-primary hover:text-primary`}>{a}</Link>
+                ) : (
+                  <span key={a} className={cls}>{a}</span>
+                );
+              })}
             </div>
             {office?.address && <p className="mt-6 flex items-start gap-2 text-sm"><MapPin className="mt-0.5 h-4 w-4 text-primary" />{office.address}</p>}
           </FadeIn>

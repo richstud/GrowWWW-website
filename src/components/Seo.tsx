@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import seo from "@/seo/seo.config.json";
 
-type SeoPage = { title: string; description: string; service?: string; keywords?: string; city?: string; areaServed?: string };
+type SeoPage = { title: string; description: string; service?: string; keywords?: string; city?: string; areaServed?: string | object };
 const pages = seo.pages as Record<string, SeoPage>;
 
 interface SeoProps {
@@ -85,8 +85,10 @@ export const Seo = ({ path, title, description, canonicalPath, image, noindex, s
         provider: { "@id": seo.site.organization["@id"] },
         areaServed: page.city
           ? { "@type": "City", name: page.city }
-          : page.areaServed && page.areaServed !== "all"
-            ? (seo.site.regionAreas as Record<string, object>)[page.areaServed]
+          : page.areaServed && typeof page.areaServed === "object"
+            ? page.areaServed
+            : page.areaServed && page.areaServed !== "all"
+            ? (seo.site.regionAreas as Record<string, object>)[page.areaServed as string]
             : seo.site.serviceArea,
       });
     }

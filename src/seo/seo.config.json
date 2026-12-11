@@ -399,6 +399,14 @@
           "name": "New Zealand"
         }
       ]
+    },
+    "areaPages": {
+      "Kalamboli": "/website-design-seo-company-kalamboli-panvel",
+      "Panvel": "/website-design-seo-company-kalamboli-panvel",
+      "Kharghar": "/website-design-seo-company-kharghar",
+      "CBD Belapur": "/website-design-seo-company-cbd-belapur",
+      "Vashi": "/website-design-seo-company-vashi",
+      "Ulwe": "/website-design-seo-company-ulwe"
     }
   },
   "pages": {
@@ -772,6 +780,7 @@
         "Airoli",
         "Ghansoli",
         "Seawoods",
+        "Kalamboli",
         "Panvel",
         "Ulwe"
       ],
@@ -885,6 +894,7 @@
         "Airoli",
         "Ghansoli",
         "Seawoods",
+        "Kalamboli",
         "Panvel",
         "Ulwe"
       ],
@@ -1056,6 +1066,7 @@
         "Airoli",
         "Ghansoli",
         "Seawoods",
+        "Kalamboli",
         "Panvel",
         "Ulwe"
       ],
@@ -1228,6 +1239,7 @@
         "Airoli",
         "Ghansoli",
         "Seawoods",
+        "Kalamboli",
         "Panvel",
         "Ulwe"
       ],
@@ -1401,6 +1413,7 @@
         "Airoli",
         "Ghansoli",
         "Seawoods",
+        "Kalamboli",
         "Panvel",
         "Ulwe"
       ],
@@ -4065,6 +4078,601 @@
         "/international/software-development-company-uk",
         "/international/software-development-company-europe",
         "/international/software-development-company-australia-new-zealand"
+      ]
+    },
+    "/website-design-seo-company-kalamboli-panvel": {
+      "topic": "area",
+      "serviceBase": "/web-design-company-navi-mumbai",
+      "title": "Website Design & SEO Company in Kalamboli & Panvel | GrowWWW",
+      "description": "Website design, SEO, Google Ads and app development for businesses in Kalamboli and Panvel, Navi Mumbai. Local team based in Kalamboli. Free audit and quote.",
+      "keywords": "website design Kalamboli, SEO company Panvel, digital marketing agency Panvel, web developer Kalamboli, app development Panvel, website designer Kamothe, Google Business Profile Panvel, digital marketing Taloja",
+      "h1": "Website design, SEO and digital marketing in Kalamboli and Panvel",
+      "intro": "GrowWWW's office is in Kalamboli, so businesses in Kalamboli, Panvel, Kamothe and Taloja can meet us in person. We build websites, run SEO and Google Ads, and develop apps and automation for local businesses.",
+      "service": "Website design, SEO and digital marketing in Kalamboli and Panvel",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Kalamboli, Navi Mumbai"
+        },
+        {
+          "@type": "City",
+          "name": "Navi Mumbai"
+        }
+      ],
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Services for Kalamboli and Panvel businesses",
+          "links": [
+            {
+              "to": "/digital-marketing-agency-navi-mumbai",
+              "label": "SEO and digital marketing in Kalamboli",
+              "text": "Google Business Profile, local SEO, Google Ads and social media, so local customers find you first."
+            },
+            {
+              "to": "/web-design-company-navi-mumbai",
+              "label": "Website design in Kalamboli",
+              "text": "Fast, mobile-first websites and online stores built to bring in calls and WhatsApp enquiries."
+            },
+            {
+              "to": "/software-development-company-navi-mumbai",
+              "label": "App and software development in Kalamboli",
+              "text": "Android and iOS apps, booking systems, CRMs and custom business software."
+            },
+            {
+              "to": "/ai-automation-company-navi-mumbai",
+              "label": "AI and business automation",
+              "text": "WhatsApp automation, AI chatbots and workflows that cut repetitive work."
+            },
+            {
+              "to": "/algo-trading-software-developer-navi-mumbai",
+              "label": "Algo trading software",
+              "text": "Trading bots for Zerodha, Dhan, TradingView and more, with backtesting."
+            }
+          ]
+        },
+        {
+          "h2": "Who we help in Kalamboli and Panvel",
+          "bullets": [
+            "Steel traders and suppliers around the Kalamboli steel market",
+            "Transporters, warehouses and logistics companies",
+            "Manufacturers and units in Taloja MIDC",
+            "Clinics, coaching classes and schools in Panvel and Kamothe",
+            "Shops, restaurants and service businesses in New Panvel"
+          ]
+        },
+        {
+          "h2": "How we get you more local enquiries",
+          "steps": [
+            {
+              "title": "Free audit",
+              "text": "We check your website, Google Business Profile and where you appear on Google for the searches your customers make."
+            },
+            {
+              "title": "Fix the basics",
+              "text": "A fast, mobile-friendly website, a complete Business Profile, and correct details everywhere online."
+            },
+            {
+              "title": "Target Kalamboli searches",
+              "text": "Pages and posts aimed at what people in Kalamboli and Panvel actually search for, plus reviews from your happy customers."
+            },
+            {
+              "title": "Track the results",
+              "text": "Calls, WhatsApp messages and form enquiries measured every month, so you can see what's working."
+            }
+          ]
+        },
+        {
+          "h2": "Areas we cover",
+          "paras": [
+            "Kalamboli, Panvel, New Panvel, Kamothe, Khanda Colony, Taloja, Roadpali, and the rest of Navi Mumbai.",
+            "Our office is at Bema Office Complex, D-3088, Sector AWC, Kalamboli, Panvel, Maharashtra 410218. Drop in by appointment, or we can visit you anywhere in Kalamboli, Panvel, Kamothe or Taloja."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where is your office in Kalamboli?",
+          "a": "Our office is at Bema Office Complex, D-3088, Sector AWC, Kalamboli, Panvel, Maharashtra 410218. Call or WhatsApp us before you visit so the right person is there."
+        },
+        {
+          "q": "How much does a website cost for a Kalamboli and Panvel business?",
+          "a": "It depends on the pages and features you need. After a short call we send a fixed quote in writing, so the price doesn't change halfway through."
+        },
+        {
+          "q": "How long until I see more enquiries from Google?",
+          "a": "Fixing your Business Profile and website can bring more calls within weeks. Ranking higher for competitive searches usually takes a few months of steady work."
+        },
+        {
+          "q": "Can you manage our Google Business Profile and reviews?",
+          "a": "Yes. We complete and update your profile, post regularly, and set up an easy way for happy customers to leave reviews."
+        },
+        {
+          "q": "How do I get started?",
+          "a": "Call or WhatsApp us, or fill in the form on this page. We reply within 24-48 hours with a free audit and next steps."
+        }
+      ],
+      "related": [
+        "/website-design-seo-company-kharghar",
+        "/website-design-seo-company-cbd-belapur",
+        "/website-design-seo-company-vashi",
+        "/digital-marketing-agency-navi-mumbai"
+      ]
+    },
+    "/website-design-seo-company-kharghar": {
+      "topic": "area",
+      "serviceBase": "/web-design-company-navi-mumbai",
+      "title": "Website Design, SEO & Digital Marketing in Kharghar | GrowWWW",
+      "description": "Website design, SEO, Google Ads and app development for businesses in Kharghar, Navi Mumbai. Local team based in Kalamboli. Free audit and quote.",
+      "keywords": "SEO company in Kharghar, website design Kharghar, digital marketing agency Kharghar, web developer Kharghar, app development Kharghar, Google Ads Kharghar, local SEO Kharghar, website designer Kharghar",
+      "h1": "Website design, SEO and digital marketing in Kharghar",
+      "intro": "We help Kharghar businesses get found on Google and win more enquiries: websites that load fast on phones, local SEO and Google Business Profile, Google Ads, and apps for clinics, coaching classes and shops.",
+      "service": "Website design, SEO and digital marketing in Kharghar",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Kharghar, Navi Mumbai"
+        },
+        {
+          "@type": "City",
+          "name": "Navi Mumbai"
+        }
+      ],
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Services for Kharghar businesses",
+          "links": [
+            {
+              "to": "/digital-marketing-agency-navi-mumbai",
+              "label": "SEO and digital marketing in Kharghar",
+              "text": "Google Business Profile, local SEO, Google Ads and social media, so local customers find you first."
+            },
+            {
+              "to": "/web-design-company-navi-mumbai",
+              "label": "Website design in Kharghar",
+              "text": "Fast, mobile-first websites and online stores built to bring in calls and WhatsApp enquiries."
+            },
+            {
+              "to": "/software-development-company-navi-mumbai",
+              "label": "App and software development in Kharghar",
+              "text": "Android and iOS apps, booking systems, CRMs and custom business software."
+            },
+            {
+              "to": "/ai-automation-company-navi-mumbai",
+              "label": "AI and business automation",
+              "text": "WhatsApp automation, AI chatbots and workflows that cut repetitive work."
+            },
+            {
+              "to": "/algo-trading-software-developer-navi-mumbai",
+              "label": "Algo trading software",
+              "text": "Trading bots for Zerodha, Dhan, TradingView and more, with backtesting."
+            }
+          ]
+        },
+        {
+          "h2": "Who we help in Kharghar",
+          "bullets": [
+            "Coaching classes, schools and colleges",
+            "Clinics, dentists and diagnostic centres",
+            "Restaurants, cafes, gyms and salons",
+            "Real estate developers and brokers",
+            "Shops and home-service businesses"
+          ]
+        },
+        {
+          "h2": "How we get you more local enquiries",
+          "steps": [
+            {
+              "title": "Free audit",
+              "text": "We check your website, Google Business Profile and where you appear on Google for the searches your customers make."
+            },
+            {
+              "title": "Fix the basics",
+              "text": "A fast, mobile-friendly website, a complete Business Profile, and correct details everywhere online."
+            },
+            {
+              "title": "Target Kharghar searches",
+              "text": "Pages and posts aimed at what people in Kharghar actually search for, plus reviews from your happy customers."
+            },
+            {
+              "title": "Track the results",
+              "text": "Calls, WhatsApp messages and form enquiries measured every month, so you can see what's working."
+            }
+          ]
+        },
+        {
+          "h2": "Areas we cover",
+          "paras": [
+            "Kharghar, Sector 4 to 35 Kharghar, Central Park area, Utsav Chowk, Kharghar Hills, and the rest of Navi Mumbai.",
+            "Our office is in Kalamboli, close to Kharghar, so we can meet in person when it helps, and work over phone, WhatsApp and video the rest of the time."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you have an office in Kharghar?",
+          "a": "Our office is in Kalamboli, close to Kharghar. We regularly meet Kharghar clients in person and handle the rest over phone, WhatsApp and video calls."
+        },
+        {
+          "q": "How much does a website cost for a Kharghar business?",
+          "a": "It depends on the pages and features you need. After a short call we send a fixed quote in writing, so the price doesn't change halfway through."
+        },
+        {
+          "q": "How long until I see more enquiries from Google?",
+          "a": "Fixing your Business Profile and website can bring more calls within weeks. Ranking higher for competitive searches usually takes a few months of steady work."
+        },
+        {
+          "q": "Can you manage our Google Business Profile and reviews?",
+          "a": "Yes. We complete and update your profile, post regularly, and set up an easy way for happy customers to leave reviews."
+        },
+        {
+          "q": "How do I get started?",
+          "a": "Call or WhatsApp us, or fill in the form on this page. We reply within 24-48 hours with a free audit and next steps."
+        }
+      ],
+      "related": [
+        "/website-design-seo-company-kalamboli-panvel",
+        "/website-design-seo-company-cbd-belapur",
+        "/website-design-seo-company-vashi",
+        "/digital-marketing-agency-navi-mumbai"
+      ]
+    },
+    "/website-design-seo-company-cbd-belapur": {
+      "topic": "area",
+      "serviceBase": "/web-design-company-navi-mumbai",
+      "title": "Website Design, SEO & Digital Marketing in CBD Belapur | GrowWWW",
+      "description": "Website design, SEO, Google Ads and app development for businesses in CBD Belapur, Navi Mumbai. Local team based in Kalamboli. Free audit and quote.",
+      "keywords": "website design company in Belapur, SEO company in Belapur, digital marketing agency Belapur, software development company Belapur, web developer CBD Belapur, AI automation Belapur, app development Belapur",
+      "h1": "Website design, SEO and digital marketing in CBD Belapur",
+      "intro": "We work with offices, consultants and growing companies in CBD Belapur: company websites, SEO and Google Ads, custom software and AI automation that saves your team hours every week.",
+      "service": "Website design, SEO and digital marketing in CBD Belapur",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "CBD Belapur, Navi Mumbai"
+        },
+        {
+          "@type": "City",
+          "name": "Navi Mumbai"
+        }
+      ],
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Services for CBD Belapur businesses",
+          "links": [
+            {
+              "to": "/digital-marketing-agency-navi-mumbai",
+              "label": "SEO and digital marketing in Belapur",
+              "text": "Google Business Profile, local SEO, Google Ads and social media, so local customers find you first."
+            },
+            {
+              "to": "/web-design-company-navi-mumbai",
+              "label": "Website design in Belapur",
+              "text": "Fast, mobile-first websites and online stores built to bring in calls and WhatsApp enquiries."
+            },
+            {
+              "to": "/software-development-company-navi-mumbai",
+              "label": "App and software development in Belapur",
+              "text": "Android and iOS apps, booking systems, CRMs and custom business software."
+            },
+            {
+              "to": "/ai-automation-company-navi-mumbai",
+              "label": "AI and business automation",
+              "text": "WhatsApp automation, AI chatbots and workflows that cut repetitive work."
+            },
+            {
+              "to": "/algo-trading-software-developer-navi-mumbai",
+              "label": "Algo trading software",
+              "text": "Trading bots for Zerodha, Dhan, TradingView and more, with backtesting."
+            }
+          ]
+        },
+        {
+          "h2": "Who we help in CBD Belapur",
+          "bullets": [
+            "Corporate offices, consultants and CA firms",
+            "IT, logistics and shipping companies",
+            "Clinics and healthcare providers",
+            "Training institutes and coaching classes",
+            "Restaurants and retail around Belapur and Seawoods"
+          ]
+        },
+        {
+          "h2": "How we get you more local enquiries",
+          "steps": [
+            {
+              "title": "Free audit",
+              "text": "We check your website, Google Business Profile and where you appear on Google for the searches your customers make."
+            },
+            {
+              "title": "Fix the basics",
+              "text": "A fast, mobile-friendly website, a complete Business Profile, and correct details everywhere online."
+            },
+            {
+              "title": "Target Belapur searches",
+              "text": "Pages and posts aimed at what people in CBD Belapur actually search for, plus reviews from your happy customers."
+            },
+            {
+              "title": "Track the results",
+              "text": "Calls, WhatsApp messages and form enquiries measured every month, so you can see what's working."
+            }
+          ]
+        },
+        {
+          "h2": "Areas we cover",
+          "paras": [
+            "CBD Belapur, Belapur Railway Station area, Sector 11 and 15, Seawoods, Nerul, and the rest of Navi Mumbai.",
+            "Our office is in Kalamboli, a short drive from CBD Belapur, so we can meet in person and work over phone, WhatsApp and video the rest of the time."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you have an office in CBD Belapur?",
+          "a": "Our office is in Kalamboli, a short drive from CBD Belapur. We meet Belapur clients in person when needed and work over phone, WhatsApp and video calls."
+        },
+        {
+          "q": "How much does a website cost for a CBD Belapur business?",
+          "a": "It depends on the pages and features you need. After a short call we send a fixed quote in writing, so the price doesn't change halfway through."
+        },
+        {
+          "q": "How long until I see more enquiries from Google?",
+          "a": "Fixing your Business Profile and website can bring more calls within weeks. Ranking higher for competitive searches usually takes a few months of steady work."
+        },
+        {
+          "q": "Can you manage our Google Business Profile and reviews?",
+          "a": "Yes. We complete and update your profile, post regularly, and set up an easy way for happy customers to leave reviews."
+        },
+        {
+          "q": "How do I get started?",
+          "a": "Call or WhatsApp us, or fill in the form on this page. We reply within 24-48 hours with a free audit and next steps."
+        }
+      ],
+      "related": [
+        "/website-design-seo-company-kalamboli-panvel",
+        "/website-design-seo-company-kharghar",
+        "/website-design-seo-company-vashi",
+        "/digital-marketing-agency-navi-mumbai"
+      ]
+    },
+    "/website-design-seo-company-vashi": {
+      "topic": "area",
+      "serviceBase": "/web-design-company-navi-mumbai",
+      "title": "Website Design, SEO & Digital Marketing in Vashi | GrowWWW",
+      "description": "Website design, SEO, Google Ads and app development for businesses in Vashi, Navi Mumbai. Local team based in Kalamboli. Free audit and quote.",
+      "keywords": "SEO company in Vashi, digital marketing agency in Vashi, website design Vashi, web developer Vashi, PPC management Vashi, online marketing company Vashi, app development Vashi, SEO services Vashi",
+      "h1": "Website design, SEO and digital marketing in Vashi",
+      "intro": "Vashi businesses compete for the same customers searching on Google. We help you win them: SEO and Google Business Profile, Google Ads, fast websites and online stores, and apps and automation for traders and service businesses.",
+      "service": "Website design, SEO and digital marketing in Vashi",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Vashi, Navi Mumbai"
+        },
+        {
+          "@type": "City",
+          "name": "Navi Mumbai"
+        }
+      ],
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Services for Vashi businesses",
+          "links": [
+            {
+              "to": "/digital-marketing-agency-navi-mumbai",
+              "label": "SEO and digital marketing in Vashi",
+              "text": "Google Business Profile, local SEO, Google Ads and social media, so local customers find you first."
+            },
+            {
+              "to": "/web-design-company-navi-mumbai",
+              "label": "Website design in Vashi",
+              "text": "Fast, mobile-first websites and online stores built to bring in calls and WhatsApp enquiries."
+            },
+            {
+              "to": "/software-development-company-navi-mumbai",
+              "label": "App and software development in Vashi",
+              "text": "Android and iOS apps, booking systems, CRMs and custom business software."
+            },
+            {
+              "to": "/ai-automation-company-navi-mumbai",
+              "label": "AI and business automation",
+              "text": "WhatsApp automation, AI chatbots and workflows that cut repetitive work."
+            },
+            {
+              "to": "/algo-trading-software-developer-navi-mumbai",
+              "label": "Algo trading software",
+              "text": "Trading bots for Zerodha, Dhan, TradingView and more, with backtesting."
+            }
+          ]
+        },
+        {
+          "h2": "Who we help in Vashi",
+          "bullets": [
+            "Traders and wholesalers in the APMC markets",
+            "Retail shops and showrooms",
+            "Clinics, hospitals and diagnostic centres",
+            "Coaching classes and training institutes",
+            "Restaurants, gyms, salons and service businesses"
+          ]
+        },
+        {
+          "h2": "How we get you more local enquiries",
+          "steps": [
+            {
+              "title": "Free audit",
+              "text": "We check your website, Google Business Profile and where you appear on Google for the searches your customers make."
+            },
+            {
+              "title": "Fix the basics",
+              "text": "A fast, mobile-friendly website, a complete Business Profile, and correct details everywhere online."
+            },
+            {
+              "title": "Target Vashi searches",
+              "text": "Pages and posts aimed at what people in Vashi actually search for, plus reviews from your happy customers."
+            },
+            {
+              "title": "Track the results",
+              "text": "Calls, WhatsApp messages and form enquiries measured every month, so you can see what's working."
+            }
+          ]
+        },
+        {
+          "h2": "Areas we cover",
+          "paras": [
+            "Vashi, Sector 17 Vashi, APMC Market, Sanpada, Turbhe, Koparkhairane, and the rest of Navi Mumbai.",
+            "Our office is in Kalamboli, Navi Mumbai. We meet Vashi clients in person when it helps and work over phone, WhatsApp and video the rest of the time."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you have an office in Vashi?",
+          "a": "Our office is in Kalamboli, Navi Mumbai. We meet Vashi clients in person when needed and handle the rest over phone, WhatsApp and video calls."
+        },
+        {
+          "q": "How much does a website cost for a Vashi business?",
+          "a": "It depends on the pages and features you need. After a short call we send a fixed quote in writing, so the price doesn't change halfway through."
+        },
+        {
+          "q": "How long until I see more enquiries from Google?",
+          "a": "Fixing your Business Profile and website can bring more calls within weeks. Ranking higher for competitive searches usually takes a few months of steady work."
+        },
+        {
+          "q": "Can you manage our Google Business Profile and reviews?",
+          "a": "Yes. We complete and update your profile, post regularly, and set up an easy way for happy customers to leave reviews."
+        },
+        {
+          "q": "How do I get started?",
+          "a": "Call or WhatsApp us, or fill in the form on this page. We reply within 24-48 hours with a free audit and next steps."
+        }
+      ],
+      "related": [
+        "/website-design-seo-company-kalamboli-panvel",
+        "/website-design-seo-company-kharghar",
+        "/website-design-seo-company-cbd-belapur",
+        "/digital-marketing-agency-navi-mumbai"
+      ]
+    },
+    "/website-design-seo-company-ulwe": {
+      "topic": "area",
+      "serviceBase": "/web-design-company-navi-mumbai",
+      "title": "Website Design, SEO & Digital Marketing in Ulwe | GrowWWW",
+      "description": "Website design, SEO, Google Ads and app development for businesses in Ulwe, Navi Mumbai. Local team based in Kalamboli. Free audit and quote.",
+      "keywords": "website design company in Ulwe, SEO company in Ulwe, digital marketing agency in Ulwe, web developer Ulwe, website designer Ulwe, app development Ulwe, Google Business Profile Ulwe",
+      "h1": "Website design, SEO and digital marketing in Ulwe",
+      "intro": "Ulwe is growing fast, and new businesses here need to be found online from day one. We build websites, set up Google Business Profile and local SEO, run Google Ads, and develop apps for Ulwe businesses.",
+      "service": "Website design, SEO and digital marketing in Ulwe",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Ulwe, Navi Mumbai"
+        },
+        {
+          "@type": "City",
+          "name": "Navi Mumbai"
+        }
+      ],
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Services for Ulwe businesses",
+          "links": [
+            {
+              "to": "/digital-marketing-agency-navi-mumbai",
+              "label": "SEO and digital marketing in Ulwe",
+              "text": "Google Business Profile, local SEO, Google Ads and social media, so local customers find you first."
+            },
+            {
+              "to": "/web-design-company-navi-mumbai",
+              "label": "Website design in Ulwe",
+              "text": "Fast, mobile-first websites and online stores built to bring in calls and WhatsApp enquiries."
+            },
+            {
+              "to": "/software-development-company-navi-mumbai",
+              "label": "App and software development in Ulwe",
+              "text": "Android and iOS apps, booking systems, CRMs and custom business software."
+            },
+            {
+              "to": "/ai-automation-company-navi-mumbai",
+              "label": "AI and business automation",
+              "text": "WhatsApp automation, AI chatbots and workflows that cut repetitive work."
+            },
+            {
+              "to": "/algo-trading-software-developer-navi-mumbai",
+              "label": "Algo trading software",
+              "text": "Trading bots for Zerodha, Dhan, TradingView and more, with backtesting."
+            }
+          ]
+        },
+        {
+          "h2": "Who we help in Ulwe",
+          "bullets": [
+            "Real estate developers, brokers and interior designers",
+            "New shops, restaurants and cafes",
+            "Clinics and pharmacies",
+            "Schools, coaching classes and day-care centres",
+            "Logistics and businesses around the new airport area"
+          ]
+        },
+        {
+          "h2": "How we get you more local enquiries",
+          "steps": [
+            {
+              "title": "Free audit",
+              "text": "We check your website, Google Business Profile and where you appear on Google for the searches your customers make."
+            },
+            {
+              "title": "Fix the basics",
+              "text": "A fast, mobile-friendly website, a complete Business Profile, and correct details everywhere online."
+            },
+            {
+              "title": "Target Ulwe searches",
+              "text": "Pages and posts aimed at what people in Ulwe actually search for, plus reviews from your happy customers."
+            },
+            {
+              "title": "Track the results",
+              "text": "Calls, WhatsApp messages and form enquiries measured every month, so you can see what's working."
+            }
+          ]
+        },
+        {
+          "h2": "Areas we cover",
+          "paras": [
+            "Ulwe, Ulwe Node sectors, Dronagiri, Kharkopar, Bamandongri, and the rest of Navi Mumbai.",
+            "Our office is in Kalamboli, close to Ulwe, so we can meet in person and work over phone, WhatsApp and video the rest of the time."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you have an office in Ulwe?",
+          "a": "Our office is in Kalamboli, close to Ulwe. We meet Ulwe clients in person when needed and handle the rest over phone, WhatsApp and video calls."
+        },
+        {
+          "q": "How much does a website cost for a Ulwe business?",
+          "a": "It depends on the pages and features you need. After a short call we send a fixed quote in writing, so the price doesn't change halfway through."
+        },
+        {
+          "q": "How long until I see more enquiries from Google?",
+          "a": "Fixing your Business Profile and website can bring more calls within weeks. Ranking higher for competitive searches usually takes a few months of steady work."
+        },
+        {
+          "q": "Can you manage our Google Business Profile and reviews?",
+          "a": "Yes. We complete and update your profile, post regularly, and set up an easy way for happy customers to leave reviews."
+        },
+        {
+          "q": "How do I get started?",
+          "a": "Call or WhatsApp us, or fill in the form on this page. We reply within 24-48 hours with a free audit and next steps."
+        }
+      ],
+      "related": [
+        "/website-design-seo-company-kalamboli-panvel",
+        "/website-design-seo-company-kharghar",
+        "/website-design-seo-company-cbd-belapur",
+        "/digital-marketing-agency-navi-mumbai"
       ]
     }
   },

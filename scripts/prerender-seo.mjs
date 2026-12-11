@@ -71,6 +71,7 @@ function faqSchema() {
 // and every other page the full list in site.serviceArea (India plus the countries we work with).
 function areaFor(page) {
   if (page.city) return { "@type": "City", name: page.city };
+  if (page.areaServed && typeof page.areaServed === "object") return page.areaServed;
   if (page.areaServed && page.areaServed !== "all") return site.regionAreas[page.areaServed];
   return site.serviceArea;
 }
@@ -237,7 +238,8 @@ for (const [path, page] of Object.entries(pages)) {
     if (list.length) schemas.push(faqLd(list));
     const officeAddr = !page.remote && site.offices.find((x) => x.city === page.city)?.address;
     if (officeAddr) extra += `<p>Office: GrowWWW, ${esc(officeAddr)}. Phone: ${esc(site.phone)}.</p>`;
-    extra += `<h2>Areas we serve in ${esc(page.city)}</h2><p>${page.areas.map(esc).join(", ")}</p><h2>${page.serviceBase ? "Who we help" : "Industries"}</h2><ul>${page.industries.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>${faqHtml(list)}`;
+    const areaLink = (a) => (site.areaPages?.[a] ? `<a href="${site.areaPages[a]}">${esc(a)}</a>` : esc(a));
+    extra += `<h2>Areas we serve in ${esc(page.city)}</h2><p>${page.areas.map(areaLink).join(", ")}</p><h2>${page.serviceBase ? "Who we help" : "Industries"}</h2><ul>${page.industries.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>${faqHtml(list)}`;
     // Algo city pages: the same platform links as the algo service page.
     const platforms = pages[page.serviceBase]?.sections?.find((s) => s.links && s.h2.includes("platform"));
     if (platforms) extra += sectionHtml({ ...platforms, h2: `Algo development by platform for ${page.city} traders` });

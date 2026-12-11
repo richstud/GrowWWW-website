@@ -18,7 +18,7 @@ import NotFound from "./NotFound";
  * scripts/prerender-seo.mjs writes the same content into the page's HTML for search engines.
  */
 type Topic = {
-  topic: "platform" | "guide" | "region";
+  topic: "platform" | "guide" | "region" | "area";
   h1: string; intro: string; description: string; keywords?: string;
   service?: string; serviceBase?: string; label?: string;
   published?: string; updated?: string;
@@ -114,7 +114,7 @@ export default function TopicPage() {
         <TopicSection key={s.h2} section={s} paper={i % 2 === 0} />
       ))}
 
-      {page.topic !== "region" && <div className="px-4 pb-4 pt-2">
+      {(page.topic === "platform" || page.topic === "guide") && <div className="px-4 pb-4 pt-2">
         <p className="container mx-auto max-w-7xl border-l-2 border-primary pl-5 text-sm leading-relaxed text-muted-foreground">
           Trading involves risk. GrowWWW builds and maintains software; we don't give investment advice, manage money or promise returns.
           {isGuide && " This guide is general information, not legal or financial advice."}
@@ -161,7 +161,7 @@ export default function TopicPage() {
       <section className="px-4 pt-4">
         <div className="container mx-auto max-w-7xl">
           <InlineContactForm
-            service={page.topic === "region" ? undefined : "Algo trading software"}
+            service={page.topic === "platform" || page.topic === "guide" ? "Algo trading software" : undefined}
             heading={isGuide ? "Tell us about the strategy you want automated" : `Talk to us about ${page.service}`}
             subheading="Share a few details. We'll reply within 24–48 hours with a plan and a clear quote."
           />
