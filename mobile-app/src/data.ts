@@ -13,8 +13,8 @@ export const CONTACT = {
 
 export const OFFICES = [
   { city: "Navi Mumbai", line: "Bema Office Complex, D-3088, Sector AWC, Kalamboli, Panvel, Maharashtra 410218", map: CONTACT.mapsUrl },
-  { city: "Mumbai", line: "Meetings across Mumbai by appointment" },
-  { city: "Lucknow", line: "Serving Lucknow and Uttar Pradesh" },
+  { city: "Mumbai", line: "503, New Anant Bhavan, Masjid Bunder, Mumbai, Maharashtra", map: "https://www.google.com/maps/search/?api=1&query=503%20New%20Anant%20Bhavan%2C%20Masjid%20Bunder%2C%20Mumbai" },
+  { city: "Lucknow", line: "Triveni Nagar, Aliganj, Lucknow, Uttar Pradesh", map: "https://www.google.com/maps/search/?api=1&query=Triveni%20Nagar%2C%20Aliganj%2C%20Lucknow" },
 ];
 
 export const SOCIALS = [

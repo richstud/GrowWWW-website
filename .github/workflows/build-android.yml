@@ -78,7 +78,7 @@ jobs:
           mkdir -p ../out
           cp app/build/outputs/apk/debug/app-debug.apk "../out/GrowWWW-${VERSION_NAME}-test-${VERSION_CODE}.apk"
 
-      - name: Build signed release (AAB + APK)
+      - name: Build release AAB
         if: env.BUILD == 'release'
         working-directory: mobile-app/android
         env:
@@ -87,14 +87,19 @@ jobs:
           UPLOAD_KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
           UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
         run: |
-          test -n "$UPLOAD_KEYSTORE_BASE64" || { echo "Add the UPLOAD_* secrets first"; exit 1; }
-          echo "$UPLOAD_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
-          export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/upload.jks"
+          # With the UPLOAD_* secrets the bundle is signed here; without them it is
+          # left unsigned and signed with the upload key outside GitHub.
+          if [ -n "$UPLOAD_KEYSTORE_BASE64" ]; then
+            echo "$UPLOAD_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/upload.jks"
+            SUFFIX=""
+          else
+            SUFFIX="-unsigned"
+          fi
           chmod +x gradlew
-          ./gradlew --no-daemon bundleRelease assembleRelease
+          ./gradlew --no-daemon bundleRelease
           mkdir -p ../out
-          cp app/build/outputs/bundle/release/app-release.aab "../out/GrowWWW-${VERSION_NAME}-${VERSION_CODE}.aab"
-          cp app/build/outputs/apk/release/app-release.apk "../out/GrowWWW-${VERSION_NAME}-${VERSION_CODE}.apk"
+          cp app/build/outputs/bundle/release/*.aab "../out/GrowWWW-${VERSION_NAME}-${VERSION_CODE}${SUFFIX}.aab"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -102,11 +107,15 @@ jobs:
           path: mobile-app/out/*
 
       - name: Attach to a GitHub release
-        if: env.BUILD == 'test'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          TAG="app-test-${VERSION_CODE}"
-          gh release create "$TAG" out/*.apk --target "$GITHUB_SHA" --prerelease \
-            --title "GrowWWW app ${VERSION_NAME} (test build ${VERSION_CODE})" \
-            --notes "Test APK for the GrowWWW Android app. Install on a phone to try it before it goes to Google Play."
+          if [ "$BUILD" = "test" ]; then
+            gh release create "app-test-${VERSION_CODE}" out/* --target "$GITHUB_SHA" --prerelease \
+              --title "GrowWWW app ${VERSION_NAME} (test build ${VERSION_CODE})" \
+              --notes "Test APK for the GrowWWW Android app. Install on a phone to try it before it goes to Google Play."
+          else
+            gh release create "app-v${VERSION_NAME}-${VERSION_CODE}" out/* --target "$GITHUB_SHA" --prerelease \
+              --title "GrowWWW app ${VERSION_NAME} (Play Store build ${VERSION_CODE})" \
+              --notes "Release bundle for Google Play."
+          fi
