@@ -24,6 +24,13 @@ g = re.sub(r'versionName "[^"]*"', f'versionName "{version_name}"', g)
 
 signing = '''
     signingConfigs {
+        debug {
+            // Fixed test key kept in the repo, so each new test APK installs over the last one.
+            storeFile file("../../debug.keystore")
+            storePassword "android"
+            keyAlias "androiddebugkey"
+            keyPassword "android"
+        }
         release {
             def ks = System.getenv("UPLOAD_KEYSTORE_PATH")
             if (ks) {
