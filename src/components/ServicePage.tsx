@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Seo } from "@/components/Seo";
 import { InlineContactForm } from "@/components/InlineContactForm";
+import { PlayAppBanner } from "@/components/PlayAppBanner";
 import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
 import { serviceFaqSchema } from "@/components/ServiceSeoBlock";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -76,10 +77,12 @@ interface Props {
   extra?: { title: string; intro?: string; rows: { name: string; text?: string }[] };
   /** Short note shown under the lists, e.g. a risk disclaimer. */
   note?: string;
+  /** Shows the "GrowWWW is on Google Play" section before the enquiry form. */
+  appPromo?: "algo" | "software";
 }
 
 /** Shared layout for the four service pages. Copy, "what's included" and FAQs come from src/seo/seo.config.json. */
-export function ServicePage({ path, title, demo, formService, formHeading, extra, note }: Props) {
+export function ServicePage({ path, title, demo, formService, formHeading, extra, note, appPromo }: Props) {
   const cfg = (seo.pages as Record<string, Cfg>)[path];
   const contact = useSiteContent("contact");
   const others = SERVICE_LINKS.filter((s) => s.to !== path);
@@ -187,6 +190,8 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
           </ul>
         </div>
       </section>
+
+      {appPromo && <PlayAppBanner variant={appPromo} />}
 
       <section className="px-4 pt-4">
         <div className="container mx-auto max-w-7xl">

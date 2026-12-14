@@ -6,6 +6,7 @@ export default function AlgoTrading() {
     <ServicePage
       path="/services/algo-trading"
       demo={<AlgoDemo />}
+      appPromo="algo"
       formService="Algo trading software"
       formHeading="Tell us about the strategy you want automated"
       extra={{

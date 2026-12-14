@@ -1,3 +1,4 @@
+import { PlayAppBanner } from "@/components/PlayAppBanner";
 import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, MessageCircle } from "lucide-react";
@@ -225,6 +226,8 @@ export default function Home() {
           }}
         />
       )}
+
+      <PlayAppBanner />
 
       {/* FAQ */}
       <section className="border-t border-border px-4 py-20 md:py-24">

@@ -4,6 +4,7 @@ import { AppDemo } from "@/components/home/ServiceBento";
 export default function SoftwareSolutions() {
   return (
     <ServicePage
+      appPromo="software"
       path="/services/software-solutions"
       demo={<AppDemo />}
       formService="Mobile app (Android / iOS)"

@@ -1,11 +1,12 @@
 import { Link, useLocation } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, MessageCircle } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MessageCircle, Smartphone } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Seo } from "@/components/Seo";
 import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
 import { QuoteLink } from "@/components/QuoteLink";
 import { InlineContactForm } from "@/components/InlineContactForm";
+import { PlayAppBanner } from "@/components/PlayAppBanner";
 import { Figure, TopicSection, type FigureData, type TopicSectionData } from "@/components/TopicContent";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useSiteContent, waLink } from "@/lib/content";
@@ -18,7 +19,7 @@ import NotFound from "./NotFound";
  * scripts/prerender-seo.mjs writes the same content into the page's HTML for search engines.
  */
 type Topic = {
-  topic: "platform" | "guide" | "region" | "area";
+  topic: "platform" | "guide" | "region" | "area" | "app";
   h1: string; intro: string; description: string; keywords?: string;
   service?: string; serviceBase?: string; label?: string;
   published?: string; updated?: string;
@@ -30,6 +31,7 @@ type Topic = {
 const PAGES = seo.pages as Record<string, Partial<Topic>>;
 const ORIGIN = seo.site.origin;
 const ORG = { "@id": `${ORIGIN}/#organization` };
+const APP = (seo.site as { app?: { name: string; packageId: string; playUrl: string; os: string } }).app;
 
 const formatDate = (iso?: string) =>
   iso ? new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }) : "";
@@ -41,6 +43,8 @@ export default function TopicPage() {
   if (!page?.topic) return <NotFound />;
 
   const isGuide = page.topic === "guide";
+  const isApp = page.topic === "app";
+  const isAlgo = page.topic === "platform" || isGuide;
   const base = page.serviceBase ? PAGES[page.serviceBase] : undefined;
   const baseLabel = base?.label || base?.h1 || "Services";
   const url = ORIGIN + pathname;
@@ -72,6 +76,23 @@ export default function TopicPage() {
           keywords: page.keywords,
         }]
       : []),
+    ...(isApp && APP
+      ? [{
+          "@context": "https://schema.org",
+          "@type": "MobileApplication",
+          name: APP.name,
+          operatingSystem: APP.os,
+          applicationCategory: "BusinessApplication",
+          url,
+          installUrl: APP.playUrl,
+          downloadUrl: APP.playUrl,
+          description: page.description,
+          image: ORIGIN + "/images/app/app-home.webp",
+          screenshot: ["app-home", "app-algo", "app-services"].map((n) => `${ORIGIN}/images/app/${n}.webp`),
+          offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+          publisher: ORG,
+        }]
+      : []),
     ...(page.faqs?.length
       ? [{
           "@context": "https://schema.org",
@@ -90,18 +111,32 @@ export default function TopicPage() {
         title={page.h1}
         intro={page.intro}
         trail={page.serviceBase ? [{ label: baseLabel, to: page.serviceBase }] : []}
-        current={isGuide ? "Guide" : page.service}
+        current={isGuide ? "Guide" : isApp ? "Android app" : page.service}
         actions={
           <>
-            <QuoteLink className={primaryBtn}>
-              {isGuide ? "Talk to an algo developer" : "Get a free quote"} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-            </QuoteLink>
-            <a href={waLink(contact.whatsapp, `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my strategy.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+            {isApp && APP ? (
+              <a href={APP.playUrl} target="_blank" rel="noopener noreferrer" className={primaryBtn}>
+                <Smartphone className="h-4 w-4" /> Get it on Google Play
+              </a>
+            ) : (
+              <QuoteLink className={primaryBtn}>
+                {isGuide ? "Talk to an algo developer" : "Get a free quote"} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              </QuoteLink>
+            )}
+            <a href={waLink(contact.whatsapp, isApp ? "Hi GrowWWW, I found you through your app. I'd like to discuss a project." : `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my strategy.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
               <MessageCircle className="h-4 w-4" /> WhatsApp us
             </a>
           </>
         }
-        aside={page.figure ? <Figure figure={page.figure} /> : undefined}
+        aside={page.figure ? <Figure figure={page.figure} /> : isApp ? (
+          <div className="mx-auto flex justify-center gap-3">
+            {["app-home", "app-algo"].map((n, i) => (
+              <div key={n} className={`w-40 rounded-[1.8rem] border-[5px] border-[hsl(30_10%_14%)] bg-black shadow-[0_30px_60px_-25px_#000,0_0_0_1px_hsl(38_65%_62%/0.4)] sm:w-48 ${i ? "mt-10" : ""}`}>
+                <img src={`/images/app/${n}.webp`} alt={i ? "Live algo trading demo in the GrowWWW app" : "GrowWWW app home screen"} width={540} height={960} className="block w-full rounded-[1.4rem]" />
+              </div>
+            ))}
+          </div>
+        ) : undefined}
       >
         {isGuide && page.updated && (
           <p className="mt-6 text-sm text-muted-foreground">
@@ -113,6 +148,8 @@ export default function TopicPage() {
       {page.sections.map((s, i) => (
         <TopicSection key={s.h2} section={s} paper={i % 2 === 0} />
       ))}
+
+      {isAlgo && <PlayAppBanner variant="algo" />}
 
       {(page.topic === "platform" || page.topic === "guide") && <div className="px-4 pb-4 pt-2">
         <p className="container mx-auto max-w-7xl border-l-2 border-primary pl-5 text-sm leading-relaxed text-muted-foreground">
@@ -162,7 +199,7 @@ export default function TopicPage() {
         <div className="container mx-auto max-w-7xl">
           <InlineContactForm
             service={page.topic === "platform" || page.topic === "guide" ? "Algo trading software" : undefined}
-            heading={isGuide ? "Tell us about the strategy you want automated" : `Talk to us about ${page.service}`}
+            heading={isGuide ? "Tell us about the strategy you want automated" : isApp ? "Tell us about your project" : `Talk to us about ${page.service}`}
             subheading="Share a few details. We'll reply within 24–48 hours with a plan and a clear quote."
           />
         </div>

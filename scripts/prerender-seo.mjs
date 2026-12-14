@@ -140,6 +140,37 @@ function topicSchemas(path, page) {
   });
   return list;
 }
+// "GrowWWW is on Google Play" text - same copy as src/components/PlayAppBanner.tsx.
+const APP_COPY = {
+  default: ["GrowWWW is now on Google Play", "Carry GrowWWW in your pocket. Explore our software, website, automation and algo trading work, watch a live algo demo and send us your project in under a minute."],
+  algo: ["See an algo bot trade, live on your phone", "The free GrowWWW app has a live algo demo: watch a sample bot take an entry, set its stop loss and target, and exit on its own. Then send us your strategy from the app."],
+  software: ["Our own app is live on Google Play", "The GrowWWW app is an example of what we build: a fast Android app connected to our enquiry system. Download it, try it, and imagine your business in its place."],
+};
+const appHtml = (variant) => site.app
+  ? `<h2>${esc(APP_COPY[variant][0])}</h2><p>${esc(APP_COPY[variant][1])}</p><p><a href="${site.app.playUrl}">Get the GrowWWW app on Google Play</a> | <a href="${site.app.page}">About the GrowWWW app</a></p>`
+  : "";
+const appVariant = (path, page) =>
+  path === "/" ? "default"
+  : path === "/services/algo-trading" || page.topic === "platform" || page.topic === "guide" || page.serviceBase === "/services/algo-trading" ? "algo"
+  : path === "/services/software-solutions" || page.serviceBase === "/services/software-solutions" ? "software"
+  : null;
+function appSchema(path, page) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    name: site.app.name,
+    operatingSystem: site.app.os,
+    applicationCategory: "BusinessApplication",
+    url: site.origin + path,
+    installUrl: site.app.playUrl,
+    downloadUrl: site.app.playUrl,
+    description: page.description,
+    image: site.origin + "/images/app/app-home.webp",
+    screenshot: ["app-home", "app-algo", "app-services"].map((n) => `${site.origin}/images/app/${n}.webp`),
+    offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+    publisher: { "@id": site.organization["@id"] },
+  };
+}
 const faqHtml = (list) => `<h2>Frequently asked questions</h2>${list.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}`;
 
 function head({ path, title, description, noindex, keywords, image }) {
@@ -243,6 +274,12 @@ for (const [path, page] of Object.entries(pages)) {
     // Algo city pages: the same platform links as the algo service page.
     const platforms = pages[page.serviceBase]?.sections?.find((s) => s.links && s.h2.includes("platform"));
     if (platforms) extra += sectionHtml({ ...platforms, h2: `Algo development by platform for ${page.city} traders` });
+  }
+  const av = appVariant(path, page);
+  if (av) extra += appHtml(av);
+  if (page.topic === "app" && site.app) {
+    schemas.push(appSchema(path, page));
+    extra = `<p><a href="${site.app.playUrl}">Get the GrowWWW app on Google Play</a> (free, Android 8.0 or newer)</p>` + extra;
   }
   if (page.related) {
     extra += `<h2>Related</h2><ul>${page.related.filter((r) => pages[r]).map((r) => `<li><a href="${r}">${esc(pages[r].h1)}</a></li>`).join("")}</ul>`;

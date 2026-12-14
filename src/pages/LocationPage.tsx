@@ -6,6 +6,7 @@ import { Seo } from "@/components/Seo";
 import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
 import { QuoteLink } from "@/components/QuoteLink";
 import { InlineContactForm } from "@/components/InlineContactForm";
+import { PlayAppBanner } from "@/components/PlayAppBanner";
 import { ListSection, ProcessBand } from "@/components/ServicePage";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -230,6 +231,9 @@ export default function LocationPage() {
           </div>
         </div>
       </section>
+
+      {page.serviceBase === "/services/algo-trading" && <PlayAppBanner variant="algo" />}
+      {page.serviceBase === "/services/software-solutions" && <PlayAppBanner variant="software" />}
 
       <section className="px-4">
         <div className="container mx-auto max-w-6xl">
