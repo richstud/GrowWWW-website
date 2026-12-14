@@ -12,6 +12,8 @@ on:
     paths-ignore:
       - ".github/keepalive.txt"
       - "**.md"
+      - "mobile-app/**"
+      - ".github/workflows/build-android.yml"
   schedule:
     - cron: "23 22 * * 0"   # Monday 03:53 IST
   workflow_dispatch: {}

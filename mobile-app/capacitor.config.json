@@ -1,0 +1,6 @@
+{
+  "appId": "in.growwww.app",
+  "appName": "GrowWWW",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#0e0c0b" }
+}
