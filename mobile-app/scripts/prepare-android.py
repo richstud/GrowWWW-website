@@ -43,6 +43,6 @@ signing = '''
     }
 '''
 g = g.replace("    buildTypes {", signing + "    buildTypes {", 1)
-g = re.sub(r"(release \{\n)(\s*minifyEnabled)", r"\1            if (System.getenv("UPLOAD_KEYSTORE_PATH")) { signingConfig signingConfigs.release }\n\2", g, count=1)
+g = re.sub(r"(release \{\n)(\s*minifyEnabled)", r'\1            if (System.getenv("UPLOAD_KEYSTORE_PATH")) { signingConfig signingConfigs.release }\n\2', g, count=1)
 gradle.write_text(g)
 print(g)
