@@ -19,7 +19,7 @@ import NotFound from "./NotFound";
  * scripts/prerender-seo.mjs writes the same content into the page's HTML for search engines.
  */
 type Topic = {
-  topic: "platform" | "guide" | "region" | "area" | "app";
+  topic: "platform" | "guide" | "region" | "area" | "app" | "industry";
   h1: string; intro: string; description: string; keywords?: string;
   service?: string; serviceBase?: string; label?: string;
   published?: string; updated?: string;
@@ -198,7 +198,7 @@ export default function TopicPage() {
       <section className="px-4 pt-4">
         <div className="container mx-auto max-w-7xl">
           <InlineContactForm
-            service={page.topic === "platform" || page.topic === "guide" ? "Algo trading software" : undefined}
+            service={page.topic === "platform" || page.topic === "guide" ? "Algo trading software" : page.topic === "industry" ? "Mobile app (Android / iOS)" : undefined}
             heading={isGuide ? "Tell us about the strategy you want automated" : isApp ? "Tell us about your project" : `Talk to us about ${page.service}`}
             subheading="Share a few details. We'll reply within 24–48 hours with a plan and a clear quote."
           />

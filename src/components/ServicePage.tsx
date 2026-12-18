@@ -191,6 +191,30 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
         </div>
       </section>
 
+      {appPromo === "software" && (
+        <section className="px-4 pb-4 pt-12">
+          <div className="container mx-auto max-w-7xl">
+            <h2 className="font-display text-3xl md:text-4xl">Ready-made apps for your industry</h2>
+            <p className="mt-3 max-w-2xl text-muted-foreground">Working demo apps we brand with your name and logo, then publish on Google Play and the App Store for you.</p>
+            <ul className="mt-6 grid gap-3 md:grid-cols-3">
+              {[
+                ["/car-dealer-app-development", "Car dealer app", "Live stock, photos, EMI calculator and WhatsApp enquiries."],
+                ["/bus-booking-app-development", "Bus booking app", "Seat map, WhatsApp tickets, food pre-order and live tracking."],
+                ["/jewellery-app-development", "Jewellery store app", "Camera virtual try-on, live gold rate and savings plans."],
+              ].map(([to, label, text]) => (
+                <li key={to}>
+                  <Link to={to} className="group flex h-full flex-col rounded-2xl border border-border p-5 transition-colors hover:border-primary">
+                    <span className="font-display text-xl">{label}</span>
+                    <span className="mt-1 text-sm text-muted-foreground">{text}</span>
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">See the app <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {appPromo && <PlayAppBanner variant={appPromo} />}
 
       <section className="px-4 pt-4">

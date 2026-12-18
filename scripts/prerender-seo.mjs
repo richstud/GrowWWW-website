@@ -275,6 +275,10 @@ for (const [path, page] of Object.entries(pages)) {
     const platforms = pages[page.serviceBase]?.sections?.find((s) => s.links && s.h2.includes("platform"));
     if (platforms) extra += sectionHtml({ ...platforms, h2: `Algo development by platform for ${page.city} traders` });
   }
+  if (path === "/services/software-solutions") {
+    const ind = ["/car-dealer-app-development", "/bus-booking-app-development", "/jewellery-app-development"].filter((r) => pages[r]);
+    extra += `<h2>Ready-made apps for your industry</h2><p>Working demo apps we brand with your name and logo, then publish on Google Play and the App Store for you.</p><ul>${ind.map((r) => `<li><a href="${r}">${esc(pages[r].h1)}</a></li>`).join("")}</ul>`;
+  }
   const av = appVariant(path, page);
   if (av) extra += appHtml(av);
   if (page.topic === "app" && site.app) {
