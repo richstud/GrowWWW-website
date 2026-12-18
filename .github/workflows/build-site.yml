@@ -81,7 +81,9 @@ jobs:
           else
             mkdir out && git -C out init -q -b deploy && git -C out remote add origin "$REPO"
           fi
-          rsync -a --delete --exclude .git dist/ out/
+          # --checksum: compare contents, not size and time, so pages whose only change is the
+          # new asset file name (same length) are still copied.
+          rsync -a --checksum --delete --exclude .git dist/ out/
           cd out
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
