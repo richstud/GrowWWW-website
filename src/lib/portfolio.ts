@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { publicFileUrl, supabase } from "@/integrations/supabase/client";
+import { readWithFallback } from "@/lib/snapshot";
 import type { Tables } from "@/integrations/supabase/types";
 
 export type Project = Tables<"portfolio_projects">;
@@ -19,7 +20,15 @@ export function usePortfolio(opts: { featuredOnly?: boolean; limit?: number } = 
         .order("created_at", { ascending: false });
       if (opts.featuredOnly) q = q.eq("is_featured", true);
       if (opts.limit) q = q.limit(opts.limit);
-      const { data, error } = await q;
+      const { data, error } = await readWithFallback(
+        "portfolio_projects",
+        () => q,
+        (rows) => {
+          let r = opts.featuredOnly ? rows.filter((p) => p.is_featured) : rows;
+          if (opts.limit) r = r.slice(0, opts.limit);
+          return { data: r, error: null };
+        },
+      );
       if (error) throw error;
       return data as Project[];
     },
@@ -31,7 +40,11 @@ export function useProject(slug?: string) {
     queryKey: ["portfolio-project", slug],
     enabled: !!slug,
     queryFn: async () => {
-      const { data, error } = await supabase.from("portfolio_projects").select("*").eq("slug", slug!).maybeSingle();
+      const { data, error } = await readWithFallback(
+        "portfolio_projects",
+        () => supabase.from("portfolio_projects").select("*").eq("slug", slug!).maybeSingle(),
+        (rows) => ({ data: rows.find((r) => r.slug === slug) ?? null, error: null }),
+      );
       if (error) throw error;
       return data as Project | null;
     },

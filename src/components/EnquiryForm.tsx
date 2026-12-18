@@ -39,6 +39,7 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
   const startedAt = useRef(Date.now());
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState("");
+  const [sendFailed, setSendFailed] = useState(false);
   const [form, setForm] = useState({
     name: "",
     phone: "",
@@ -63,11 +64,18 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
     if (!form.name.trim()) return setError("Please enter your name.");
     if (!form.phone.trim() && !form.email.trim()) return setError("Please add a phone number or email so we can reply.");
     setState("sending");
-    const { data, error: fnError } = await supabase.functions.invoke("submit-enquiry", {
-      body: { ...form, source_page: pathname, elapsed_ms: Date.now() - startedAt.current },
-    });
+    // Some Indian networks block the form server; give up after 12 s and offer WhatsApp instead.
+    const { data, error: fnError } = await Promise.race([
+      supabase.functions.invoke("submit-enquiry", {
+        body: { ...form, source_page: pathname, elapsed_ms: Date.now() - startedAt.current },
+      }),
+      new Promise<{ data: null; error: Error }>((resolve) =>
+        setTimeout(() => resolve({ data: null, error: new Error("timeout") }), 12000),
+      ),
+    ]);
     if (fnError || !data?.ok) {
-      let msg = "Couldn't send right now. Please call or WhatsApp us.";
+      setSendFailed(true);
+      let msg = "Couldn't send from this network. Tap below to send the same details on WhatsApp.";
       try {
         const body = await (fnError as { context?: Response })?.context?.json();
         if (body?.error) msg = body.error;
@@ -176,6 +184,30 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
               <p className="rounded-lg border border-destructive/40 bg-destructive/10 px-3 py-2 text-sm text-destructive-foreground" role="alert">
                 {error}
               </p>
+            )}
+            {sendFailed && (
+              <a
+                href={waLink(
+                  contact.whatsapp,
+                  [
+                    "Hi GrowWWW, I'd like to discuss a project.",
+                    `Name: ${form.name}`,
+                    form.phone && `Phone: ${form.phone}`,
+                    form.email && `Email: ${form.email}`,
+                    form.company && `Company: ${form.company}`,
+                    form.service && `Need: ${form.service}`,
+                    form.budget && `Budget: ${form.budget}`,
+                    form.message && `Details: ${form.message}`,
+                  ]
+                    .filter(Boolean)
+                    .join("\n"),
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#25D366] px-5 py-3 text-sm font-semibold text-black"
+              >
+                <MessageCircle className="h-4 w-4" /> Send these details on WhatsApp
+              </a>
             )}
             <button
               type="submit"

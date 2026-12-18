@@ -2,6 +2,7 @@
 // so the site still renders correctly if the database is slow or unreachable.
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
+import { readWithFallback } from "@/lib/snapshot";
 import seo from "@/seo/seo.config.json";
 
 export type Hero = {
@@ -58,7 +59,11 @@ export function useSiteContent<K extends ContentKey>(key: K): (typeof DEFAULTS)[
   const { data } = useQuery({
     queryKey: ["site-content"],
     queryFn: async () => {
-      const { data, error } = await supabase.from("site_content").select("key, value");
+      const { data, error } = await readWithFallback(
+        "site_content",
+        () => supabase.from("site_content").select("key, value"),
+        (rows) => ({ data: rows, error: null }),
+      );
       if (error) throw error;
       return Object.fromEntries((data || []).map((r) => [r.key, r.value])) as Record<string, unknown>;
     },

@@ -8,6 +8,7 @@ import { Footer } from "@/components/Footer";
 import { InlineContactForm } from "@/components/InlineContactForm";
 import { PageHero } from "@/components/PageHero";
 import { supabase } from "@/integrations/supabase/client";
+import { readWithFallback } from "@/lib/snapshot";
 import { withClientLogoDisplayUrls } from "@/lib/clientLogoUrls";
 import { projectImage, usePortfolio, type Project } from "@/lib/portfolio";
 import { cn } from "@/lib/utils";
@@ -71,7 +72,11 @@ export default function Portfolio() {
   const { data: clients = [] } = useQuery({
     queryKey: ["client-logos"],
     queryFn: async () => {
-      const { data, error } = await supabase.from("client_logos").select("*").order("display_order");
+      const { data, error } = await readWithFallback(
+        "client_logos",
+        () => supabase.from("client_logos").select("*").order("display_order", { ascending: true }),
+        (rows) => ({ data: rows, error: null }),
+      );
       if (error) throw error;
       return withClientLogoDisplayUrls(data || []);
     },

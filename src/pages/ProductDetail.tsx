@@ -6,6 +6,7 @@ import { Seo } from "@/components/Seo";
 import { Footer } from "@/components/Footer";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
+import { readWithFallback } from "@/lib/snapshot";
 import { Button } from "@/components/ui/button";
 import { QuoteLink } from "@/components/QuoteLink";
 import { youTubeId } from "@/lib/youtube";
@@ -85,7 +86,11 @@ export default function ProductDetail() {
   const { data: fetched, isLoading, isSuccess } = useQuery({
     queryKey: ["product", slug],
     queryFn: async () => {
-      const { data, error } = await supabase.from("products").select("*").eq("slug", slug!).maybeSingle();
+      const { data, error } = await readWithFallback(
+        "products",
+        () => supabase.from("products").select("*").eq("slug", slug!).maybeSingle(),
+        (rows) => ({ data: rows.find((r) => r.slug === slug) ?? null, error: null }),
+      );
       if (error) throw error;
       return data;
     },
