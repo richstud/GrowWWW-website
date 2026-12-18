@@ -146,7 +146,7 @@ const APP_COPY = {
   algo: ["See an algo bot trade, live on your phone", "The free GrowWWW app has a live algo demo: watch a sample bot take an entry, set its stop loss and target, and exit on its own. Then send us your strategy from the app."],
   software: ["Our own app is live on Google Play", "The GrowWWW app is an example of what we build: a fast Android app connected to our enquiry system. Download it, try it, and imagine your business in its place."],
 };
-const appHtml = (variant) => site.app
+const appHtml = (variant) => site.app?.live
   ? `<h2>${esc(APP_COPY[variant][0])}</h2><p>${esc(APP_COPY[variant][1])}</p><p><a href="${site.app.playUrl}">Get the GrowWWW app on Google Play</a> | <a href="${site.app.page}">About the GrowWWW app</a></p>`
   : "";
 const appVariant = (path, page) =>
@@ -231,6 +231,7 @@ const write = (file, html) => {
 console.log("Prerendering SEO pages...");
 const extraUrls = [];
 for (const [path, page] of Object.entries(pages)) {
+  if (page.topic === "app" && !site.app?.live) continue; // published once the app is approved on Google Play
   const schemas = [];
   let extra = "";
   if (page.service) schemas.push(serviceSchema(path, page));
@@ -364,7 +365,7 @@ write(
 
 const today = new Date().toISOString().slice(0, 10);
 const urls = [
-  ...Object.entries(pages).map(([path, p]) => ({ path, priority: p.priority ?? 0.7, lastmod: today })),
+  ...Object.entries(pages).filter(([, p]) => p.topic !== "app" || site.app?.live).map(([path, p]) => ({ path, priority: p.priority ?? 0.7, lastmod: today })),
   ...extraUrls,
 ]
   .map(

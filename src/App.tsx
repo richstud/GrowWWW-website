@@ -32,7 +32,8 @@ const TopicPage = lazy(() => import("./pages/TopicPage"));
 /** Every city page in the SEO config (web design + one page per service per city). */
 const CITY_PAGES = Object.entries(seo.pages as Record<string, { city?: string }>).filter(([, p]) => p.city).map(([path]) => path);
 /** Algo trading platform pages and guides in the SEO config. */
-const TOPIC_PAGES = Object.entries(seo.pages as Record<string, { topic?: string }>).filter(([, p]) => p.topic).map(([path]) => path);
+const APP_LIVE = !!(seo.site as { app?: { live?: boolean } }).app?.live;
+const TOPIC_PAGES = Object.entries(seo.pages as Record<string, { topic?: string }>).filter(([, p]) => p.topic && (p.topic !== "app" || APP_LIVE)).map(([path]) => path);
 
 /** Same logo screen as the one in index.html, shown while a page's file downloads. */
 const PageLoading = () => (

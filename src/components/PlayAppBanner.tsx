@@ -8,7 +8,7 @@ import seo from "@/seo/seo.config.json";
  * scripts/prerender-seo.mjs writes the same text into those pages' HTML for search engines.
  */
 type Variant = "default" | "algo" | "software";
-const APP = (seo.site as { app?: { playUrl: string; page: string } }).app;
+const APP = (seo.site as { app?: { playUrl: string; page: string; live?: boolean } }).app;
 
 const COPY: Record<Variant, { title: string; text: string; points: string[]; shot: string; alt: string }> = {
   default: {
@@ -35,7 +35,8 @@ const COPY: Record<Variant, { title: string; text: string; points: string[]; sho
 };
 
 export function PlayAppBanner({ variant = "default" }: { variant?: Variant }) {
-  if (!APP) return null;
+  // Hidden until the app is approved on Google Play (site.app.live in seo.config.json).
+  if (!APP || !APP.live) return null;
   const c = COPY[variant];
   return (
     <section className="px-4 py-16 md:py-20" aria-labelledby={`play-app-${variant}`}>

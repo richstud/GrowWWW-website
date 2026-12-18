@@ -413,7 +413,8 @@
       "packageId": "in.growwww.app",
       "playUrl": "https://play.google.com/store/apps/details?id=in.growwww.app",
       "page": "/app",
-      "os": "Android 8.0 or newer"
+      "os": "Android 8.0 or newer",
+      "live": false
     }
   },
   "pages": {
