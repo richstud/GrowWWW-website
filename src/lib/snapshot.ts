@@ -1,40 +1,56 @@
-// Some Indian networks (Jio, Airtel, ACT and others) block or hang requests to *.supabase.co.
-// Every build saves a copy of the public tables to /data/<table>.json on growwww.in itself
-// (scripts/snapshot-data.mjs). Public pages read live data first and fall back to that copy
-// when the live request fails or is too slow, so visitors on those networks still see everything.
+// Public data for the website: products, portfolio, client logos and site text.
+//
+// Every build saves a copy of these tables into the page code (scripts/snapshot-data.mjs), so pages
+// show them instantly. The live database is read in the background and replaces the copy when it
+// answers. If it can't be reached (some Indian networks block *.supabase.co) or is down, the copy
+// stays - the website never waits on the database.
+//
+// Reads use plain web requests, not the Supabase library, so visitors don't download it.
+import savedData from "@/generated/snapshot.json";
+import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "@/integrations/supabase/config";
 
 export type SnapshotTable = "products" | "portfolio_projects" | "client_logos" | "site_content";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Row = any;
 
-const cache: Partial<Record<SnapshotTable, Promise<Row[]>>> = {};
+const SAVED = savedData as unknown as Partial<Record<SnapshotTable, Row[]>>;
 
-export function snapshot(table: SnapshotTable): Promise<Row[]> {
-  if (!cache[table]) {
-    cache[table] = fetch(`/data/${table}.json`, { cache: "no-cache" })
-      .then((r) => (r.ok ? r.json() : []))
-      .then((rows) => (Array.isArray(rows) ? rows : []))
-      .catch(() => []);
-  }
-  return cache[table]!;
+/** The copy saved at build time. */
+export const snapshot = (table: SnapshotTable): Row[] => SAVED[table] ?? [];
+/** The saved copy for React Query's placeholderData: undefined when there is none, so pages show their loading state. */
+export const saved = (table: SnapshotTable): Row[] | undefined => (SAVED[table]?.length ? SAVED[table] : undefined);
+
+export const ACTIVE_PRODUCTS = "select=*&is_active=eq.true&order=display_order.asc";
+export const PUBLISHED_PROJECTS = "select=*&is_published=eq.true&order=is_featured.desc,display_order.asc,created_at.desc";
+export const CLIENT_LOGOS = "select=*&order=display_order.asc";
+
+const HEADERS = { apikey: SUPABASE_PUBLISHABLE_KEY, Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}` };
+
+/** Read rows from the live database (PostgREST query string), giving up after `ms`. */
+export async function liveRows(table: SnapshotTable, query: string, ms = 6000): Promise<Row[]> {
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${query}`, { headers: HEADERS, signal: AbortSignal.timeout(ms) });
+  if (!res.ok) throw new Error(`${table}: HTTP ${res.status}`);
+  return res.json();
 }
 
-const timeout = (ms: number) =>
-  new Promise<never>((_, reject) => setTimeout(() => reject(new Error("timeout")), ms));
-
-/** Run a live read; if it errors or takes longer than `ms`, use the copy saved at build time. */
-export async function readWithFallback<T>(
-  table: SnapshotTable,
-  live: () => PromiseLike<{ data: unknown; error: unknown }>,
-  fromSnapshot: (rows: Row[]) => T,
-  ms = 3500,
-): Promise<T> {
+/** Live rows, or the saved copy (shaped by `fromSnapshot`) if the database can't be reached. */
+export async function readWithFallback<T>(table: SnapshotTable, query: string, fromLive: (rows: Row[]) => T, fromSnapshot: (rows: Row[]) => T): Promise<T> {
   try {
-    const res = await Promise.race([Promise.resolve(live()), timeout(ms)]);
-    if (res.error) throw res.error;
-    return res.data as T;
+    return fromLive(await liveRows(table, query));
   } catch {
-    return fromSnapshot(await snapshot(table));
+    return fromSnapshot(snapshot(table));
   }
+}
+
+/** Call a Supabase edge function with the public key. Returns its JSON body and HTTP status. */
+export async function invokeFunction(name: string, body: unknown, ms = 12000): Promise<{ ok: boolean; status: number; data: Row }> {
+  const res = await fetch(`${SUPABASE_URL}/functions/v1/${name}`, {
+    method: "POST",
+    headers: { ...HEADERS, "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(ms),
+  });
+  const data = await res.json().catch(() => null);
+  return { ok: res.ok, status: res.status, data };
 }

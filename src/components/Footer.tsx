@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 import { Mail, Phone, MapPin, MessageCircle, Facebook, Instagram, Youtube, ArrowUpRight, Clock, Link2 } from "lucide-react";
 import logo from "@/assets/growww-logo-full.webp";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
 import { telLink, useSiteContent, waLink } from "@/lib/content";
 
 const quickLinks = [

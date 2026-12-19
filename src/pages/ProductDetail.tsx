@@ -4,9 +4,9 @@ import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
 import { InlineContactForm } from "@/components/InlineContactForm";
 import { Seo } from "@/components/Seo";
 import { Footer } from "@/components/Footer";
-import { useQuery } from "@tanstack/react-query";
-import { supabase } from "@/integrations/supabase/client";
-import { readWithFallback } from "@/lib/snapshot";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { LiteYouTube } from "@/components/LiteYouTube";
+import { readWithFallback, snapshot } from "@/lib/snapshot";
 import { Button } from "@/components/ui/button";
 import { QuoteLink } from "@/components/QuoteLink";
 import { youTubeId } from "@/lib/youtube";
@@ -35,19 +35,7 @@ function PlainText({ text }: { text: string }) {
 
 function VideoPlayer({ url }: { url: string }) {
   const yt = youTubeId(url);
-  if (yt) {
-    return (
-      <div className="aspect-video w-full rounded-lg overflow-hidden">
-        <iframe
-          className="w-full h-full"
-          src={`https://www.youtube-nocookie.com/embed/${yt}?rel=0`}
-          title="Product video"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        />
-      </div>
-    );
-  }
+  if (yt) return <LiteYouTube id={yt} title="Product video" />;
   const vimeo = url.match(/vimeo\.com\/(\d+)/);
   if (vimeo) {
     return (
@@ -83,17 +71,23 @@ function builtInProduct(slug?: string) {
 export default function ProductDetail() {
   const { slug } = useParams();
   const fallback = builtInProduct(slug);
+  const queryClient = useQueryClient();
+  // Shown at once: the product from the list already loaded, the copy written into this page, or the
+  // copy saved at build time. The live database replaces it when it answers.
+  const known = () =>
+    (queryClient.getQueryData<{ slug: string }[]>(["products"]) || []).find((p) => p.slug === slug) ||
+    fallback ||
+    snapshot("products").find((p) => p.slug === slug);
   const { data: fetched, isLoading, isSuccess } = useQuery({
     queryKey: ["product", slug],
-    queryFn: async () => {
-      const { data, error } = await readWithFallback(
+    queryFn: () =>
+      readWithFallback(
         "products",
-        () => supabase.from("products").select("*").eq("slug", slug!).maybeSingle(),
-        (rows) => ({ data: rows.find((r) => r.slug === slug) ?? null, error: null }),
-      );
-      if (error) throw error;
-      return data;
-    },
+        `select=*&slug=eq.${encodeURIComponent(slug!)}&limit=1`,
+        (rows) => rows[0] ?? null,
+        (rows) => rows.find((r) => r.slug === slug) ?? null,
+      ),
+    placeholderData: known,
     enabled: !!slug,
   });
   // Live data when it arrives; otherwise the copy built into the page.
@@ -138,6 +132,15 @@ export default function ProductDetail() {
             intro={product.short_description || undefined}
             trail={[{ label: "Products", to: "/products" }]}
             current={product.name}
+            aside={
+              product.video_url ? (
+                <div className="overflow-hidden rounded-[1.75rem] border border-border shadow-2xl">
+                  <VideoPlayer url={product.video_url} />
+                </div>
+              ) : product.thumbnail_url ? (
+                <img src={product.thumbnail_url} alt={product.name} className="w-full rounded-[1.75rem] border border-border object-cover" />
+              ) : undefined
+            }
             actions={
               <>
                 <QuoteLink className={primaryBtn}>Ask for a demo</QuoteLink>
@@ -150,14 +153,6 @@ export default function ProductDetail() {
           />
           <section className="px-4 pb-16">
             <div className="container mx-auto max-w-5xl space-y-10">
-              {product.video_url && (
-                <div className="overflow-hidden rounded-[1.75rem] border border-border">
-                  <VideoPlayer url={product.video_url} />
-                </div>
-              )}
-              {!product.video_url && product.thumbnail_url && (
-                <img src={product.thumbnail_url} alt={product.name} className="w-full rounded-[1.75rem] border border-border object-cover" />
-              )}
               {product.description && (
                 <PlainText text={product.description} />
               )}

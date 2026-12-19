@@ -9,7 +9,8 @@ import Home from "./pages/Home";
 import { Analytics } from "./components/Analytics";
 import { WhatsAppButton } from "./components/WhatsAppButton";
 import { ScrollToTop } from "./components/ScrollToTop";
-import seo from "./seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
 
 const About = lazy(() => import("./pages/About"));
 const Portfolio = lazy(() => import("./pages/Portfolio"));

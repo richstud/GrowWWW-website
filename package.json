@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "node scripts/snapshot-data.mjs && vite build && node scripts/prerender-seo.mjs",
+    "dev": "node scripts/seo-meta.mjs && node scripts/snapshot-data.mjs && vite",
+    "build": "node scripts/seo-meta.mjs && node scripts/snapshot-data.mjs && vite build && node scripts/prerender-seo.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview"

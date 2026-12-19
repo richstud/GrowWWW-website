@@ -4,7 +4,8 @@ import { motion } from "framer-motion";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
 import { projectImage, usePortfolio, type Project } from "@/lib/portfolio";
 import { useSiteContent } from "@/lib/content";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
 
 /** A portfolio card used on the homepage and the portfolio page. */
 export const ProjectCard = ({ p, large = false }: { p: Project; large?: boolean }) => (

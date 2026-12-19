@@ -1,9 +1,9 @@
 // Editable site content (admin panel -> Site content). Every key has a built-in default,
 // so the site still renders correctly if the database is slow or unreachable.
 import { useQuery } from "@tanstack/react-query";
-import { supabase } from "@/integrations/supabase/client";
-import { readWithFallback } from "@/lib/snapshot";
-import seo from "@/seo/seo.config.json";
+import { readWithFallback, saved } from "@/lib/snapshot";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
 
 export type Hero = {
   eyebrow: string;
@@ -55,17 +55,15 @@ export const DEFAULTS = {
 
 export type ContentKey = keyof typeof DEFAULTS;
 
+const toMap = (rows: { key: string; value: unknown }[]) => Object.fromEntries((rows || []).map((r) => [r.key, r.value])) as Record<string, unknown>;
+
 export function useSiteContent<K extends ContentKey>(key: K): (typeof DEFAULTS)[K] {
   const { data } = useQuery({
     queryKey: ["site-content"],
-    queryFn: async () => {
-      const { data, error } = await readWithFallback(
-        "site_content",
-        () => supabase.from("site_content").select("key, value"),
-        (rows) => ({ data: rows, error: null }),
-      );
-      if (error) throw error;
-      return Object.fromEntries((data || []).map((r) => [r.key, r.value])) as Record<string, unknown>;
+    queryFn: () => readWithFallback("site_content", "select=key,value", toMap, toMap),
+    placeholderData: () => {
+      const rows = saved("site_content");
+      return rows ? toMap(rows) : undefined;
     },
     staleTime: 5 * 60 * 1000,
   });

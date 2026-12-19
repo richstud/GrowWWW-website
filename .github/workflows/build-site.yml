@@ -49,7 +49,7 @@ jobs:
           test -f dist/.htaccess
           test -f dist/sitemap.xml
           ls dist/assets | head
-          ls -l dist/data || echo "No data copy saved"
+          grep -o "\"[a-z_]*\":\[" src/generated/snapshot.json || echo "No data copy saved"
           echo "Pages: $(find dist -name '*.html' | wc -l)"
 
       - name: Add the server copy script

@@ -6,22 +6,14 @@ import { Seo } from "@/components/Seo";
 import { Footer } from "@/components/Footer";
 import { PageHero } from "@/components/PageHero";
 import { InlineContactForm } from "@/components/InlineContactForm";
-import { supabase } from "@/integrations/supabase/client";
-import { readWithFallback } from "@/lib/snapshot";
+import { ACTIVE_PRODUCTS, readWithFallback, saved } from "@/lib/snapshot";
 import { youTubeThumb } from "@/lib/youtube";
 
 export default function Products() {
   const { data: products = [], isLoading } = useQuery({
     queryKey: ["products"],
-    queryFn: async () => {
-      const { data, error } = await readWithFallback(
-        "products",
-        () => supabase.from("products").select("*").eq("is_active", true).order("display_order"),
-        (rows) => ({ data: rows, error: null }),
-      );
-      if (error) throw error;
-      return data;
-    },
+    queryFn: () => readWithFallback("products", ACTIVE_PRODUCTS, (r) => r, (r) => r),
+    placeholderData: () => saved("products"),
   });
 
   return (

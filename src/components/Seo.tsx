@@ -1,5 +1,6 @@
 import { useEffect } from "react";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
 
 type SeoPage = { title: string; description: string; service?: string; keywords?: string; city?: string; areaServed?: string | object };
 const pages = seo.pages as Record<string, SeoPage>;

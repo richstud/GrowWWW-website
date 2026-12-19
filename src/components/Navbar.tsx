@@ -4,8 +4,7 @@ import { useState } from "react";
 import { AnimatedLogo } from "./AnimatedLogo";
 import { useSiteContent } from "@/lib/content";
 import { useQuery } from "@tanstack/react-query";
-import { supabase } from "@/integrations/supabase/client";
-import { readWithFallback } from "@/lib/snapshot";
+import { ACTIVE_PRODUCTS, readWithFallback, saved } from "@/lib/snapshot";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -19,17 +18,11 @@ export const Navbar = () => {
   const location = useLocation();
   const announcement = useSiteContent("announcement");
 
-  const { data: products = [] } = useQuery({
-    queryKey: ["products-nav"],
-    queryFn: async () => {
-      const { data, error } = await readWithFallback(
-        "products",
-        () => supabase.from("products").select("id, name, slug, short_description").eq("is_active", true).order("display_order"),
-        (rows) => ({ data: rows.map(({ id, name, slug, short_description }) => ({ id, name, slug, short_description })), error: null }),
-      );
-      if (error) throw error;
-      return data;
-    },
+  // Same query as the Products page, so the list is fetched once and shared.
+  const { data: products = [] } = useQuery<{ id: string; name: string; slug: string; short_description: string | null }[]>({
+    queryKey: ["products"],
+    queryFn: () => readWithFallback("products", ACTIVE_PRODUCTS, (r) => r, (r) => r),
+    placeholderData: () => saved("products"),
   });
 
   const navigation = [

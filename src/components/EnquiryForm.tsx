@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { CheckCircle2, Loader2, MessageCircle, Send } from "lucide-react";
-import { supabase } from "@/integrations/supabase/client";
+import { invokeFunction } from "@/lib/snapshot";
 import { useSiteContent, waLink } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
@@ -65,23 +65,18 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
     if (!form.phone.trim() && !form.email.trim()) return setError("Please add a phone number or email so we can reply.");
     setState("sending");
     // Some Indian networks block the form server; give up after 12 s and offer WhatsApp instead.
-    const { data, error: fnError } = await Promise.race([
-      supabase.functions.invoke("submit-enquiry", {
-        body: { ...form, source_page: pathname, elapsed_ms: Date.now() - startedAt.current },
-      }),
-      new Promise<{ data: null; error: Error }>((resolve) =>
-        setTimeout(() => resolve({ data: null, error: new Error("timeout") }), 12000),
-      ),
-    ]);
-    if (fnError || !data?.ok) {
-      setSendFailed(true);
-      let msg = "Couldn't send from this network. Tap below to send the same details on WhatsApp.";
-      try {
-        const body = await (fnError as { context?: Response })?.context?.json();
-        if (body?.error) msg = body.error;
-      } catch {
-        /* keep default */
-      }
+    let result: { ok: boolean; data: { ok?: boolean; error?: string } | null } = { ok: false, data: null };
+    try {
+      result = await invokeFunction("submit-enquiry", { ...form, source_page: pathname, elapsed_ms: Date.now() - startedAt.current });
+    } catch {
+      /* network blocked, offline or timed out */
+    }
+    const data = result.data;
+    if (!result.ok || !data?.ok) {
+      // A message from the server (e.g. "Please check your email address") is shown as it is;
+      // anything else means the form couldn't be sent, so offer WhatsApp.
+      if (!data?.error) setSendFailed(true);
+      const msg = data?.error || "Couldn't send from this network. Tap below to send the same details on WhatsApp.";
       setError(msg);
       setState("idle");
       return;

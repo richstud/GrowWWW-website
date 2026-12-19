@@ -1,8 +1,6 @@
-import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { supabase } from "@/integrations/supabase/client";
-import { readWithFallback } from "@/lib/snapshot";
-import { useEffect } from "react";
-import { withClientLogoDisplayUrls } from "@/lib/clientLogoUrls";
+import { useQuery } from "@tanstack/react-query";
+import { CLIENT_LOGOS, readWithFallback, saved } from "@/lib/snapshot";
+import { withClientLogoDisplayUrls, withClientLogoDisplayUrlsSync } from "@/lib/clientLogoUrls";
 
 interface ClientLogo {
   id: string;
@@ -41,29 +39,12 @@ interface Props {
 export const ClientLogos = ({ variant = "full" }: Props) => {
   const { data, isLoading, isError } = useQuery({
     queryKey: ["client-logos"],
-    queryFn: async () => {
-      const { data, error } = await readWithFallback(
-        "client_logos",
-        () => supabase.from("client_logos").select("*").order("display_order", { ascending: true }),
-        (rows) => ({ data: rows, error: null }),
-      );
-      if (error) throw error;
-      return withClientLogoDisplayUrls((data || []) as ClientLogo[]);
+    queryFn: () => readWithFallback("client_logos", CLIENT_LOGOS, (r) => r, (r) => r).then((rows) => withClientLogoDisplayUrls(rows as ClientLogo[])),
+    placeholderData: () => {
+      const rows = saved("client_logos");
+      return rows ? withClientLogoDisplayUrlsSync(rows as ClientLogo[]) : undefined;
     },
   });
-
-  const queryClient = useQueryClient();
-  useEffect(() => {
-    const channel = supabase
-      .channel("schema-db-changes")
-      .on("postgres_changes", { event: "*", schema: "public", table: "client_logos" }, () => {
-        queryClient.invalidateQueries({ queryKey: ["client-logos"] });
-      })
-      .subscribe();
-    return () => {
-      supabase.removeChannel(channel);
-    };
-  }, [queryClient]);
 
   const logos = data && data.length > 0 ? data : isLoading && !isError ? [] : fallbackLogos;
   const compact = variant === "compact";
