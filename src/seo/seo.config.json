@@ -733,6 +733,46 @@
               "to": "/algo-trading/backtesting-software-development",
               "label": "Backtesting software development",
               "text": "Test a strategy on years of data before a single rupee is at risk."
+            },
+            {
+              "to": "/algo-trading/ninjatrader-developer",
+              "label": "NinjaTrader 8 developer",
+              "text": "NinjaScript indicators and automated futures strategies."
+            },
+            {
+              "to": "/algo-trading/tradestation-easylanguage-developer",
+              "label": "TradeStation EasyLanguage developer",
+              "text": "Strategies, indicators, RadarScreen and TradeStation API bots."
+            },
+            {
+              "to": "/algo-trading/thinkorswim-thinkscript-developer",
+              "label": "thinkScript & thinkorswim developer",
+              "text": "Studies, scans and Schwab Trader API bots."
+            },
+            {
+              "to": "/algo-trading/alpaca-trading-bot-developer",
+              "label": "Alpaca API trading bots",
+              "text": "Python bots for US stocks, options and crypto."
+            },
+            {
+              "to": "/algo-trading/quantconnect-developer",
+              "label": "QuantConnect developer",
+              "text": "LEAN algorithms in Python or C#, backtested and live."
+            },
+            {
+              "to": "/algo-trading/mt4-expert-advisor-developer",
+              "label": "MT4 Expert Advisor developer",
+              "text": "MQL4 EAs, indicators and MT4 to MT5 conversion."
+            },
+            {
+              "to": "/algo-trading/ctrader-cbot-developer",
+              "label": "cTrader cBot developer",
+              "text": "cBots and indicators in C# on cTrader Automate."
+            },
+            {
+              "to": "/algo-trading/crypto-trading-bot-developer",
+              "label": "Crypto trading bot developer",
+              "text": "Binance, Bybit, OKX, Coinbase and Kraken bots."
             }
           ]
         },
@@ -3595,6 +3635,7 @@
         }
       ],
       "related": [
+        "/international/white-label-development-for-agencies",
         "/international/software-development-company-uk",
         "/international/software-development-company-europe",
         "/international/software-development-company-australia-new-zealand"
@@ -3736,6 +3777,7 @@
         }
       ],
       "related": [
+        "/international/white-label-development-for-agencies",
         "/international/software-development-company-usa",
         "/international/software-development-company-europe",
         "/international/software-development-company-australia-new-zealand"
@@ -4024,6 +4066,7 @@
         }
       ],
       "related": [
+        "/international/white-label-development-for-agencies",
         "/international/software-development-company-usa",
         "/international/software-development-company-uk",
         "/international/software-development-company-europe"
@@ -4062,6 +4105,61 @@
               "to": "/international/software-development-company-australia-new-zealand",
               "label": "Australia and New Zealand",
               "text": "Our morning is your afternoon."
+            }
+          ]
+        },
+        {
+          "h2": "Specialist work for international clients",
+          "links": [
+            {
+              "to": "/international/white-label-development-for-agencies",
+              "label": "White label development for agencies",
+              "text": "Websites, apps, SEO and automation delivered under your brand."
+            },
+            {
+              "to": "/algo-trading/ninjatrader-developer",
+              "label": "NinjaTrader 8 developer",
+              "text": "NinjaScript indicators and automated futures strategies."
+            },
+            {
+              "to": "/algo-trading/tradestation-easylanguage-developer",
+              "label": "TradeStation EasyLanguage developer",
+              "text": "Strategies, indicators and TradeStation API bots."
+            },
+            {
+              "to": "/algo-trading/thinkorswim-thinkscript-developer",
+              "label": "thinkorswim & Schwab API developer",
+              "text": "thinkScript studies and scans, plus automated Schwab API bots."
+            },
+            {
+              "to": "/algo-trading/alpaca-trading-bot-developer",
+              "label": "Alpaca API trading bots",
+              "text": "Python bots for US stocks, options and crypto."
+            },
+            {
+              "to": "/algo-trading/quantconnect-developer",
+              "label": "QuantConnect developer",
+              "text": "LEAN algorithms in Python or C#."
+            },
+            {
+              "to": "/algo-trading/mt4-expert-advisor-developer",
+              "label": "MT4 Expert Advisor developer",
+              "text": "MQL4 EAs for forex traders, and MT4 to MT5 conversion."
+            },
+            {
+              "to": "/algo-trading/ctrader-cbot-developer",
+              "label": "cTrader cBot developer",
+              "text": "cBots and indicators in C# on cTrader Automate."
+            },
+            {
+              "to": "/algo-trading/crypto-trading-bot-developer",
+              "label": "Crypto trading bot developer",
+              "text": "Bots on Binance, Bybit, OKX, Coinbase and Kraken."
+            },
+            {
+              "to": "/algo-trading/interactive-brokers-api-developer",
+              "label": "Interactive Brokers API developer",
+              "text": "Python bots on the TWS API for global markets."
             }
           ]
         },
@@ -5648,6 +5746,614 @@
         }
       ],
       "priority": 0.7
+    },
+    "/algo-trading/ninjatrader-developer": {
+      "title": "NinjaTrader 8 Developer | NinjaScript Indicators & Strategies | GrowWWW",
+      "description": "NinjaTrader 8 developer for hire: NinjaScript indicators, automated strategies and add-ons in C#, tested in Market Replay and the Strategy Analyzer. Fixed quote in USD.",
+      "keywords": "NinjaTrader developer, NinjaTrader 8 programmer, NinjaScript developer, hire NinjaTrader developer, NinjaTrader strategy development, NinjaTrader indicator programming, NinjaTrader automated trading, futures trading bot developer",
+      "h1": "NinjaTrader 8 Developer",
+      "intro": "We write NinjaScript indicators, automated strategies and add-ons for NinjaTrader 8 in C# - for futures traders in the US, UK, Canada and Australia who want their rules traded exactly as written.",
+      "service": "NinjaTrader Development",
+      "sections": [
+        {
+          "h2": "What we build on NinjaTrader 8",
+          "bullets": [
+            "Custom indicators and drawing tools, with alerts and sounds",
+            "Fully automated strategies with entries, stops, targets and trailing logic",
+            "ATM strategy integration and semi-automated order buttons",
+            "Multi-timeframe and multi-instrument strategies",
+            "Strategy Analyzer backtests and optimisation, then Market Replay checks",
+            "Add-ons and custom windows for order management and risk limits"
+          ]
+        },
+        {
+          "h2": "Tested before it touches your account",
+          "paras": [
+            "Every strategy is run through the Strategy Analyzer on your instruments and in Market Replay on recorded data, so you can see how it fills before going live.",
+            "We then run it on a simulation account with you before you switch it to your live connection. You get the source code, so you can see and change every rule."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you convert my TradingView or MT5 strategy to NinjaTrader?",
+          "a": "Yes. We rewrite the logic in NinjaScript and compare the results bar by bar with your original so the signals match."
+        },
+        {
+          "q": "Which brokers does it work with?",
+          "a": "Any connection NinjaTrader 8 supports, including NinjaTrader Brokerage and the other futures brokers and data feeds it connects to."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradestation-easylanguage-developer",
+        "/algo-trading/pine-script-developer",
+        "/algo-trading/backtesting-software-development",
+        "/international/software-development-company-usa"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/ctrader-cbot-developer": {
+      "title": "cTrader cBot Developer | cTrader Automate Bots & Indicators | GrowWWW",
+      "description": "cTrader developer for hire: cBots and custom indicators in C# on cTrader Automate, backtested and optimised, for forex and CFD traders. Fixed quote in USD or GBP.",
+      "keywords": "cTrader developer, cBot developer, cTrader Automate developer, cAlgo programmer, hire cTrader developer, cTrader indicator developer, forex trading bot developer, cTrader Open API developer",
+      "h1": "cTrader cBot Developer",
+      "intro": "We build cBots and custom indicators on cTrader Automate in C#, and apps on the cTrader Open API - for forex and CFD traders in the UK, Europe, Australia and beyond.",
+      "service": "cTrader Development",
+      "sections": [
+        {
+          "h2": "What we build on cTrader",
+          "bullets": [
+            "cBots that trade your entry, exit and money-management rules",
+            "Custom indicators with alerts to Telegram or email",
+            "Risk tools: daily loss limits, equity protection and position sizing",
+            "Copy and trade-management bots across several accounts",
+            "Backtesting and optimisation in cTrader with tick data",
+            "Apps and dashboards on the cTrader Open API"
+          ]
+        },
+        {
+          "h2": "Converting from MT4 or MT5",
+          "paras": [
+            "Many traders move from MetaTrader to cTrader. We rewrite MQL4 and MQL5 Expert Advisors and indicators as cBots and check the results side by side, so the logic behaves the same on the new platform."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which brokers does it work with?",
+          "a": "Any broker that offers cTrader. Your cBot runs on the broker's cTrader platform, on your PC or a VPS."
+        },
+        {
+          "q": "Can you convert my MT4 or MT5 EA to cTrader?",
+          "a": "Yes. We rewrite it in C# as a cBot and compare backtests with the original before you go live."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/mt4-expert-advisor-developer",
+        "/algo-trading/mt5-expert-advisor-developer",
+        "/algo-trading/backtesting-software-development",
+        "/international/software-development-company-uk"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/tradestation-easylanguage-developer": {
+      "title": "TradeStation EasyLanguage Developer | Strategies & Indicators | GrowWWW",
+      "description": "EasyLanguage developer for hire: TradeStation strategies, indicators, RadarScreen columns and scanners, plus TradeStation API bots in Python. Fixed quote in USD.",
+      "keywords": "EasyLanguage developer, TradeStation developer, TradeStation programmer, hire EasyLanguage programmer, TradeStation strategy development, TradeStation indicator, RadarScreen indicator, TradeStation API developer",
+      "h1": "TradeStation EasyLanguage Developer",
+      "intro": "We write EasyLanguage strategies, indicators and RadarScreen columns for TradeStation, and Python bots on the TradeStation API - for US stock, options and futures traders.",
+      "service": "TradeStation Development",
+      "sections": [
+        {
+          "h2": "What we build on TradeStation",
+          "bullets": [
+            "Automated strategies with your entries, exits, stops and position sizing",
+            "Custom indicators, ShowMe and PaintBar studies",
+            "RadarScreen columns and Scanner criteria to find setups across many symbols",
+            "Strategy backtests and optimisation with walk-forward checks",
+            "Python apps on the TradeStation API for orders, positions and data",
+            "Converting strategies from other platforms into EasyLanguage"
+          ]
+        },
+        {
+          "h2": "From idea to a strategy you can trust",
+          "paras": [
+            "We write your rules in plain English first and agree them with you, then code them. Every strategy is backtested on your symbols and timeframes, and you see the trade list before it runs on a simulated account."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you convert my Pine Script or NinjaScript to EasyLanguage?",
+          "a": "Yes. We rewrite the logic in EasyLanguage and compare signals with the original on the same data."
+        },
+        {
+          "q": "Can the strategy trade automatically?",
+          "a": "Yes. Strategies can be set to automate on your TradeStation account, and we test them in simulation first."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/ninjatrader-developer",
+        "/algo-trading/thinkorswim-thinkscript-developer",
+        "/algo-trading/interactive-brokers-api-developer",
+        "/international/software-development-company-usa"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/thinkorswim-thinkscript-developer": {
+      "title": "thinkScript Developer | thinkorswim Studies, Scans & Schwab API Bots | GrowWWW",
+      "description": "thinkScript developer for hire: custom thinkorswim studies, scans, watchlist columns and conditional orders, plus automated trading on the Schwab Trader API in Python.",
+      "keywords": "thinkScript developer, thinkorswim developer, thinkorswim programmer, hire thinkScript programmer, thinkorswim custom study, thinkorswim scan, Schwab API trading bot, Schwab Trader API developer",
+      "h1": "thinkScript & thinkorswim Developer",
+      "intro": "We write custom thinkScript studies, scans and watchlist columns for thinkorswim, and build fully automated bots on the Schwab Trader API in Python for US traders.",
+      "service": "thinkorswim Development",
+      "sections": [
+        {
+          "h2": "What we build for thinkorswim and Schwab",
+          "bullets": [
+            "Custom chart studies and indicators in thinkScript",
+            "Stock Hacker and options scans with your exact criteria",
+            "Custom watchlist columns and alerts",
+            "Conditional orders built from your study logic",
+            "Strategy backtests on thinkorswim charts",
+            "Python bots on the Schwab Trader API for fully automatic orders"
+          ]
+        },
+        {
+          "h2": "What thinkScript can and can't automate",
+          "paras": [
+            "thinkScript is excellent for studies, scans, alerts and conditional orders, but thinkorswim does not run a strategy that places every trade for you on its own. When you want full automation, we build it on the Schwab Trader API in Python, using the same rules as your study, running on a cloud server."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can thinkorswim trade my strategy automatically?",
+          "a": "Partly. Conditional orders can fire from study conditions, but full automation needs the Schwab Trader API. We build that in Python when you need it."
+        },
+        {
+          "q": "Do I need a Schwab developer account for the API?",
+          "a": "Yes. You register an app on Schwab's developer portal under your own account, and we help you set it up and keep your keys private."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradestation-easylanguage-developer",
+        "/algo-trading/alpaca-trading-bot-developer",
+        "/algo-trading/options-trading-bot-developer",
+        "/international/software-development-company-usa"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/alpaca-trading-bot-developer": {
+      "title": "Alpaca API Developer | Python Trading Bots for US Stocks & Crypto | GrowWWW",
+      "description": "Alpaca API developer for hire: Python trading bots for US stocks, options and crypto with paper trading, live data streams and cloud hosting. Fixed quote in USD.",
+      "keywords": "Alpaca API developer, Alpaca trading bot, alpaca-py developer, Python stock trading bot, hire algo trading developer USA, Alpaca paper trading bot, automated stock trading bot, US stock trading bot developer",
+      "h1": "Alpaca API Trading Bot Developer",
+      "intro": "We build Python trading bots on the Alpaca API for US stocks, options and crypto - tested on Alpaca paper trading first, then run on a cloud server with alerts to your phone.",
+      "service": "Alpaca API Development",
+      "sections": [
+        {
+          "h2": "What we build on Alpaca",
+          "bullets": [
+            "Bots for US stocks and ETFs using your entry, exit and sizing rules",
+            "Options strategies where your Alpaca account supports options",
+            "Crypto bots on Alpaca's crypto trading",
+            "Live market data over websockets for fast signals",
+            "Portfolio rebalancing and scheduled orders",
+            "Dashboards, trade logs and Telegram or email alerts"
+          ]
+        },
+        {
+          "h2": "Paper trading first",
+          "paras": [
+            "Alpaca gives every account a paper trading environment with the same API. Your bot runs there first, so you can compare its trades with your expectations before switching the keys to your live account. We host it on a cloud server near the US exchanges, with automatic restarts and daily reports."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need to be in the US to use Alpaca?",
+          "a": "Alpaca decides who can open an account. If your account is open, we can build for it wherever you live."
+        },
+        {
+          "q": "Can you move my bot from another broker to Alpaca?",
+          "a": "Yes. We port the strategy logic and test it on Alpaca paper trading before it goes live."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/interactive-brokers-api-developer",
+        "/algo-trading/quantconnect-developer",
+        "/algo-trading/backtesting-software-development",
+        "/international/software-development-company-usa"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/crypto-trading-bot-developer": {
+      "title": "Crypto Trading Bot Developer | Binance, Bybit, OKX & Coinbase Bots | GrowWWW",
+      "description": "Crypto trading bot developer for hire: custom bots on Binance, Bybit, OKX, Coinbase and Kraken APIs - grid, DCA, signal and TradingView webhook bots in Python.",
+      "keywords": "crypto trading bot developer, hire crypto bot developer, Binance trading bot developer, Bybit bot developer, Coinbase API bot, crypto arbitrage bot developer, grid trading bot, TradingView to Binance bot",
+      "h1": "Crypto Trading Bot Developer",
+      "intro": "We build custom crypto trading bots in Python on the APIs of Binance, Bybit, OKX, Coinbase, Kraken and other exchanges available in your country - spot and futures, running 24/7 on a cloud server.",
+      "service": "Crypto Trading Bot Development",
+      "sections": [
+        {
+          "h2": "What we build",
+          "bullets": [
+            "Signal bots that trade your indicator or price-action rules",
+            "TradingView alert webhooks to your exchange",
+            "Grid and DCA bots with your own limits",
+            "Futures bots with leverage, stop-loss and liquidation protection",
+            "Portfolio rebalancing across coins and exchanges",
+            "Dashboards, trade logs and Telegram alerts"
+          ]
+        },
+        {
+          "h2": "Built to protect your account",
+          "paras": [
+            "Your bot uses API keys with trading permission only - never withdrawal - restricted to your server's address. It has hard limits on position size and daily loss, and it stops and alerts you if the exchange returns errors or prices move abnormally.",
+            "We test on the exchange's testnet or with small sizes first. Crypto markets are volatile and no bot can guarantee profit; we build the tool, and the trading decisions stay yours."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which exchanges do you support?",
+          "a": "Any exchange with a public trading API, including Binance, Bybit, OKX, Coinbase Advanced Trade and Kraken. Use an exchange that is legal and available where you live."
+        },
+        {
+          "q": "Can you build an arbitrage bot?",
+          "a": "We can, but we'll be honest about fees, transfer times and competition from professional firms before you spend money on it."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/alpaca-trading-bot-developer",
+        "/international"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/mt4-expert-advisor-developer": {
+      "title": "MT4 Expert Advisor Developer | MQL4 EA & Indicator Programming | GrowWWW",
+      "description": "MT4 developer for hire: MQL4 Expert Advisors, custom indicators and scripts for forex traders, backtested in the Strategy Tester, plus MT4 to MT5 conversion.",
+      "keywords": "MT4 expert advisor developer, MQL4 programmer, hire MT4 developer, forex EA developer, MetaTrader 4 programmer, MT4 indicator developer, MT4 to MT5 conversion, forex robot developer",
+      "h1": "MT4 Expert Advisor Developer",
+      "intro": "We program MQL4 Expert Advisors, custom indicators and scripts for MetaTrader 4 - for forex and CFD traders in the UK, Europe, Australia, Canada and the US - and convert them to MT5 when your broker moves.",
+      "service": "MT4 Expert Advisor Development",
+      "sections": [
+        {
+          "h2": "What we build on MetaTrader 4",
+          "bullets": [
+            "Expert Advisors that trade your entry, exit and money-management rules",
+            "Custom indicators with alerts, push notifications and email",
+            "Trade managers: break-even, trailing stops, partial closes",
+            "Risk tools: daily loss limits, max trades, news filters",
+            "Strategy Tester backtests and optimisation",
+            "MT4 to MT5 and MT4 to cTrader conversion"
+          ]
+        },
+        {
+          "h2": "Moving from MT4 to MT5",
+          "paras": [
+            "Many brokers are moving clients to MetaTrader 5. We convert your MQL4 Expert Advisors and indicators to MQL5 and check the backtests side by side, so the strategy behaves the same on the new platform."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you fix or update an EA someone else wrote?",
+          "a": "Yes, if you have the .mq4 source file. A compiled .ex4 file can't be edited, but we can rebuild the logic if you can describe how it trades."
+        },
+        {
+          "q": "Will my EA work with any broker?",
+          "a": "It runs on any broker's MT4. We handle differences in symbol names, digits and lot sizes so it works across brokers."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/mt5-expert-advisor-developer",
+        "/algo-trading/ctrader-cbot-developer",
+        "/algo-trading/backtesting-software-development",
+        "/international/software-development-company-uk"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/algo-trading/quantconnect-developer": {
+      "title": "QuantConnect Developer | LEAN Algorithms in Python & C# | GrowWWW",
+      "description": "QuantConnect developer for hire: LEAN algorithms in Python or C#, research notebooks, backtests and live trading through IBKR, Alpaca and other brokerages QuantConnect supports.",
+      "keywords": "QuantConnect developer, LEAN engine developer, hire QuantConnect programmer, QuantConnect Python algorithm, quantitative trading developer, quant developer for hire, QuantConnect live trading, algorithmic trading developer",
+      "h1": "QuantConnect Developer",
+      "intro": "We write QuantConnect algorithms on the LEAN engine in Python or C# - from research notebooks and backtests to live trading through the brokerages QuantConnect connects to.",
+      "service": "QuantConnect Development",
+      "sections": [
+        {
+          "h2": "What we build on QuantConnect",
+          "bullets": [
+            "Equity, options, futures, forex and crypto algorithms on LEAN",
+            "Research notebooks to test ideas on QuantConnect's data",
+            "Universe selection, scheduling and portfolio construction",
+            "Risk management and execution models",
+            "Backtests with realistic fees and slippage, then parameter checks",
+            "Live deployment to brokerages QuantConnect supports, such as Interactive Brokers"
+          ]
+        },
+        {
+          "h2": "Research you can rely on",
+          "paras": [
+            "We help you avoid the usual traps - look-ahead bias, survivorship bias and over-fitting - and show results out of sample before you put money behind them. You can also run LEAN on your own server if you'd rather not trade from the cloud."
+          ]
+        },
+        {
+          "h2": "Working with traders outside India",
+          "paras": [
+            "Our team is in India and works your hours for calls, demos and launch day - mornings in the US, afternoons in the UK and evenings in Australia and New Zealand. Updates come over email or WhatsApp, so nothing waits for a meeting.",
+            "Every project starts with a written scope and a fixed quote in US dollars, pounds or your own currency. Projects start from US$1,000, and the code, the strategy and the accounts stay yours."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Python or C#?",
+          "a": "Either. Python is faster to write and read; C# runs faster for heavy algorithms. We recommend one based on your strategy."
+        },
+        {
+          "q": "Can you move my strategy from another platform to QuantConnect?",
+          "a": "Yes. We rebuild it on LEAN and compare the backtest with your original."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "You get a fixed quote after a short call about your strategy. Projects start from US$1,000, and our hourly rate is under US$25 - well below typical US, UK or Australian rates."
+        },
+        {
+          "q": "Is my strategy kept confidential?",
+          "a": "Yes. We sign an NDA before you share your rules if you want one, and you own all the code we write for you."
+        },
+        {
+          "q": "Do you work with traders in the US, UK, Canada and Australia?",
+          "a": "Yes. We work over video calls in your time zone and agree the scope and price in writing before any work starts."
+        }
+      ],
+      "related": [
+        "/algo-trading/interactive-brokers-api-developer",
+        "/algo-trading/alpaca-trading-bot-developer",
+        "/algo-trading/backtesting-software-development",
+        "/international/software-development-company-usa"
+      ],
+      "priority": 0.7,
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading"
+    },
+    "/international/white-label-development-for-agencies": {
+      "topic": "region",
+      "serviceBase": "/international",
+      "title": "White Label Web & App Development for Agencies | India Team | GrowWWW",
+      "description": "White label web development, app development, SEO and automation for agencies in the US, UK, Australia and Canada. Delivered under your brand, NDA, fixed quotes.",
+      "keywords": "white label web development, white label app development, white label development agency India, outsource web development for agencies, white label SEO India, agency development partner, offshore development team for agencies, white label WordPress development",
+      "h1": "White Label Development for Agencies",
+      "intro": "GrowWWW is the development team behind agencies in the US, UK, Australia and Canada. We build websites, apps, SEO and automation under your brand, so you can say yes to more projects without hiring.",
+      "service": "White label development for agencies",
+      "areaServed": "all",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What we deliver under your brand",
+          "bullets": [
+            "Websites and landing pages from your designs (Figma, XD or a brief) - React, WordPress, Shopify and Webflow",
+            "Android and iOS apps with Flutter or React Native, published under your client's name",
+            "Technical SEO, on-page SEO and monthly reports with your logo",
+            "AI chatbots, CRM and workflow automation, and integrations",
+            "Ongoing maintenance, updates and fixes for your existing clients"
+          ]
+        },
+        {
+          "h2": "How it works",
+          "steps": [
+            {
+              "title": "NDA first",
+              "text": "We sign an NDA before you share anything. Your clients never hear our name unless you want them to."
+            },
+            {
+              "title": "You send the brief",
+              "text": "Designs, a scope or just the client's request - we turn it into a written scope with a fixed price and delivery date."
+            },
+            {
+              "title": "We build, you review",
+              "text": "You see progress on a private staging link and get updates by email or WhatsApp in your working hours."
+            },
+            {
+              "title": "You deliver",
+              "text": "We hand over the finished work, code and access, ready for you to present to your client."
+            },
+            {
+              "title": "We stay on",
+              "text": "Fixes, changes and monthly support for the sites and apps we built, billed to you, not your client."
+            }
+          ]
+        },
+        {
+          "h2": "Pricing",
+          "paras": [
+            "Projects start from US$1,000, and our hourly rate is under US$25, which leaves you a healthy margin on what you charge your clients.",
+            "For regular work we can agree a monthly block of hours at a fixed rate. Every project still gets a written scope and price before we start."
+          ]
+        },
+        {
+          "h2": "Why agencies work with us",
+          "paras": [
+            "We have been building websites, apps and marketing for businesses since 2015, with teams in Mumbai, Navi Mumbai and Lucknow. You get one point of contact who speaks your clients' language, fixed prices, and the same team on your projects every time."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will my clients know you built it?",
+          "a": "No. We work under your brand, sign an NDA and never contact your clients unless you ask us to."
+        },
+        {
+          "q": "Who owns the code?",
+          "a": "You or your client, as you decide. We hand over all code, files and access when the project is paid for."
+        },
+        {
+          "q": "Can you work in our time zone?",
+          "a": "Yes. We overlap with US mornings, UK afternoons and Australian evenings for calls, and send written updates every day."
+        },
+        {
+          "q": "Can we start with a small test project?",
+          "a": "Yes. Many agencies start with one site or a set of fixes to see how we work before sending more."
+        }
+      ],
+      "related": [
+        "/international/software-development-company-usa",
+        "/international/software-development-company-uk",
+        "/international/software-development-company-australia-new-zealand",
+        "/services/web-design"
+      ]
     }
   },
   "faqs": [

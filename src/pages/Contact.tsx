@@ -7,7 +7,8 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 import { PageHero } from "@/components/PageHero";
 import { FadeIn } from "@/components/motion";
 import { telLink, useSiteContent, waLink } from "@/lib/content";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
 
 export default function Contact() {
   const contact = useSiteContent("contact");

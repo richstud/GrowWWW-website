@@ -11,7 +11,9 @@ import { ListSection, ProcessBand } from "@/components/ServicePage";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { telLink, useSiteContent, waLink } from "@/lib/content";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
+import { usePage } from "@/lib/pageContent";
 import { TopicSection, type TopicSectionData } from "@/components/TopicContent";
 import NotFound from "./NotFound";
 
@@ -24,6 +26,7 @@ type CityPage = {
   h1: string; intro: string; city: string; areas: string[]; industries: string[];
   service?: string; serviceBase?: string; remote?: boolean; formService?: string; included?: string[]; faqs?: { q: string; a: string }[];
 };
+// Titles and links of every page; a page's full text comes from usePage().
 const PAGES = seo.pages as Record<string, Partial<CityPage>>;
 
 const services = [
@@ -50,7 +53,9 @@ export const cityFaqs = (city: string) => [
 
 export default function LocationPage() {
   const { pathname } = useLocation();
-  const page = PAGES[pathname] as CityPage | undefined;
+  const page = usePage<CityPage>(pathname);
+  // Algo city pages link to the platform pages listed on the algo service page.
+  const baseCfg = usePage<{ sections?: TopicSectionData[] }>(page?.serviceBase);
   const contact = useSiteContent("contact");
   if (!page?.city) return <NotFound />;
 
@@ -62,8 +67,7 @@ export default function LocationPage() {
   const otherCities = [...seo.site.offices.map((o) => ({ city: o.city, slug: o.slug })), ...(seo.site.metros || []).map((m) => ({ city: m.city, slug: "" }))]
     .filter((o) => o.city !== page.city);
   const title = page.h1.charAt(0).toUpperCase() + page.h1.slice(1);
-  // Algo city pages link to the platform pages listed on the algo service page.
-  const platformLinks = (PAGES[page.serviceBase || ""] as { sections?: TopicSectionData[] } | undefined)?.sections?.find((s) => s.links && s.h2.includes("platform"));
+  const platformLinks = baseCfg?.sections?.find((s) => s.links && s.h2.includes("platform"));
 
   return (
     <div className="min-h-screen bg-background">

@@ -2,12 +2,13 @@ import { Link } from "react-router-dom";
 import { CheckCircle2, MapPin } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
+import { usePage } from "@/lib/pageContent";
 
 type ServicePage = { h1: string; included?: string[]; faqs?: { q: string; a: string }[] };
 
-export const serviceFaqSchema = (path: string) => {
-  const page = (seo.pages as Record<string, ServicePage>)[path];
+export const serviceFaqSchema = (page?: { faqs?: { q: string; a: string }[] }) => {
   if (!page?.faqs?.length) return [];
   return [
     {
@@ -20,7 +21,7 @@ export const serviceFaqSchema = (path: string) => {
 
 /** "What's included", locations and FAQs for a service page - keyword-rich, readable content for Google and visitors. */
 export const ServiceSeoBlock = ({ path }: { path: string }) => {
-  const page = (seo.pages as Record<string, ServicePage>)[path];
+  const page = usePage<ServicePage>(path);
   if (!page) return null;
   return (
     <>

@@ -6,7 +6,8 @@
 // stays - the website never waits on the database.
 //
 // Reads use plain web requests, not the Supabase library, so visitors don't download it.
-import savedData from "@/generated/snapshot.json";
+// Light copy (no long texts) in the main page code; the full copy loads only when it's needed.
+import savedData from "@/generated/snapshot-lite.json";
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from "@/integrations/supabase/config";
 
 export type SnapshotTable = "products" | "portfolio_projects" | "client_logos" | "site_content";
@@ -16,8 +17,15 @@ type Row = any;
 
 const SAVED = savedData as unknown as Partial<Record<SnapshotTable, Row[]>>;
 
-/** The copy saved at build time. */
+/** The light copy saved at build time (long texts such as product descriptions left out). */
 export const snapshot = (table: SnapshotTable): Row[] => SAVED[table] ?? [];
+
+let full: Promise<Partial<Record<SnapshotTable, Row[]>>> | undefined;
+/** The full copy saved at build time, loaded on first use. */
+export const fullSnapshot = async (table: SnapshotTable): Promise<Row[]> => {
+  full ??= import("@/generated/snapshot.json").then((m) => m.default as unknown as Partial<Record<SnapshotTable, Row[]>>);
+  return (await full)[table] ?? [];
+};
 /** The saved copy for React Query's placeholderData: undefined when there is none, so pages show their loading state. */
 export const saved = (table: SnapshotTable): Row[] | undefined => (SAVED[table]?.length ? SAVED[table] : undefined);
 
@@ -28,7 +36,7 @@ export const CLIENT_LOGOS = "select=*&order=display_order.asc";
 const HEADERS = { apikey: SUPABASE_PUBLISHABLE_KEY, Authorization: `Bearer ${SUPABASE_PUBLISHABLE_KEY}` };
 
 /** Read rows from the live database (PostgREST query string), giving up after `ms`. */
-export async function liveRows(table: SnapshotTable, query: string, ms = 6000): Promise<Row[]> {
+export async function liveRows(table: SnapshotTable, query: string, ms = 4000): Promise<Row[]> {
   const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${query}`, { headers: HEADERS, signal: AbortSignal.timeout(ms) });
   if (!res.ok) throw new Error(`${table}: HTTP ${res.status}`);
   return res.json();
@@ -39,7 +47,7 @@ export async function readWithFallback<T>(table: SnapshotTable, query: string, f
   try {
     return fromLive(await liveRows(table, query));
   } catch {
-    return fromSnapshot(snapshot(table));
+    return fromSnapshot(await fullSnapshot(table));
   }
 }
 

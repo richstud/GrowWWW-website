@@ -10,7 +10,9 @@ import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
 import { serviceFaqSchema } from "@/components/ServiceSeoBlock";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useSiteContent, waLink } from "@/lib/content";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
+import { usePage } from "@/lib/pageContent";
 import { QuoteLink } from "@/components/QuoteLink";
 import { Figure, TopicSection, type FigureData, type TopicSectionData } from "@/components/TopicContent";
 
@@ -84,7 +86,7 @@ interface Props {
 
 /** Shared layout for the four service pages. Copy, "what's included" and FAQs come from src/seo/seo.config.json. */
 export function ServicePage({ path, title, demo, formService, formHeading, extra, note, appPromo }: Props) {
-  const cfg = (seo.pages as Record<string, Cfg>)[path];
+  const cfg = usePage<Cfg>(path)!;
   const contact = useSiteContent("contact");
   const others = SERVICE_LINKS.filter((s) => s.to !== path);
   const label = cfg.label || cfg.h1;
@@ -97,7 +99,7 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
 
   return (
     <div className="min-h-screen bg-background">
-      <Seo path={path} schema={serviceFaqSchema(path)} />
+      <Seo path={path} schema={serviceFaqSchema(cfg)} />
       <Navbar />
 
       <PageHero

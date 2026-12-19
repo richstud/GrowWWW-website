@@ -10,7 +10,9 @@ import { PlayAppBanner } from "@/components/PlayAppBanner";
 import { Figure, TopicSection, type FigureData, type TopicSectionData } from "@/components/TopicContent";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useSiteContent, waLink } from "@/lib/content";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
+import { usePage } from "@/lib/pageContent";
 import NotFound from "./NotFound";
 
 /**
@@ -38,7 +40,7 @@ const formatDate = (iso?: string) =>
 
 export default function TopicPage() {
   const { pathname } = useLocation();
-  const page = PAGES[pathname] as Topic | undefined;
+  const page = usePage<Topic>(pathname);
   const contact = useSiteContent("contact");
   if (!page?.topic) return <NotFound />;
 

@@ -7,7 +7,8 @@ import { InlineContactForm } from "@/components/InlineContactForm";
 import { PageHero, primaryBtn } from "@/components/PageHero";
 import { ListSection, ProcessBand } from "@/components/ServicePage";
 import { useSiteContent } from "@/lib/content";
-import seo from "@/seo/seo.config.json";
+// Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
+import seo from "@/generated/seo-meta.json";
 import logo from "@/assets/growww-logo-full.webp";
 
 const values = [

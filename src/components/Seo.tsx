@@ -1,8 +1,9 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { loadPage } from "@/lib/pageContent";
 // Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
 import seo from "@/generated/seo-meta.json";
 
-type SeoPage = { title: string; description: string; service?: string; keywords?: string; city?: string; areaServed?: string | object };
+type SeoPage = { title: string; service?: string; city?: string; areaServed?: string | object };
 const pages = seo.pages as Record<string, SeoPage>;
 
 interface SeoProps {
@@ -51,8 +52,20 @@ const setCanonical = (href: string | null) => {
  */
 export const Seo = ({ path, title, description, canonicalPath, image, noindex, schema = [] }: SeoProps) => {
   const page = path ? pages[path] : undefined;
+  // Description and keywords live in the page's own text file, so they don't weigh down every page.
+  // The HTML already carries them for search engines; this keeps them right after in-site navigation.
+  const [text, setText] = useState<{ path?: string; description?: string; keywords?: string }>({});
+  useEffect(() => {
+    if (!path || description) return;
+    let live = true;
+    loadPage(path).then((p) => live && setText({ path, ...((p as { description?: string; keywords?: string }) || {}) }));
+    return () => {
+      live = false;
+    };
+  }, [path, description]);
+  const own = text.path === path ? text : {};
   const finalTitle = title ?? page?.title ?? seo.site.name;
-  const finalDescription = description ?? page?.description ?? "";
+  const finalDescription = description ?? own.description ?? "";
   const canonical = canonicalPath ?? path;
   const schemaKey = JSON.stringify(schema);
 
@@ -61,16 +74,16 @@ export const Seo = ({ path, title, description, canonicalPath, image, noindex, s
     const img = image && /^https?:/.test(image) ? image : seo.site.origin + (image ?? seo.site.shareImage);
 
     document.title = finalTitle;
-    setMeta("name", "description", finalDescription);
-    if (page?.keywords) setMeta("name", "keywords", page.keywords);
+    if (finalDescription) setMeta("name", "description", finalDescription);
+    if (own.keywords) setMeta("name", "keywords", own.keywords);
     setMeta("name", "robots", noindex ? "noindex, nofollow" : "index, follow, max-image-preview:large");
     setCanonical(noindex ? null : url);
     setMeta("property", "og:title", finalTitle);
-    setMeta("property", "og:description", finalDescription);
+    if (finalDescription) setMeta("property", "og:description", finalDescription);
     setMeta("property", "og:image", img);
     if (url) setMeta("property", "og:url", url);
     setMeta("name", "twitter:title", finalTitle);
-    setMeta("name", "twitter:description", finalDescription);
+    if (finalDescription) setMeta("name", "twitter:description", finalDescription);
     setMeta("name", "twitter:image", img);
 
     // Page-specific structured data (the organisation schema lives in the built HTML).
@@ -100,7 +113,7 @@ export const Seo = ({ path, title, description, canonicalPath, image, noindex, s
       s.text = JSON.stringify(obj);
       document.head.appendChild(s);
     });
-  }, [finalTitle, finalDescription, canonical, image, noindex, schemaKey, page?.service]);
+  }, [finalTitle, finalDescription, own.keywords, canonical, image, noindex, schemaKey, page?.service]);
 
   return null;
 };

@@ -40,3 +40,8 @@ if (!url || !key) {
 }
 for (const t of Object.keys(tables)) saved[t] ??= [];
 await writeFile(outFile, JSON.stringify(saved));
+// A light copy goes into the main page code for instant lists: long texts are left out and come
+// from the live database, or from the full copy above (loaded only when needed).
+const LONG = ["description", "body", "content", "challenge", "solution", "result", "results", "story", "testimonial"];
+const lite = Object.fromEntries(Object.entries(saved).map(([t, rows]) => [t, rows.map((r) => Object.fromEntries(Object.entries(r).filter(([k]) => !LONG.includes(k))))]));
+await writeFile(new URL("../src/generated/snapshot-lite.json", import.meta.url), JSON.stringify(lite));
