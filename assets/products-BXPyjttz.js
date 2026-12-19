@@ -1,0 +1,1 @@
+const o="Software Products | GrowWWW",t="Ready-to-use software products from GrowWWW for growing businesses.",r="Our Products",s="Ready-to-use software products for growing businesses.",i=.6,e={title:o,description:t,h1:r,intro:s,priority:.6};export{e as default,t as description,r as h1,s as intro,i as priority,o as title};
