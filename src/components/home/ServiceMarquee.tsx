@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 const ITEMS = [
   { label: "Websites", to: "/services/web-design" },
-  { label: "Mobile apps", to: "/services/software-solutions" },
+  { label: "Mobile apps", to: "/services/mobile-app-development" },
   { label: "Custom software", to: "/services/software-solutions" },
   { label: "AI automation", to: "/services/automations" },
   { label: "Algo trading software", to: "/services/algo-trading" },

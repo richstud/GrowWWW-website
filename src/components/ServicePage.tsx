@@ -18,7 +18,8 @@ type Cfg = { h1: string; label?: string; intro: string; included?: string[]; faq
 
 export const SERVICE_LINKS = [
   { to: "/services/web-design", label: "Websites & online stores" },
-  { to: "/services/software-solutions", label: "Mobile apps & software" },
+  { to: "/services/mobile-app-development", label: "Mobile apps" },
+  { to: "/services/software-solutions", label: "Custom software" },
   { to: "/services/automations", label: "AI & software automation" },
   { to: "/services/digital-marketing", label: "SEO, Google Maps & ads" },
   { to: "/services/algo-trading", label: "Algo trading software" },
@@ -89,6 +90,10 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
   const label = cfg.label || cfg.h1;
   // A page with its own step-by-step section doesn't need the generic process band.
   const ownProcess = cfg.sections?.some((s) => s.steps);
+  // City pages for this service, offices first, as they appear in the config.
+  const cityPages = Object.entries(seo.pages as Record<string, { city?: string; serviceBase?: string; topic?: string }>)
+    .filter(([, p]) => p.serviceBase === path && p.city && !p.topic)
+    .map(([to, p]) => [to, p.city!] as const);
 
   return (
     <div className="min-h-screen bg-background">
@@ -207,6 +212,23 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
                     <span className="font-display text-xl">{label}</span>
                     <span className="mt-1 text-sm text-muted-foreground">{text}</span>
                     <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">See the app <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {cityPages.length > 0 && (
+        <section className="px-4 pb-4 pt-12">
+          <div className="container mx-auto max-w-7xl">
+            <h2 className="font-display text-3xl md:text-4xl">{cfg.h1} by city</h2>
+            <ul className="mt-6 flex flex-wrap gap-2">
+              {cityPages.map(([to, c]) => (
+                <li key={to}>
+                  <Link to={to} className="inline-block rounded-full border border-border px-4 py-2 text-sm text-muted-foreground transition-colors hover:border-primary hover:text-primary">
+                    {c}
                   </Link>
                 </li>
               ))}

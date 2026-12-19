@@ -480,11 +480,11 @@
       ]
     },
     "/services/software-solutions": {
-      "title": "Software & App Development Company in India | GrowWWW",
+      "title": "Custom Software Development Company in India | GrowWWW",
       "description": "Android & iOS app development, Flutter apps, web applications, CRM and custom software built around how your business works. Mumbai, Navi Mumbai, Lucknow.",
-      "keywords": "mobile app development company, android app development, iOS app development, Flutter app development, custom software development, web application development, CRM development, ERP software, SaaS development, app developers in Mumbai, software company in Lucknow, software development company in India, custom software development India, app development company India, mobile app developers India, IT company India, software outsourcing India",
-      "h1": "App & Custom Software Development",
-      "intro": "Android, iOS and web applications engineered to deliver seamless user experiences and measurable results.",
+      "keywords": "custom software development company, software development company India, web application development, CRM development, ERP software development, SaaS development, billing and inventory software, business software development, custom software development India, software outsourcing India, IT company India",
+      "h1": "Custom Software Development",
+      "intro": "Web applications, CRMs, ERPs and internal tools built around how your business works. For Android and iOS apps, see our mobile app development service.",
       "service": "Mobile App & Custom Software Development",
       "priority": 0.9,
       "included": [
@@ -510,7 +510,60 @@
           "a": "Yes. We handle store listings, screenshots, review submissions and updates."
         }
       ],
-      "related": []
+      "related": [
+        "/services/mobile-app-development"
+      ]
+    },
+    "/services/mobile-app-development": {
+      "title": "Mobile App Development Company in India | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development with your logo - Flutter apps, admin panel, payments and publishing on Google Play and the App Store. Mumbai, Navi Mumbai, Lucknow.",
+      "keywords": "mobile app development company, app development company India, android app development company, iOS app development company, Flutter app development company, React Native app development, app developers India, business app development, convert website to app, Play Store app publishing service, app with your logo, custom app development India, mobile app development services",
+      "h1": "Mobile App Development",
+      "label": "Mobile app development",
+      "intro": "Android and iOS apps with your name and logo - built around how your customers order, book and pay, and published on Google Play and the App Store for you.",
+      "service": "Mobile App Development",
+      "priority": 0.9,
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build both Android and iOS apps?",
+          "a": "Yes. We build with Flutter or React Native, so one codebase runs on Android and iOS. That keeps the cost and the time to launch lower than two separate apps."
+        },
+        {
+          "q": "Will the app be published on Google Play and the App Store under my name?",
+          "a": "Yes. The app is listed under your business name and logo. We prepare the store listing, screenshots, privacy policy and data-safety answers, submit it for review and handle updates."
+        },
+        {
+          "q": "Can you turn my website into an app?",
+          "a": "Yes. We can build an app that uses the products, services and content you already have, and add what a website can't do well - push notifications, saved logins and faster repeat ordering."
+        },
+        {
+          "q": "How much does a mobile app cost in India?",
+          "a": "It depends on the screens and features - logins, payments, bookings, an admin panel and so on. After a free consultation you get a written scope with a fixed quote and timeline, with no hidden charges."
+        },
+        {
+          "q": "Do I own the app and its code?",
+          "a": "Yes. The store accounts, the app and its code are yours."
+        },
+        {
+          "q": "Do you maintain the app after launch?",
+          "a": "Yes. We release updates when Android and iOS change, fix issues and add features on a simple monthly plan or per change."
+        }
+      ],
+      "related": [
+        "/car-dealer-app-development",
+        "/bus-booking-app-development",
+        "/jewellery-app-development",
+        "/services/software-solutions"
+      ]
     },
     "/services/automations": {
       "title": "AI & Business Automation Company in India | GrowWWW",
@@ -834,7 +887,7 @@
     "/software-development-company-mumbai": {
       "title": "Software Development Company in Mumbai | GrowWWW",
       "description": "Custom software, CRM and mobile app development in Mumbai - built for Andheri startups, Lower Parel firms and BKC finance teams. Free consultation.",
-      "keywords": "software development company in Mumbai, software company in Mumbai, custom software development Mumbai, app development company in Mumbai, mobile app developers Mumbai, CRM software Mumbai, ERP software Mumbai, web application development Mumbai, IT company in Mumbai, SaaS development Mumbai",
+      "keywords": "software development company in Mumbai, software company in Mumbai, custom software development Mumbai, CRM software Mumbai, ERP software Mumbai, web application development Mumbai, IT company in Mumbai, SaaS development Mumbai",
       "h1": "Software development company in Mumbai",
       "intro": "From Andheri and Powai startups to finance and consulting teams in Lower Parel and BKC, we build the apps, CRMs and internal tools Mumbai businesses run on - designed around how your team actually works.",
       "city": "Mumbai",
@@ -891,7 +944,7 @@
     "/software-development-company-navi-mumbai": {
       "title": "Software Development Company in Navi Mumbai | GrowWWW",
       "description": "Software and app development in Navi Mumbai - logistics, MIDC manufacturing, schools and clinics in Vashi, Belapur, Airoli and Panvel. Free consultation.",
-      "keywords": "software development company in Navi Mumbai, software company in Navi Mumbai, custom software development Navi Mumbai, app development company in Navi Mumbai, mobile app developers Navi Mumbai, CRM software Navi Mumbai, ERP software Navi Mumbai, web application development Navi Mumbai, IT company in Navi Mumbai, SaaS development Navi Mumbai",
+      "keywords": "software development company in Navi Mumbai, software company in Navi Mumbai, custom software development Navi Mumbai, CRM software Navi Mumbai, ERP software Navi Mumbai, web application development Navi Mumbai, IT company in Navi Mumbai, SaaS development Navi Mumbai",
       "h1": "Software development company in Navi Mumbai",
       "intro": "Navi Mumbai runs on logistics, manufacturing and fast-growing neighbourhoods. We build software for it - from shipment and warehouse tools near JNPT to ERPs for MIDC units and apps for schools and clinics in Kharghar and Vashi.",
       "city": "Navi Mumbai",
@@ -949,7 +1002,7 @@
     "/software-development-company-lucknow": {
       "title": "Software Development Company in Lucknow | GrowWWW",
       "description": "Software and mobile app development in Lucknow - school, hospital, retail and export software for Gomti Nagar, Hazratganj and beyond. Free consultation.",
-      "keywords": "software development company in Lucknow, software company in Lucknow, custom software development Lucknow, app development company in Lucknow, mobile app developers Lucknow, CRM software Lucknow, ERP software Lucknow, web application development Lucknow, IT company in Lucknow, SaaS development Lucknow",
+      "keywords": "software development company in Lucknow, software company in Lucknow, custom software development Lucknow, CRM software Lucknow, ERP software Lucknow, web application development Lucknow, IT company in Lucknow, SaaS development Lucknow",
       "h1": "Software development company in Lucknow",
       "intro": "We build software for Lucknow businesses - school and coaching management systems, hospital and clinic software, billing and stock tools for traders, and apps that help chikankari and handicraft exporters sell beyond the city.",
       "city": "Lucknow",
@@ -1548,7 +1601,7 @@
     "/software-development-company-delhi": {
       "title": "Software Development Company in Delhi | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Delhi businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Delhi, software company in Delhi, custom software development Delhi, app development company Delhi, mobile app developers Delhi, CRM software Delhi, ERP software Delhi, web application development Delhi",
+      "keywords": "software development company in Delhi, software company in Delhi, custom software development Delhi, CRM software Delhi, ERP software Delhi, web application development Delhi",
       "h1": "Software development company for Delhi businesses",
       "intro": "From Nehru Place IT firms to Okhla manufacturers and Connaught Place consultancies, we build the apps, CRMs and internal tools Delhi businesses run on - planned with you over video calls and shipped in fixed-price stages.",
       "city": "Delhi",
@@ -1663,7 +1716,7 @@
     "/software-development-company-gurugram": {
       "title": "Software Development Company in Gurugram | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Gurugram businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Gurugram, software company in Gurugram, custom software development Gurugram, app development company Gurugram, mobile app developers Gurugram, CRM software Gurugram, ERP software Gurugram, web application development Gurugram",
+      "keywords": "software development company in Gurugram, software company in Gurugram, custom software development Gurugram, CRM software Gurugram, ERP software Gurugram, web application development Gurugram",
       "h1": "Software development company for Gurugram businesses",
       "intro": "Gurugram's corporates, startups and service firms come to us for custom web apps, mobile apps and integrations - built around your workflow, connected to the tools you already use, and maintained after launch.",
       "city": "Gurugram",
@@ -1776,7 +1829,7 @@
     "/software-development-company-noida": {
       "title": "Software Development Company in Noida | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Noida businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Noida, software company in Noida, custom software development Noida, app development company Noida, mobile app developers Noida, CRM software Noida, ERP software Noida, web application development Noida",
+      "keywords": "software development company in Noida, software company in Noida, custom software development Noida, CRM software Noida, ERP software Noida, web application development Noida",
       "h1": "Software development company for Noida businesses",
       "intro": "Noida businesses use us for mobile apps, custom software and CRMs without hiring an in-house team - from first sketch to Play Store launch, with a fixed scope and quote.",
       "city": "Noida",
@@ -1887,7 +1940,7 @@
     "/software-development-company-bengaluru": {
       "title": "Software Development Company in Bengaluru | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Bengaluru businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Bengaluru, software company in Bengaluru, custom software development Bengaluru, app development company Bengaluru, mobile app developers Bengaluru, CRM software Bengaluru, ERP software Bengaluru, web application development Bengaluru",
+      "keywords": "software development company in Bengaluru, software company in Bengaluru, custom software development Bengaluru, CRM software Bengaluru, ERP software Bengaluru, web application development Bengaluru",
       "h1": "Software development company for Bengaluru businesses",
       "intro": "Bengaluru founders and growing companies hire us to ship MVPs, mobile apps and internal tools fast - a small senior team, weekly demos and code you own.",
       "city": "Bengaluru",
@@ -2002,7 +2055,7 @@
     "/software-development-company-hyderabad": {
       "title": "Software Development Company in Hyderabad | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Hyderabad businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Hyderabad, software company in Hyderabad, custom software development Hyderabad, app development company Hyderabad, mobile app developers Hyderabad, CRM software Hyderabad, ERP software Hyderabad, web application development Hyderabad",
+      "keywords": "software development company in Hyderabad, software company in Hyderabad, custom software development Hyderabad, CRM software Hyderabad, ERP software Hyderabad, web application development Hyderabad",
       "h1": "Software development company for Hyderabad businesses",
       "intro": "Hyderabad businesses work with us on custom software, mobile apps and CRMs - from HITEC City startups to pharma suppliers and real estate firms that need their processes in one system.",
       "city": "Hyderabad",
@@ -2117,7 +2170,7 @@
     "/software-development-company-chennai": {
       "title": "Software Development Company in Chennai | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Chennai businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Chennai, software company in Chennai, custom software development Chennai, app development company Chennai, mobile app developers Chennai, CRM software Chennai, ERP software Chennai, web application development Chennai",
+      "keywords": "software development company in Chennai, software company in Chennai, custom software development Chennai, CRM software Chennai, ERP software Chennai, web application development Chennai",
       "h1": "Software development company for Chennai businesses",
       "intro": "Chennai manufacturers, exporters and service companies use our custom software and apps to replace paperwork and spreadsheets - built to fit your process, connected to Tally and your other tools.",
       "city": "Chennai",
@@ -2232,7 +2285,7 @@
     "/software-development-company-pune": {
       "title": "Software Development Company in Pune | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Pune businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Pune, software company in Pune, custom software development Pune, app development company Pune, mobile app developers Pune, CRM software Pune, ERP software Pune, web application development Pune",
+      "keywords": "software development company in Pune, software company in Pune, custom software development Pune, CRM software Pune, ERP software Pune, web application development Pune",
       "h1": "Software development company for Pune businesses",
       "intro": "Pune is next door to our Mumbai and Navi Mumbai teams. We build custom software, mobile apps and CRMs for Pune startups, manufacturers and educational institutes - with in-person meetings possible when needed.",
       "city": "Pune",
@@ -2347,7 +2400,7 @@
     "/software-development-company-kolkata": {
       "title": "Software Development Company in Kolkata | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Kolkata businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Kolkata, software company in Kolkata, custom software development Kolkata, app development company Kolkata, mobile app developers Kolkata, CRM software Kolkata, ERP software Kolkata, web application development Kolkata",
+      "keywords": "software development company in Kolkata, software company in Kolkata, custom software development Kolkata, CRM software Kolkata, ERP software Kolkata, web application development Kolkata",
       "h1": "Software development company for Kolkata businesses",
       "intro": "Kolkata trading houses, manufacturers and service firms use us to move from registers and Excel to proper software - billing, stock, CRM and mobile apps built around how you already work.",
       "city": "Kolkata",
@@ -2460,7 +2513,7 @@
     "/software-development-company-ahmedabad": {
       "title": "Software Development Company in Ahmedabad | GrowWWW",
       "description": "Custom software, mobile app and CRM development for Ahmedabad businesses - fixed-price quotes, weekly demos and support after launch. Free consultation.",
-      "keywords": "software development company in Ahmedabad, software company in Ahmedabad, custom software development Ahmedabad, app development company Ahmedabad, mobile app developers Ahmedabad, CRM software Ahmedabad, ERP software Ahmedabad, web application development Ahmedabad",
+      "keywords": "software development company in Ahmedabad, software company in Ahmedabad, custom software development Ahmedabad, CRM software Ahmedabad, ERP software Ahmedabad, web application development Ahmedabad",
       "h1": "Software development company for Ahmedabad businesses",
       "intro": "Ahmedabad's manufacturers, traders and exporters work with us on ERP-style software, CRMs and mobile apps - practical tools for orders, stock, dispatch and payments, with a fixed quote.",
       "city": "Ahmedabad",
@@ -4785,7 +4838,7 @@
     },
     "/car-dealer-app-development": {
       "topic": "industry",
-      "serviceBase": "/services/software-solutions",
+      "serviceBase": "/services/mobile-app-development",
       "title": "Car Dealer App Development for Used Car Showrooms | GrowWWW",
       "description": "Your own used-car dealer app with live stock, photos, EMI calculator, sell-your-car form and WhatsApp enquiries, published on Google Play and the App Store with your logo.",
       "keywords": "car dealer app development, used car dealer app, car showroom app India, car dealership app Lucknow, car dealer mobile app, sell my car app for dealers",
@@ -4864,7 +4917,7 @@
     },
     "/bus-booking-app-development": {
       "topic": "industry",
-      "serviceBase": "/services/software-solutions",
+      "serviceBase": "/services/mobile-app-development",
       "title": "Bus Booking App Development for Private Bus Operators | GrowWWW",
       "description": "Your own bus ticket booking app: live seat map, WhatsApp tickets, food pre-order at stops, live tracking, SOS and loyalty. Published on Google Play and the App Store with your logo.",
       "keywords": "bus booking app development, bus ticket booking app for operators, private bus operator app, bus reservation app India, white label bus booking app, travels app development",
@@ -4943,7 +4996,7 @@
     },
     "/jewellery-app-development": {
       "topic": "industry",
-      "serviceBase": "/services/software-solutions",
+      "serviceBase": "/services/mobile-app-development",
       "title": "Jewellery App Development with Virtual Try-On | GrowWWW",
       "description": "Your own jewellery store app with camera virtual try-on, live gold rate pricing, gold savings plan, digital gold and video call shopping. Published on Google Play and the App Store with your logo.",
       "keywords": "jewellery app development, jewellery store app, virtual try on jewellery app, jewellery app with live gold rate, gold savings scheme app, jewellery shop app India",
@@ -5016,6 +5069,583 @@
         "/services/software-solutions",
         "/car-dealer-app-development",
         "/bus-booking-app-development"
+      ],
+      "priority": 0.7
+    },
+    "/app-development-company-mumbai": {
+      "title": "App Development Company in Mumbai | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Mumbai businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Mumbai, mobile app development company in Mumbai, android app development Mumbai, iOS app development Mumbai, app developers in Mumbai, Flutter app development Mumbai, app development cost Mumbai",
+      "h1": "App development company in Mumbai",
+      "intro": "From Andheri and Powai startups to Lower Parel brands and Dadar retailers, we build Android and iOS apps that Mumbai customers use to order, book and pay - with your logo, an admin panel for your team and publishing on Google Play and the App Store.",
+      "city": "Mumbai",
+      "areas": [
+        "Andheri",
+        "Powai",
+        "Bandra-Kurla Complex",
+        "Lower Parel",
+        "Dadar",
+        "Goregaon",
+        "Malad",
+        "Borivali",
+        "Thane"
+      ],
+      "industries": [
+        "Startups in Andheri and Powai launching their first Android and iOS app",
+        "Restaurants, cloud kitchens and sweet shops taking orders without aggregator commission",
+        "Gyms, salons and clinics that want bookings and reminders in their own app",
+        "Real estate developers sharing projects, site-visit slots and payment schedules",
+        "Jewellers and retailers in Zaveri Bazaar and Dadar showing catalogues and daily rates"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you have an app development team in Mumbai?",
+          "a": "Yes. GrowWWW has a Mumbai team and a staffed office in Navi Mumbai, so we can meet in person or work over calls and WhatsApp."
+        },
+        {
+          "q": "Can you build a food ordering app for my Mumbai restaurant?",
+          "a": "Yes - menu, cart, UPI and card payments, order alerts on WhatsApp and an admin panel to change prices and items, so orders come to you directly."
+        },
+        {
+          "q": "How much does it cost to build an app in Mumbai?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        }
+      ],
+      "priority": 0.8
+    },
+    "/app-development-company-navi-mumbai": {
+      "title": "App Development Company in Navi Mumbai | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Navi Mumbai businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Navi Mumbai, mobile app development company in Navi Mumbai, android app development Navi Mumbai, iOS app development Navi Mumbai, app developers in Navi Mumbai, Flutter app development Navi Mumbai, app development cost Navi Mumbai",
+      "h1": "App development company in Navi Mumbai",
+      "intro": "Our office is in Kalamboli, so Navi Mumbai businesses can meet the people building their app. We make Android and iOS apps for shops, clinics, gyms, schools and transport firms from Vashi to Panvel - with your logo and published on Google Play and the App Store.",
+      "city": "Navi Mumbai",
+      "areas": [
+        "Kalamboli",
+        "Panvel",
+        "Kharghar",
+        "CBD Belapur",
+        "Vashi",
+        "Nerul",
+        "Ulwe",
+        "Kamothe",
+        "Airoli"
+      ],
+      "industries": [
+        "Shops and supermarkets in Vashi and Kharghar taking orders for home delivery",
+        "Clinics and diagnostic centres in Belapur and Nerul booking appointments",
+        "Schools and coaching classes in Kharghar sharing attendance, fees and notices",
+        "Transporters and logistics firms around Kalamboli and Taloja tracking trips",
+        "Housing societies that want a members, visitors and maintenance app"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Where is your Navi Mumbai office?",
+          "a": "Bema Office Complex, D-3088, Sector AWC, Kalamboli, Panvel 410218. Call or WhatsApp to fix a time to visit."
+        },
+        {
+          "q": "Can you build an app for my housing society?",
+          "a": "Yes - member and visitor records, maintenance bills and reminders, notices and complaints, with separate logins for the committee, security and residents."
+        },
+        {
+          "q": "How much does it cost to build an app in Navi Mumbai?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        }
+      ],
+      "priority": 0.8
+    },
+    "/app-development-company-lucknow": {
+      "title": "App Development Company in Lucknow | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Lucknow businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Lucknow, mobile app development company in Lucknow, android app development Lucknow, iOS app development Lucknow, app developers in Lucknow, Flutter app development Lucknow, app development cost Lucknow",
+      "h1": "App development company in Lucknow",
+      "intro": "GrowWWW is registered in Lucknow and has a team here. We build Android and iOS apps for Lucknow's coaching institutes, hospitals, jewellers, sweet shops and bus operators - in Hindi or English, with your logo, and published on Google Play and the App Store.",
+      "city": "Lucknow",
+      "areas": [
+        "Gomti Nagar",
+        "Hazratganj",
+        "Aliganj",
+        "Indira Nagar",
+        "Mahanagar",
+        "Jankipuram",
+        "Aminabad",
+        "Chowk",
+        "Alambagh"
+      ],
+      "industries": [
+        "Coaching institutes sharing classes, tests, fees and results with students and parents",
+        "Hospitals and clinics booking OPD appointments and sending reports",
+        "Jewellers in Chowk and Aminabad showing catalogues and live gold rates",
+        "Sweet shops and restaurants taking festival and bulk orders",
+        "Private bus operators selling seats on their own booking app"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you have an office in Lucknow?",
+          "a": "Yes. GrowWWW has a Lucknow team, so we can meet in person, and we also work over phone, WhatsApp and video calls."
+        },
+        {
+          "q": "Can the app be in Hindi?",
+          "a": "Yes. Apps can be in Hindi, English or both, with a language switch."
+        },
+        {
+          "q": "How much does it cost to build an app in Lucknow?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        }
+      ],
+      "priority": 0.8
+    },
+    "/app-development-company-delhi": {
+      "title": "App Development Company in Delhi | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Delhi businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Delhi, mobile app development company in Delhi, android app development Delhi, iOS app development Delhi, app developers in Delhi, Flutter app development Delhi, app development cost Delhi",
+      "h1": "App development company in Delhi",
+      "intro": "From Karol Bagh traders and Chandni Chowk wholesalers to Saket clinics and South Delhi brands, we build Android and iOS apps that Delhi customers use to order, book and pay - planned with you over video calls and published under your name.",
+      "city": "Delhi",
+      "remote": true,
+      "areas": [
+        "Connaught Place",
+        "Karol Bagh",
+        "Chandni Chowk",
+        "Saket",
+        "Lajpat Nagar",
+        "Rajouri Garden",
+        "Dwarka",
+        "Rohini",
+        "Laxmi Nagar"
+      ],
+      "industries": [
+        "Wholesalers and distributors taking repeat orders from retailers",
+        "Coaching institutes in Mukherjee Nagar and Laxmi Nagar running classes and tests",
+        "Clinics and diagnostic labs booking appointments and home sample collection",
+        "Fashion and D2C brands selling with their own app",
+        "Restaurants and sweet shops taking direct delivery orders"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build a B2B ordering app for my retailers?",
+          "a": "Yes - your retailers see their prices and schemes, place repeat orders and track dispatch, and you see every order and outstanding amount in an admin panel."
+        },
+        {
+          "q": "How much does it cost to build an app in Delhi?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        },
+        {
+          "q": "You don't have an office in Delhi. How do we work together?",
+          "a": "We work with Delhi businesses over video calls, WhatsApp and screen-sharing from our teams in Mumbai, Navi Mumbai and Lucknow. You see the app on your own phone at every stage and get the same fixed quote and support as local clients."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/app-development-company-bengaluru": {
+      "title": "App Development Company in Bengaluru | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Bengaluru businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Bengaluru, mobile app development company in Bengaluru, android app development Bengaluru, iOS app development Bengaluru, app developers in Bengaluru, Flutter app development Bengaluru, app development cost Bengaluru",
+      "h1": "App development company in Bengaluru",
+      "intro": "Bengaluru founders need apps that look polished and ship fast. We build Android and iOS apps and MVPs with Flutter or React Native - for startups in Koramangala and HSR Layout and for local businesses from Indiranagar to Whitefield.",
+      "city": "Bengaluru",
+      "remote": true,
+      "areas": [
+        "Koramangala",
+        "HSR Layout",
+        "Indiranagar",
+        "Whitefield",
+        "Electronic City",
+        "Jayanagar",
+        "JP Nagar",
+        "Marathahalli",
+        "Hebbal"
+      ],
+      "industries": [
+        "Startups building an MVP to show investors and first users",
+        "Cafes, cloud kitchens and bakeries taking direct orders",
+        "Gyms, yoga studios and salons with bookings and memberships",
+        "Service businesses sending technicians and tracking jobs",
+        "Schools and edtech teams running classes and tests in an app"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build an MVP for my startup?",
+          "a": "Yes. We agree the smallest version that proves your idea, build it on Android and iOS from one codebase and publish it, so you can show investors and users quickly and add features after."
+        },
+        {
+          "q": "How much does it cost to build an app in Bengaluru?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        },
+        {
+          "q": "You don't have an office in Bengaluru. How do we work together?",
+          "a": "We work with Bengaluru businesses over video calls, WhatsApp and screen-sharing from our teams in Mumbai, Navi Mumbai and Lucknow. You see the app on your own phone at every stage and get the same fixed quote and support as local clients."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/app-development-company-hyderabad": {
+      "title": "App Development Company in Hyderabad | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Hyderabad businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Hyderabad, mobile app development company in Hyderabad, android app development Hyderabad, iOS app development Hyderabad, app developers in Hyderabad, Flutter app development Hyderabad, app development cost Hyderabad",
+      "h1": "App development company in Hyderabad",
+      "intro": "From HITEC City startups to Ameerpet training institutes and Secunderabad retailers, we build Android and iOS apps for Hyderabad businesses - with your logo, an admin panel for your team and publishing on both stores.",
+      "city": "Hyderabad",
+      "remote": true,
+      "areas": [
+        "HITEC City",
+        "Gachibowli",
+        "Madhapur",
+        "Kondapur",
+        "Banjara Hills",
+        "Jubilee Hills",
+        "Ameerpet",
+        "Kukatpally",
+        "Secunderabad"
+      ],
+      "industries": [
+        "Startups and IT firms in HITEC City and Gachibowli launching a product app",
+        "Training institutes in Ameerpet running batches, tests and placements",
+        "Hospitals and clinics booking appointments and sharing reports",
+        "Jewellers and textile retailers showing catalogues and offers",
+        "Restaurants and biryani outlets taking direct orders"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Can you build an app for my training institute?",
+          "a": "Yes - courses, batches, recorded and live classes, tests, fee payments and placement updates, with separate logins for students and staff."
+        },
+        {
+          "q": "How much does it cost to build an app in Hyderabad?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        },
+        {
+          "q": "You don't have an office in Hyderabad. How do we work together?",
+          "a": "We work with Hyderabad businesses over video calls, WhatsApp and screen-sharing from our teams in Mumbai, Navi Mumbai and Lucknow. You see the app on your own phone at every stage and get the same fixed quote and support as local clients."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/app-development-company-chennai": {
+      "title": "App Development Company in Chennai | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Chennai businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Chennai, mobile app development company in Chennai, android app development Chennai, iOS app development Chennai, app developers in Chennai, Flutter app development Chennai, app development cost Chennai",
+      "h1": "App development company in Chennai",
+      "intro": "We build Android and iOS apps for Chennai businesses - from OMR startups and T. Nagar retailers to Ambattur manufacturers - in English and Tamil, with your logo and published on Google Play and the App Store.",
+      "city": "Chennai",
+      "remote": true,
+      "areas": [
+        "T. Nagar",
+        "Anna Nagar",
+        "Adyar",
+        "Velachery",
+        "OMR",
+        "Guindy",
+        "Porur",
+        "Tambaram",
+        "Ambattur"
+      ],
+      "industries": [
+        "Textile and jewellery showrooms in T. Nagar showing collections and offers",
+        "Manufacturers in Ambattur and Guindy taking dealer orders",
+        "Hospitals and clinics booking appointments",
+        "Schools and coaching centres sharing attendance, fees and homework",
+        "Startups on OMR launching their first app"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Can the app be in Tamil?",
+          "a": "Yes. Apps can be in Tamil, English or both, with a language switch."
+        },
+        {
+          "q": "How much does it cost to build an app in Chennai?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        },
+        {
+          "q": "You don't have an office in Chennai. How do we work together?",
+          "a": "We work with Chennai businesses over video calls, WhatsApp and screen-sharing from our teams in Mumbai, Navi Mumbai and Lucknow. You see the app on your own phone at every stage and get the same fixed quote and support as local clients."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/app-development-company-pune": {
+      "title": "App Development Company in Pune | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Pune businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Pune, mobile app development company in Pune, android app development Pune, iOS app development Pune, app developers in Pune, Flutter app development Pune, app development cost Pune",
+      "h1": "App development company in Pune",
+      "intro": "From Hinjewadi and Baner startups to Pimpri-Chinchwad manufacturers and Kothrud coaching classes, we build Android and iOS apps for Pune businesses - and our Mumbai and Navi Mumbai teams are a short drive away for a meeting.",
+      "city": "Pune",
+      "remote": true,
+      "areas": [
+        "Hinjewadi",
+        "Baner",
+        "Kharadi",
+        "Viman Nagar",
+        "Kothrud",
+        "Wakad",
+        "Hadapsar",
+        "Pimpri-Chinchwad",
+        "Magarpatta"
+      ],
+      "industries": [
+        "Startups in Hinjewadi, Baner and Kharadi launching a product",
+        "Manufacturers in Pimpri-Chinchwad and Chakan managing dealers and service visits",
+        "Coaching classes and schools in Kothrud and Wakad",
+        "Gyms, salons and clinics with bookings and memberships",
+        "Restaurants and cloud kitchens taking direct orders"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Can you meet us in Pune?",
+          "a": "Yes. Most of the work happens over calls and WhatsApp, and our Mumbai and Navi Mumbai teams can visit Pune for key meetings."
+        },
+        {
+          "q": "How much does it cost to build an app in Pune?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        },
+        {
+          "q": "You don't have an office in Pune. How do we work together?",
+          "a": "We work with Pune businesses over video calls, WhatsApp and screen-sharing from our teams in Mumbai, Navi Mumbai and Lucknow. You see the app on your own phone at every stage and get the same fixed quote and support as local clients."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/app-development-company-kolkata": {
+      "title": "App Development Company in Kolkata | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Kolkata businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Kolkata, mobile app development company in Kolkata, android app development Kolkata, iOS app development Kolkata, app developers in Kolkata, Flutter app development Kolkata, app development cost Kolkata",
+      "h1": "App development company in Kolkata",
+      "intro": "We build Android and iOS apps for Kolkata businesses - Burrabazar traders, Park Street restaurants, Salt Lake startups and the city's sweet shops - in English, Bengali or Hindi, with your logo and published on both stores.",
+      "city": "Kolkata",
+      "remote": true,
+      "areas": [
+        "Salt Lake",
+        "New Town",
+        "Park Street",
+        "Burrabazar",
+        "Gariahat",
+        "Ballygunge",
+        "Howrah",
+        "Behala",
+        "Dum Dum"
+      ],
+      "industries": [
+        "Wholesalers and traders in Burrabazar taking repeat orders",
+        "Sweet shops and restaurants taking festival and delivery orders",
+        "IT firms and startups in Salt Lake and New Town",
+        "Schools and coaching centres sharing classes and fees",
+        "Jewellers showing catalogues and live gold rates"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Can the app be in Bengali?",
+          "a": "Yes. Apps can be in Bengali, English, Hindi or a mix, with a language switch."
+        },
+        {
+          "q": "How much does it cost to build an app in Kolkata?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        },
+        {
+          "q": "You don't have an office in Kolkata. How do we work together?",
+          "a": "We work with Kolkata businesses over video calls, WhatsApp and screen-sharing from our teams in Mumbai, Navi Mumbai and Lucknow. You see the app on your own phone at every stage and get the same fixed quote and support as local clients."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/app-development-company-ahmedabad": {
+      "title": "App Development Company in Ahmedabad | Android & iOS | GrowWWW",
+      "description": "Android & iOS app development for Ahmedabad businesses - your logo, admin panel, payments and Play Store publishing. Fixed quote. Free consultation.",
+      "keywords": "app development company in Ahmedabad, mobile app development company in Ahmedabad, android app development Ahmedabad, iOS app development Ahmedabad, app developers in Ahmedabad, Flutter app development Ahmedabad, app development cost Ahmedabad",
+      "h1": "App development company in Ahmedabad",
+      "intro": "Ahmedabad runs on trade and manufacturing. We build Android and iOS apps for the city's textile traders, manufacturers, jewellers and retailers - dealer ordering, catalogues and service apps in English, Gujarati or Hindi.",
+      "city": "Ahmedabad",
+      "remote": true,
+      "areas": [
+        "SG Highway",
+        "Prahlad Nagar",
+        "Satellite",
+        "Navrangpura",
+        "CG Road",
+        "Bopal",
+        "Maninagar",
+        "Naroda",
+        "Vastrapur"
+      ],
+      "industries": [
+        "Textile traders and manufacturers taking dealer orders",
+        "Engineering and chemical manufacturers on GIDC estates managing distributors",
+        "Jewellers showing catalogues and live gold rates",
+        "Retailers and restaurants taking direct orders",
+        "Schools and coaching classes sharing fees and results"
+      ],
+      "service": "Mobile App Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile app (Android / iOS)",
+      "included": [
+        "Android and iOS apps from one codebase with Flutter or React Native",
+        "Your name, logo and colours on the app, the icon and the store listing",
+        "Admin panel so your team can update products, prices and offers without a developer",
+        "Login, booking, ordering, payments (UPI, cards), push notifications and WhatsApp alerts",
+        "Publishing on Google Play and the App Store, including listing, screenshots and review",
+        "Privacy policy, data safety form and account-deletion page the stores require",
+        "Updates, fixes and new features after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Can the app be in Gujarati?",
+          "a": "Yes. Apps can be in Gujarati, English, Hindi or a mix, with a language switch."
+        },
+        {
+          "q": "How much does it cost to build an app in Ahmedabad?",
+          "a": "It depends on the screens and features you need. After a free consultation we send a written scope with a fixed quote and timeline - no hidden charges."
+        },
+        {
+          "q": "Will my app be on Google Play and the App Store?",
+          "a": "Yes. We publish it under your business name and logo and handle the listing, screenshots, privacy policy and store review."
+        },
+        {
+          "q": "You don't have an office in Ahmedabad. How do we work together?",
+          "a": "We work with Ahmedabad businesses over video calls, WhatsApp and screen-sharing from our teams in Mumbai, Navi Mumbai and Lucknow. You see the app on your own phone at every stage and get the same fixed quote and support as local clients."
+        }
       ],
       "priority": 0.7
     }

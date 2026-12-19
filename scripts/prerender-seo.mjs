@@ -152,7 +152,7 @@ const appHtml = (variant) => site.app?.live
 const appVariant = (path, page) =>
   path === "/" ? "default"
   : path === "/services/algo-trading" || page.topic === "platform" || page.topic === "guide" || page.serviceBase === "/services/algo-trading" ? "algo"
-  : path === "/services/software-solutions" || page.serviceBase === "/services/software-solutions" ? "software"
+  : ["/services/software-solutions", "/services/mobile-app-development"].includes(path) || ["/services/software-solutions", "/services/mobile-app-development"].includes(page.serviceBase) ? "software"
   : null;
 function appSchema(path, page) {
   return {
@@ -276,7 +276,11 @@ for (const [path, page] of Object.entries(pages)) {
     const platforms = pages[page.serviceBase]?.sections?.find((s) => s.links && s.h2.includes("platform"));
     if (platforms) extra += sectionHtml({ ...platforms, h2: `Algo development by platform for ${page.city} traders` });
   }
-  if (path === "/services/software-solutions") {
+  if (path.startsWith("/services/")) {
+    const cities = Object.entries(pages).filter(([, p]) => p.serviceBase === path && p.city && !p.topic);
+    if (cities.length) extra += `<h2>${esc(page.h1)} by city</h2><ul>${cities.map(([u, p]) => `<li><a href="${u}">${esc(p.h1)}</a></li>`).join("")}</ul>`;
+  }
+  if (path === "/services/software-solutions" || path === "/services/mobile-app-development") {
     const ind = ["/car-dealer-app-development", "/bus-booking-app-development", "/jewellery-app-development"].filter((r) => pages[r]);
     extra += `<h2>Ready-made apps for your industry</h2><p>Working demo apps we brand with your name and logo, then publish on Google Play and the App Store for you.</p><ul>${ind.map((r) => `<li><a href="${r}">${esc(pages[r].h1)}</a></li>`).join("")}</ul>`;
   }

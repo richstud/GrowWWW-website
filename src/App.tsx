@@ -22,6 +22,7 @@ const ProductDetail = lazy(() => import("./pages/ProductDetail"));
 const WebDesign = lazy(() => import("./pages/services/WebDesign"));
 const SoftwareSolutions = lazy(() => import("./pages/services/SoftwareSolutions"));
 const Automations = lazy(() => import("./pages/services/Automations"));
+const MobileApps = lazy(() => import("./pages/services/MobileApps"));
 const DigitalMarketing = lazy(() => import("./pages/services/DigitalMarketing"));
 const AlgoTrading = lazy(() => import("./pages/services/AlgoTrading"));
 const NotFound = lazy(() => import("./pages/NotFound"));
@@ -65,6 +66,7 @@ const App = () => (
           <Route path="/services" element={<Services />} />
           <Route path="/services/web-design" element={<WebDesign />} />
           <Route path="/services/software-solutions" element={<SoftwareSolutions />} />
+          <Route path="/services/mobile-app-development" element={<MobileApps />} />
           <Route path="/services/automations" element={<Automations />} />
           <Route path="/services/digital-marketing" element={<DigitalMarketing />} />
           <Route path="/services/algo-trading" element={<AlgoTrading />} />

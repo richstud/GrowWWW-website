@@ -28,7 +28,8 @@ const PAGES = seo.pages as Record<string, Partial<CityPage>>;
 
 const services = [
   { icon: Code, title: "Website design & development", href: "/services/web-design", copy: "Business websites, e-commerce stores and landing pages that load fast and rank.", city: "web-design-company" },
-  { icon: Smartphone, title: "Software & app development", href: "/services/software-solutions", copy: "Android & iOS apps, web apps, CRMs, ERPs and custom software.", city: "software-development-company" },
+  { icon: Smartphone, title: "Mobile app development", href: "/services/mobile-app-development", copy: "Android & iOS apps with your logo, published on Google Play and the App Store.", city: "app-development-company" },
+  { icon: Code, title: "Custom software development", href: "/services/software-solutions", copy: "Web apps, CRMs, ERPs, billing and inventory software built around your process.", city: "software-development-company" },
   { icon: Zap, title: "AI & business automation", href: "/services/automations", copy: "AI agents and chatbots, WhatsApp automation, workflow and CRM automation.", city: "ai-automation-company" },
   { icon: CandlestickChart, title: "Algo trading software", href: "/services/algo-trading", copy: "Trading bots on your broker's API, TradingView alerts to orders, backtesting and Telegram alerts.", city: "algo-trading-software-developer" },
   { icon: TrendingUp, title: "Digital marketing & SEO", href: "/services/digital-marketing", copy: "Local SEO, Google Business Profile, Google Ads and social media marketing.", city: "digital-marketing-agency" },
@@ -233,7 +234,7 @@ export default function LocationPage() {
       </section>
 
       {page.serviceBase === "/services/algo-trading" && <PlayAppBanner variant="algo" />}
-      {page.serviceBase === "/services/software-solutions" && <PlayAppBanner variant="software" />}
+      {(page.serviceBase === "/services/software-solutions" || page.serviceBase === "/services/mobile-app-development") && <PlayAppBanner variant="software" />}
 
       <section className="px-4">
         <div className="container mx-auto max-w-6xl">

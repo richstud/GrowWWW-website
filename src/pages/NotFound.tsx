@@ -8,7 +8,7 @@ import { PageHero, secondaryBtn } from "@/components/PageHero";
 
 const suggestions = [
   { to: "/services/web-design", label: "Website design" },
-  { to: "/services/software-solutions", label: "Apps & software" },
+  { to: "/services/mobile-app-development", label: "Mobile apps" },
   { to: "/services/automations", label: "Automation" },
   { to: "/services/digital-marketing", label: "Digital marketing" },
   { to: "/services/algo-trading", label: "Algo trading software" },

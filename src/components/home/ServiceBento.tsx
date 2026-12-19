@@ -187,7 +187,7 @@ export const ServiceBento = () => (
     <Tile className="md:col-span-4" href="/services/web-design" title="Websites & online stores" text="Fast, mobile-first sites and stores with UPI and COD, built to turn visitors into enquiries.">
       <WebsiteDemo />
     </Tile>
-    <Tile className="md:col-span-2" href="/services/software-solutions" title="Mobile apps & software" text="Android, iOS and custom software around how your team works.">
+    <Tile className="md:col-span-2" href="/services/mobile-app-development" title="Mobile apps" text="Android and iOS apps with your logo, published on Google Play and the App Store.">
       <AppDemo />
     </Tile>
     <Tile className="md:col-span-2" href="/services/automations" title="AI & software automation" text="AI agents that reply to customers, follow up and update your lead sheet on their own.">

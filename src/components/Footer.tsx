@@ -15,7 +15,8 @@ const quickLinks = [
 
 const serviceLinks = [
   { to: "/services/web-design", label: "Website Design & Development" },
-  { to: "/services/software-solutions", label: "Mobile App & Software Development" },
+  { to: "/services/mobile-app-development", label: "Mobile App Development" },
+  { to: "/services/software-solutions", label: "Custom Software Development" },
   { to: "/services/automations", label: "AI & Business Automation" },
   { to: "/services/digital-marketing", label: "SEO & Digital Marketing" },
   { to: "/services/algo-trading", label: "Algo Trading Software" },
