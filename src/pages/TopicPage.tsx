@@ -1,4 +1,4 @@
-import { Link, useLocation } from "react-router-dom";
+import { Link, Navigate, useLocation } from "react-router-dom";
 import { ArrowRight, ArrowUpRight, MessageCircle, Smartphone } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -34,13 +34,15 @@ type Topic = {
   /** An interactive tool shown under the hero, loaded only on its page. */
   widget?: "app-cost";
   /** Messages for the scrolling bar under the hero. */
-  ticker?: TickerItem[];
+  ticker?: (TickerItem & { until?: string })[];
   /** For offers: the last day (YYYY-MM-DD, India time). After it the page says the offer has ended. */
   expires?: string;
+  /** Where visitors go once the page has expired. */
+  redirectAfterExpiry?: string;
   published?: string; updated?: string;
   figure?: FigureData;
   sections: TopicSectionData[];
-  faqs?: { q: string; a: string }[];
+  faqs?: { q: string; a: string; until?: string }[];
   related?: string[];
 };
 const PAGES = seo.pages as Record<string, Partial<Topic>>;
@@ -48,6 +50,7 @@ const ORIGIN = seo.site.origin;
 const ORG = { "@id": `${ORIGIN}/#organization` };
 const APP = (seo.site as { app?: { name: string; packageId: string; playUrl: string; os: string } }).app;
 
+const isPastDay = (day?: string) => !!day && Date.now() > new Date(day + "T23:59:59+05:30").getTime();
 const formatDate = (iso?: string) =>
   iso ? new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" }) : "";
 
@@ -62,11 +65,18 @@ export default function TopicPage() {
   // Platform pages and guides are about algo trading unless they belong to another service.
   const isAlgo = (page.topic === "platform" || isGuide) && (!page.serviceBase || page.serviceBase === "/services/algo-trading");
   const Widget = page.widget ? WIDGETS[page.widget] : undefined;
-  const ended = !!page.expires && Date.now() > new Date(page.expires + "T23:59:59+05:30").getTime();
+  // Time-limited content (see scripts/expiry.mjs): the build drops it after its date, and this
+  // does the same for pages built before the date.
+  const isPast = (day?: string) => !!day && Date.now() > new Date(day + "T23:59:59+05:30").getTime();
+  const ended = isPast(page.expires);
+  if (ended && page.redirectAfterExpiry) return <Navigate to={page.redirectAfterExpiry} replace />;
+  const live = <T extends { until?: string }>(items?: T[]) => items?.filter((x) => !isPast(x.until));
+  const ticker = live(page.ticker);
+  const faqs = live(page.faqs);
   const base = page.serviceBase ? PAGES[page.serviceBase] : undefined;
   const baseLabel = base?.label || base?.h1 || "Services";
   const url = ORIGIN + pathname;
-  const related = (page.related || []).filter((r) => PAGES[r]);
+  const related = (page.related || []).filter((r) => PAGES[r] && !isPastDay(PAGES[r]?.expires));
 
   const schema: object[] = [
     {
@@ -111,11 +121,11 @@ export default function TopicPage() {
           publisher: ORG,
         }]
       : []),
-    ...(page.faqs?.length
+    ...(faqs?.length
       ? [{
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          mainEntity: page.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
         }]
       : []),
   ];
@@ -169,8 +179,8 @@ export default function TopicPage() {
             This offer ended on {formatDate(page.expires)}. Message us to hear about our current offers.
           </p>
         </div>
-      ) : page.ticker?.length ? (
-        <NoticeTicker items={page.ticker} label={page.widget ? "About this estimate" : "Offer"} />
+      ) : ticker?.length ? (
+        <NoticeTicker items={ticker} label={page.widget ? "About this estimate" : "Offer"} />
       ) : null}
 
       {Widget && (
@@ -192,12 +202,12 @@ export default function TopicPage() {
         </p>
       </div>}
 
-      {page.faqs?.length ? (
+      {faqs?.length ? (
         <section className="px-4 py-16 md:py-20">
           <div className="container mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
             <h2 className="font-display text-4xl md:text-5xl">Common questions</h2>
             <Accordion type="single" collapsible defaultValue="f-0" className="w-full">
-              {page.faqs.map((f, i) => (
+              {faqs.map((f, i) => (
                 <AccordionItem key={f.q} value={`f-${i}`} className="border-border">
                   <AccordionTrigger className="py-5 text-left text-base font-semibold hover:no-underline md:text-lg">{f.q}</AccordionTrigger>
                   <AccordionContent className="text-base leading-relaxed text-muted-foreground">{f.a}</AccordionContent>

@@ -14,10 +14,12 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { pruneExpired } from "./expiry.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(root, process.argv[2] || "dist");
-const seo = JSON.parse(readFileSync(join(root, "src/seo/seo.config.json"), "utf8"));
+// Expired offers are left out of the pages and the sitemap (see scripts/expiry.mjs).
+const seo = pruneExpired(JSON.parse(readFileSync(join(root, "src/seo/seo.config.json"), "utf8")));
 const { site, pages, faqs } = seo;
 const template = readFileSync(join(DIST, "index.html"), "utf8");
 

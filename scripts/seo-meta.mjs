@@ -4,9 +4,12 @@
 // page that shows them. Runs before every build and dev start.
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 
-const cfg = JSON.parse(await readFile(new URL("../src/seo/seo.config.json", import.meta.url), "utf8"));
+import { pruneExpired } from "./expiry.mjs";
+
+// Expired offers and messages are left out (see scripts/expiry.mjs).
+const cfg = pruneExpired(JSON.parse(await readFile(new URL("../src/seo/seo.config.json", import.meta.url), "utf8")));
 // Only what menus, links, breadcrumbs and page titles need; descriptions and keywords stay in each page's file.
-const KEEP = ["title", "service", "city", "areaServed", "topic", "serviceBase", "h1", "label"];
+const KEEP = ["title", "service", "city", "areaServed", "topic", "serviceBase", "h1", "label", "expires"];
 const pages = Object.fromEntries(
   Object.entries(cfg.pages).map(([path, p]) => [path, Object.fromEntries(KEEP.filter((k) => p[k] !== undefined).map((k) => [k, p[k]]))]),
 );

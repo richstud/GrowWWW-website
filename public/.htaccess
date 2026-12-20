@@ -24,6 +24,11 @@ RewriteRule ^index\.html$ / [L,R=301]
 # 3. Drop trailing slashes: /about/ -> /about
 RewriteRule ^(.+)/$ /$1 [L,R=301]
 
+# 3b. Time-limited offers: once an offer ends, its page moves for good to the startup offers page.
+#     %{TIME} is the server clock (UTC); 20270410183000 = 10 April 2027, 23:59:59 India time.
+RewriteCond %{TIME} >20270410183000
+RewriteRule ^offers/new-year-offer$ https://www.growwww.in/offers/startup-small-business [L,R=301]
+
 # 4. Real files (assets, images, sitemap.xml, robots.txt) are served as-is
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
