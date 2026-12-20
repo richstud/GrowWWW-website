@@ -16,7 +16,7 @@ import { usePage } from "@/lib/pageContent";
 import { QuoteLink } from "@/components/QuoteLink";
 import { Figure, TopicSection, type FigureData, type TopicSectionData } from "@/components/TopicContent";
 
-type Cfg = { h1: string; label?: string; intro: string; included?: string[]; faqs?: { q: string; a: string }[]; sections?: TopicSectionData[]; figure?: FigureData };
+type Cfg = { h1: string; label?: string; intro: string; included?: string[]; faqs?: { q: string; a: string }[]; sections?: TopicSectionData[]; figure?: FigureData; related?: string[] };
 
 export const SERVICE_LINKS = [
   { to: "/services/web-design", label: "Websites & online stores" },
@@ -92,6 +92,8 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
   const label = cfg.label || cfg.h1;
   // A page with its own step-by-step section doesn't need the generic process band.
   const ownProcess = cfg.sections?.some((s) => s.steps);
+  const metaPages = seo.pages as Record<string, { h1?: string; label?: string }>;
+  const relatedPages = (cfg.related || []).filter((r) => metaPages[r]).map((r) => [r, metaPages[r]] as const);
   // City pages for this service, offices first, as they appear in the config.
   const cityPages = Object.entries(seo.pages as Record<string, { city?: string; serviceBase?: string; topic?: string }>)
     .filter(([, p]) => p.serviceBase === path && p.city && !p.topic)
@@ -214,6 +216,24 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
                     <span className="font-display text-xl">{label}</span>
                     <span className="mt-1 text-sm text-muted-foreground">{text}</span>
                     <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">See the app <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" /></span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {relatedPages.length > 0 && (
+        <section className="px-4 pb-4 pt-12">
+          <div className="container mx-auto max-w-7xl">
+            <h2 className="font-display text-3xl md:text-4xl">Related</h2>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {relatedPages.map(([to, p]) => (
+                <li key={to}>
+                  <Link to={to} className="group flex h-full items-start justify-between gap-3 rounded-2xl border border-border p-5 transition-colors hover:border-primary">
+                    <span className="font-display text-xl leading-snug">{p.label || p.h1}</span>
+                    <ArrowUpRight className="mt-1 h-5 w-5 flex-shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
                   </Link>
                 </li>
               ))}

@@ -14,6 +14,10 @@ import { useSiteContent, waLink } from "@/lib/content";
 import seo from "@/generated/seo-meta.json";
 import { usePage } from "@/lib/pageContent";
 import NotFound from "./NotFound";
+import { lazy, Suspense } from "react";
+
+// Interactive tools, each loaded only on the page that shows it.
+const WIDGETS = { "app-cost": lazy(() => import("@/components/AppCostCalculator")) };
 
 /**
  * Keyword pages driven by src/seo/seo.config.json (`topic: "platform" | "guide"`):
@@ -24,6 +28,10 @@ type Topic = {
   topic: "platform" | "guide" | "region" | "area" | "app" | "industry";
   h1: string; intro: string; description: string; keywords?: string;
   service?: string; serviceBase?: string; label?: string;
+  /** Service preselected in the enquiry form. */
+  formService?: string;
+  /** An interactive tool shown under the hero, loaded only on its page. */
+  widget?: "app-cost";
   published?: string; updated?: string;
   figure?: FigureData;
   sections: TopicSectionData[];
@@ -46,7 +54,9 @@ export default function TopicPage() {
 
   const isGuide = page.topic === "guide";
   const isApp = page.topic === "app";
-  const isAlgo = page.topic === "platform" || isGuide;
+  // Platform pages and guides are about algo trading unless they belong to another service.
+  const isAlgo = (page.topic === "platform" || isGuide) && (!page.serviceBase || page.serviceBase === "/services/algo-trading");
+  const Widget = page.widget ? WIDGETS[page.widget] : undefined;
   const base = page.serviceBase ? PAGES[page.serviceBase] : undefined;
   const baseLabel = base?.label || base?.h1 || "Services";
   const url = ORIGIN + pathname;
@@ -122,10 +132,10 @@ export default function TopicPage() {
               </a>
             ) : (
               <QuoteLink className={primaryBtn}>
-                {isGuide ? "Talk to an algo developer" : "Get a free quote"} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                {isGuide && isAlgo ? "Talk to an algo developer" : "Get a free quote"} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </QuoteLink>
             )}
-            <a href={waLink(contact.whatsapp, isApp ? "Hi GrowWWW, I found you through your app. I'd like to discuss a project." : `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my strategy.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+            <a href={waLink(contact.whatsapp, isApp ? "Hi GrowWWW, I found you through your app. I'd like to discuss a project." : isAlgo ? `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my strategy.` : `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my project.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
               <MessageCircle className="h-4 w-4" /> WhatsApp us
             </a>
           </>
@@ -142,10 +152,16 @@ export default function TopicPage() {
       >
         {isGuide && page.updated && (
           <p className="mt-6 text-sm text-muted-foreground">
-            Updated <time dateTime={page.updated}>{formatDate(page.updated)}</time> by the GrowWWW algo team
+            Updated <time dateTime={page.updated}>{formatDate(page.updated)}</time> by the GrowWWW {isAlgo ? "algo team" : "team"}
           </p>
         )}
       </PageHero>
+
+      {Widget && (
+        <Suspense fallback={<div className="min-h-[32rem]" />}>
+          <Widget />
+        </Suspense>
+      )}
 
       {page.sections.map((s, i) => (
         <TopicSection key={s.h2} section={s} paper={i % 2 === 0} />
@@ -153,7 +169,7 @@ export default function TopicPage() {
 
       {isAlgo && <PlayAppBanner variant="algo" />}
 
-      {(page.topic === "platform" || page.topic === "guide") && <div className="px-4 pb-4 pt-2">
+      {isAlgo && <div className="px-4 pb-4 pt-2">
         <p className="container mx-auto max-w-7xl border-l-2 border-primary pl-5 text-sm leading-relaxed text-muted-foreground">
           Trading involves risk. GrowWWW builds and maintains software; we don't give investment advice, manage money or promise returns.
           {isGuide && " This guide is general information, not legal or financial advice."}
@@ -200,8 +216,8 @@ export default function TopicPage() {
       <section className="px-4 pt-4">
         <div className="container mx-auto max-w-7xl">
           <InlineContactForm
-            service={page.topic === "platform" || page.topic === "guide" ? "Algo trading software" : page.topic === "industry" ? "Mobile app (Android / iOS)" : undefined}
-            heading={isGuide ? "Tell us about the strategy you want automated" : isApp ? "Tell us about your project" : `Talk to us about ${page.service}`}
+            service={page.formService ?? (isAlgo ? "Algo trading software" : page.topic === "industry" ? "Mobile app (Android / iOS)" : undefined)}
+            heading={isGuide && isAlgo ? "Tell us about the strategy you want automated" : isApp || isGuide ? "Tell us about your project" : `Talk to us about ${page.service}`}
             subheading="Share a few details. We'll reply within 24–48 hours with a plan and a clear quote."
           />
         </div>

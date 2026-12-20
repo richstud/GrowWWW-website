@@ -151,7 +151,7 @@ const appHtml = (variant) => site.app?.live
   : "";
 const appVariant = (path, page) =>
   path === "/" ? "default"
-  : path === "/services/algo-trading" || page.topic === "platform" || page.topic === "guide" || page.serviceBase === "/services/algo-trading" ? "algo"
+  : path === "/services/algo-trading" || page.serviceBase === "/services/algo-trading" ? "algo"
   : ["/services/software-solutions", "/services/mobile-app-development"].includes(path) || ["/services/software-solutions", "/services/mobile-app-development"].includes(page.serviceBase) ? "software"
   : null;
 function appSchema(path, page) {
