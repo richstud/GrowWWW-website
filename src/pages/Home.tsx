@@ -16,6 +16,15 @@ import { useSiteContent, waLink } from "@/lib/content";
 import { QuoteLink } from "@/components/QuoteLink";
 import { GoldSilk } from "@/components/GoldSilk";
 import { ServiceMarquee } from "@/components/home/ServiceMarquee";
+import { NoticeTicker } from "@/components/NoticeTicker";
+
+// Seasonal offer bar on the home page; it disappears by itself after the offer ends.
+const OFFER_ENDS = new Date("2027-01-16T00:00:00+05:30");
+const OFFER = [
+  { text: "Christmas & New Year offer: 10% off websites, apps, software and AI automation", to: "/offers/christmas-new-year-offer" },
+  { text: "Confirm your project by 15 January 2027 - code NEWYEAR10", to: "/offers/christmas-new-year-offer" },
+  { text: "Startups & small businesses: start small and pay in milestones", to: "/offers/startup-small-business" },
+];
 import { TopicSection, type TopicSectionData } from "@/components/TopicContent";
 
 // Links to the international pages (USA, UK, Europe, Australia and New Zealand).
@@ -116,6 +125,7 @@ export default function Home() {
         </div>
       </section>
 
+      {Date.now() < OFFER_ENDS.getTime() && <NoticeTicker items={OFFER} label="Offer" />}
       <ServiceMarquee />
 
       <ClientLogos variant="compact" />

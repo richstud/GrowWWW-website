@@ -11,6 +11,7 @@ const quickLinks = [
   { to: "/services", label: "Services" },
   { to: "/products", label: "Products" },
   { to: "/portfolio", label: "Portfolio" },
+  { to: "/offers/startup-small-business", label: "Startup & Small Business Offers" },
   { to: "/contact", label: "Contact Us" },
 ];
 

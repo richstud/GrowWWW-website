@@ -14,6 +14,7 @@ import { useSiteContent, waLink } from "@/lib/content";
 import seo from "@/generated/seo-meta.json";
 import { usePage } from "@/lib/pageContent";
 import NotFound from "./NotFound";
+import { NoticeTicker, type TickerItem } from "@/components/NoticeTicker";
 import { lazy, Suspense } from "react";
 
 // Interactive tools, each loaded only on the page that shows it.
@@ -32,6 +33,10 @@ type Topic = {
   formService?: string;
   /** An interactive tool shown under the hero, loaded only on its page. */
   widget?: "app-cost";
+  /** Messages for the scrolling bar under the hero. */
+  ticker?: TickerItem[];
+  /** For offers: the last day (YYYY-MM-DD, India time). After it the page says the offer has ended. */
+  expires?: string;
   published?: string; updated?: string;
   figure?: FigureData;
   sections: TopicSectionData[];
@@ -57,6 +62,7 @@ export default function TopicPage() {
   // Platform pages and guides are about algo trading unless they belong to another service.
   const isAlgo = (page.topic === "platform" || isGuide) && (!page.serviceBase || page.serviceBase === "/services/algo-trading");
   const Widget = page.widget ? WIDGETS[page.widget] : undefined;
+  const ended = !!page.expires && Date.now() > new Date(page.expires + "T23:59:59+05:30").getTime();
   const base = page.serviceBase ? PAGES[page.serviceBase] : undefined;
   const baseLabel = base?.label || base?.h1 || "Services";
   const url = ORIGIN + pathname;
@@ -156,6 +162,16 @@ export default function TopicPage() {
           </p>
         )}
       </PageHero>
+
+      {ended ? (
+        <div className="px-4 pt-8">
+          <p className="container mx-auto max-w-7xl rounded-xl border border-border px-6 py-4 text-sm text-muted-foreground">
+            This offer ended on {formatDate(page.expires)}. Message us to hear about our current offers.
+          </p>
+        </div>
+      ) : page.ticker?.length ? (
+        <NoticeTicker items={page.ticker} label={page.widget ? "About this estimate" : "Offer"} />
+      ) : null}
 
       {Widget && (
         <Suspense fallback={<div className="min-h-[32rem]" />}>

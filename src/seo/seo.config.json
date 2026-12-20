@@ -6451,6 +6451,22 @@
         "/app-development-company-lucknow",
         "/app-development-company-mumbai",
         "/car-dealer-app-development"
+      ],
+      "ticker": [
+        {
+          "text": "Every app is different - your final price depends on the features, design and integrations you need"
+        },
+        {
+          "text": "This calculator gives a fair starting estimate; we confirm the exact price in a written, fixed quote"
+        },
+        {
+          "text": "Christmas & New Year offer: 10% off projects confirmed by 15 January 2027",
+          "to": "/offers/christmas-new-year-offer"
+        },
+        {
+          "text": "Startups and small businesses: pay in milestones and launch with a smaller first version",
+          "to": "/offers/startup-small-business"
+        }
       ]
     },
     "/app-development-company-noida": {
@@ -7113,6 +7129,207 @@
         "/ai-automation-company-mumbai",
         "/ai-chatbot-development-company-bengaluru",
         "/ai-automation-company-lucknow"
+      ]
+    },
+    "/offers/christmas-new-year-offer": {
+      "title": "Christmas & New Year Offer: 10% Off Websites, Apps & Software | GrowWWW",
+      "description": "GrowWWW Christmas & New Year offer: 10% off websites, mobile apps, custom software and AI automation for projects confirmed by 15 January 2027. Free consultation.",
+      "keywords": "Christmas offer website design, New Year offer website development, website development offer India, app development discount, New Year 2027 offer software development, website design discount Mumbai, app development offer Lucknow, digital marketing New Year offer, Christmas sale web development",
+      "h1": "Christmas & New Year Offer: 10% Off",
+      "intro": "Start 2027 with a new website, app or automation. Confirm your project by 15 January 2027 and get 10% off our development fee - with the same fixed quote, team and support.",
+      "topic": "industry",
+      "service": "Christmas & New Year offer",
+      "formService": "",
+      "priority": 0.8,
+      "ticker": [
+        {
+          "text": "10% off websites, apps, software and AI automation - confirm by 15 January 2027"
+        },
+        {
+          "text": "Use code NEWYEAR10 when you message us"
+        },
+        {
+          "text": "Free consultation and a written, fixed quote"
+        },
+        {
+          "text": "Lock in the price now and start when you're ready"
+        }
+      ],
+      "sections": [
+        {
+          "h2": "What's included in the offer",
+          "bullets": [
+            "Website design and development - business sites, ecommerce and landing pages",
+            "Android and iOS apps, including our ready-made bases for ordering, booking, bus, car dealer and jewellery apps",
+            "Custom software - billing, inventory, CRM and ERP",
+            "AI chatbots, AI agents and WhatsApp automation",
+            "Algo trading software and TradingView or MT5 automation",
+            "SEO, Google Business Profile and Google Ads set-up"
+          ]
+        },
+        {
+          "h2": "How to claim it",
+          "steps": [
+            {
+              "title": "Message us",
+              "text": "Send us a WhatsApp or the form below and mention code NEWYEAR10."
+            },
+            {
+              "title": "Free consultation",
+              "text": "We understand what you need and suggest the simplest way to build it."
+            },
+            {
+              "title": "Fixed quote with 10% off",
+              "text": "You get a written scope and price with the discount shown."
+            },
+            {
+              "title": "Confirm by the deadline",
+              "text": "Pay the advance by 15 January 2027 to lock in the price. Work can start later."
+            }
+          ]
+        },
+        {
+          "h2": "Offer terms",
+          "bullets": [
+            "10% off GrowWWW's development fee for new projects confirmed with an advance between 20 December 2026 and 15 January 2027",
+            "Work can start later - you lock in the price now",
+            "Covers websites, mobile apps, custom software, AI automation, algo trading software and SEO or ads management set-up",
+            "Third-party costs are not discounted: domain, hosting, app store fees, ad spend, API and message charges",
+            "One offer per project; it can't be combined with other discounts"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Until when is the Christmas & New Year offer valid?",
+          "a": "For new projects confirmed with an advance by 15 January 2027. The work itself can start later."
+        },
+        {
+          "q": "Which services get the 10% discount?",
+          "a": "Our development fee for websites, mobile apps, custom software, AI automation, algo trading software and SEO or ads set-up."
+        },
+        {
+          "q": "Is the discount on third-party costs too?",
+          "a": "No. Domain, hosting, app store fees, ad spend and API or message charges are paid to those providers at their own prices."
+        },
+        {
+          "q": "Can startups combine this with the startup offer?",
+          "a": "Startups get the 10% discount plus our startup-friendly terms - milestone payments and a smaller first version. Only one discount applies per project."
+        },
+        {
+          "q": "Do you work outside Mumbai and Lucknow?",
+          "a": "Yes. We work with businesses across India and abroad over calls and WhatsApp."
+        }
+      ],
+      "related": [
+        "/offers/startup-small-business",
+        "/guides/app-development-cost-india",
+        "/services/mobile-app-development",
+        "/services/web-design"
+      ],
+      "expires": "2027-01-15"
+    },
+    "/offers/startup-small-business": {
+      "title": "Website, App & Software Offers for Startups and Small Businesses | GrowWWW",
+      "description": "Affordable websites, apps, software and AI automation for startups and small businesses in India - start small, pay in milestones, fixed quotes. Plus 10% off this season.",
+      "keywords": "website for startups India, app development for startups, MVP development India, affordable website design for small business, small business website packages India, startup app development offer, low cost app development India, software for small business, website and app for small business Mumbai, startup offer web development Lucknow",
+      "h1": "Offers for Startups & Small Businesses",
+      "intro": "Big agency results without a big agency bill. We help startups and small businesses launch a website, app or automation that fits their budget today and grows with them.",
+      "topic": "industry",
+      "service": "Startup & small business offer",
+      "formService": "",
+      "priority": 0.8,
+      "ticker": [
+        {
+          "text": "10% off for projects confirmed by 15 January 2027 - code NEWYEAR10",
+          "to": "/offers/christmas-new-year-offer"
+        },
+        {
+          "text": "Start with a smaller first version and add features as you grow"
+        },
+        {
+          "text": "Pay in milestones, not all upfront"
+        },
+        {
+          "text": "Fixed quotes - no surprise bills"
+        }
+      ],
+      "sections": [
+        {
+          "h2": "Built for small budgets",
+          "bullets": [
+            "Start with a smaller first version (MVP) that does the essential job, then add features as you grow",
+            "Pay in milestones as each part is delivered, not all upfront",
+            "Ready-made bases for ordering, booking, catalogue, bus, car dealer and jewellery apps cut time and cost",
+            "One codebase for Android and iOS with Flutter",
+            "Written, fixed quotes - you know the full price before we start",
+            "You own your code, domain, app store listing and accounts"
+          ]
+        },
+        {
+          "h2": "Popular starter projects",
+          "links": [
+            {
+              "to": "/services/web-design",
+              "label": "Business website",
+              "text": "A fast, mobile-friendly website with WhatsApp enquiries and Google set-up."
+            },
+            {
+              "to": "/services/mobile-app-development",
+              "label": "Your own app",
+              "text": "An Android and iOS app with your logo and an admin panel."
+            },
+            {
+              "to": "/whatsapp-automation-for-business",
+              "label": "WhatsApp automation",
+              "text": "Instant replies, reminders and follow-ups on the official WhatsApp API."
+            },
+            {
+              "to": "/services/digital-marketing",
+              "label": "Get found on Google",
+              "text": "Google Business Profile, local SEO and Google Ads set-up."
+            },
+            {
+              "to": "/guides/app-development-cost-india",
+              "label": "App cost calculator",
+              "text": "See an estimated price and timeline for your app."
+            }
+          ]
+        },
+        {
+          "h2": "Who this is for",
+          "paras": [
+            "Founders building their first product, shops, clinics, gyms, restaurants, coaching institutes, manufacturers and service businesses that want to grow online without hiring an in-house tech team. We have helped businesses grow on the web since 2015, from our teams in Mumbai, Navi Mumbai and Lucknow."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I start with a small budget?",
+          "a": "Yes. We plan a smaller first version that does the essential job well, then add features as your business grows, so you don't pay for everything at once."
+        },
+        {
+          "q": "Do I have to pay everything upfront?",
+          "a": "No. Projects are paid in milestones - an advance to start, then payments as each part is delivered."
+        },
+        {
+          "q": "Is there a discount right now?",
+          "a": "Yes. Our Christmas & New Year offer gives 10% off the development fee for projects confirmed by 15 January 2027. Mention code NEWYEAR10."
+        },
+        {
+          "q": "Can you build an MVP for investors?",
+          "a": "Yes. We agree the smallest version that proves your idea, build it for Android and iOS or the web, and publish it so you can show investors and first users."
+        },
+        {
+          "q": "Will I own the app or website?",
+          "a": "Yes. The code, domain, hosting account and app store listing are yours."
+        }
+      ],
+      "related": [
+        "/offers/christmas-new-year-offer",
+        "/guides/app-development-cost-india",
+        "/services/mobile-app-development",
+        "/whatsapp-automation-for-business"
       ]
     }
   },
