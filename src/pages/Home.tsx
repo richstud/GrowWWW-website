@@ -20,6 +20,12 @@ import { NoticeTicker } from "@/components/NoticeTicker";
 
 // Seasonal offer bar on the home page; it disappears by itself after the offer ends.
 const OFFER_ENDS = new Date("2027-04-11T00:00:00+05:30");
+// Google Play app announcement, always in the moving bar.
+const PLAY_URL = "https://play.google.com/store/apps/details?id=in.growwww.app";
+const PLAY = [
+  { text: "GrowWWW app is now live on Google Play - download free", href: PLAY_URL, icon: "play" as const },
+  { text: "Watch a live algo trading demo in the GrowWWW app", href: PLAY_URL, icon: "play" as const },
+];
 const OFFER = [
   { text: "New Year offer: 10% off websites, apps, software and AI automation", to: "/offers/new-year-offer" },
   { text: "Confirm your project by 10 April 2027 - code NEWYEAR10", to: "/offers/new-year-offer" },
@@ -125,7 +131,7 @@ export default function Home() {
         </div>
       </section>
 
-      {Date.now() < OFFER_ENDS.getTime() && <NoticeTicker items={OFFER} label="Offer" />}
+      <NoticeTicker items={[...PLAY, ...(Date.now() < OFFER_ENDS.getTime() ? OFFER : [])]} label="Updates" />
       <ServiceMarquee />
 
       <ClientLogos variant="compact" />
