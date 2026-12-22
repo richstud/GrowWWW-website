@@ -17,11 +17,11 @@ import { QuoteLink } from "@/components/QuoteLink";
 import { GoldSilk } from "@/components/GoldSilk";
 import { ServiceMarquee } from "@/components/home/ServiceMarquee";
 import { NoticeTicker } from "@/components/NoticeTicker";
+import { PLAY_URL } from "@/components/GooglePlayBadge";
 
 // Seasonal offer bar on the home page; it disappears by itself after the offer ends.
 const OFFER_ENDS = new Date("2027-04-11T00:00:00+05:30");
 // Google Play app announcement, always in the moving bar.
-const PLAY_URL = "https://play.google.com/store/apps/details?id=in.growwww.app";
 const PLAY = [
   { text: "GrowWWW app is now live on Google Play - download free", href: PLAY_URL, icon: "play" as const },
   { text: "Watch a live algo trading demo in the GrowWWW app", href: PLAY_URL, icon: "play" as const },

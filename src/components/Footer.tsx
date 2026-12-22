@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { GooglePlayBadge } from "@/components/GooglePlayBadge";
 import { Mail, Phone, MapPin, MessageCircle, Facebook, Instagram, Youtube, ArrowUpRight, Clock, Link2 } from "lucide-react";
 import logo from "@/assets/growww-logo-full.webp";
 // Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
@@ -90,6 +91,10 @@ export const Footer = () => {
                   </a>
                 );
               })}
+            </div>
+            <div className="pt-1">
+              <p className="mb-2 text-xs text-muted-foreground">Get the GrowWWW app</p>
+              <GooglePlayBadge height={44} />
             </div>
           </div>
 
