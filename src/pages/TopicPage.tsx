@@ -18,7 +18,10 @@ import { NoticeTicker, type TickerItem } from "@/components/NoticeTicker";
 import { lazy, Suspense } from "react";
 
 // Interactive tools, each loaded only on the page that shows it.
-const WIDGETS = { "app-cost": lazy(() => import("@/components/AppCostCalculator")) };
+const WIDGETS = {
+  "app-cost": lazy(() => import("@/components/AppCostCalculator")),
+  "game-cost": lazy(() => import("@/components/GameCostCalculator")),
+};
 
 /**
  * Keyword pages driven by src/seo/seo.config.json (`topic: "platform" | "guide"`):
@@ -32,7 +35,7 @@ type Topic = {
   /** Service preselected in the enquiry form. */
   formService?: string;
   /** An interactive tool shown under the hero, loaded only on its page. */
-  widget?: "app-cost";
+  widget?: "app-cost" | "game-cost";
   /** Messages for the scrolling bar under the hero. */
   ticker?: (TickerItem & { until?: string })[];
   /** For offers: the last day (YYYY-MM-DD, India time). After it the page says the offer has ended. */

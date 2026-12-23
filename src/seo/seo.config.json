@@ -5011,6 +5011,7 @@
         }
       ],
       "related": [
+        "/car-dealer-software-development",
         "/services/software-solutions",
         "/bus-booking-app-development",
         "/jewellery-app-development"
@@ -6447,6 +6448,7 @@
         }
       ],
       "related": [
+        "/guides/game-development-cost-india",
         "/services/mobile-app-development",
         "/app-development-company-lucknow",
         "/app-development-company-mumbai",
@@ -7126,6 +7128,7 @@
         }
       ],
       "related": [
+        "/tally-whatsapp-integration",
         "/services/automations",
         "/ai-automation-company-mumbai",
         "/ai-chatbot-development-company-bengaluru",
@@ -7335,6 +7338,503 @@
       ],
       "expires": "2027-04-10",
       "redirectAfterExpiry": "/offers/startup-small-business"
+    },
+    "/game-development-company-lucknow": {
+      "title": "Game Development Company in Lucknow | Ludo, Mobile & Unity Games | GrowWWW",
+      "description": "Game development company in Lucknow - mobile games for Android and iOS, Ludo and board games, casual and branded games in Unity. Fixed quote, published on Google Play.",
+      "keywords": "game development company in Lucknow, game development studio in Lucknow, mobile game development company in Lucknow, game developers in Lucknow, Ludo game development Lucknow, Unity game development Lucknow, Android game development Lucknow, board game app development",
+      "h1": "Game development company in Lucknow",
+      "intro": "GrowWWW is registered in Lucknow and has a team here. We make mobile games for Android and iOS - Ludo and board games, casual and puzzle games, and branded games for businesses - and publish them on Google Play and the App Store under your name.",
+      "city": "Lucknow",
+      "areas": [
+        "Gomti Nagar",
+        "Hazratganj",
+        "Aliganj",
+        "Indira Nagar",
+        "Mahanagar",
+        "Jankipuram",
+        "Aminabad",
+        "Alambagh"
+      ],
+      "industries": [
+        "Start-ups launching their first mobile game",
+        "Ludo, Carrom and card game apps with friends' rooms",
+        "Schools and coaching institutes wanting learning and quiz games",
+        "Brands running a game for a festival or product launch",
+        "Game creators who need a team to finish or update a game"
+      ],
+      "service": "Game Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile game development",
+      "included": [
+        "Mobile games for Android and iOS built in Unity, from one codebase",
+        "Board and card games: Ludo, Snakes & Ladders, Carrom, chess and quiz games",
+        "Casual, puzzle and hyper-casual games, plus branded games for marketing campaigns",
+        "Play against the computer, pass-and-play, online multiplayer and private rooms with friends",
+        "Login, leaderboards, daily rewards, ads and in-app purchases",
+        "Admin panel to change rewards, coins and events without a new release",
+        "Publishing on Google Play and the App Store, with listing, screenshots and store review",
+        "Updates, bug fixes and new levels after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build Ludo and board games in Lucknow?",
+          "a": "Yes. We build Ludo, Snakes & Ladders, Carrom, chess and other board and card games with bots, pass-and-play, online multiplayer and private rooms."
+        },
+        {
+          "q": "How much does it cost to make a mobile game?",
+          "a": "It depends on the game type, the art and whether it has online multiplayer. Try our game development cost calculator for an estimate; after a short call we send a written, fixed quote."
+        },
+        {
+          "q": "Which engine do you use?",
+          "a": "Mostly Unity, so one codebase runs on Android and iOS. Simple games can also be built for the web."
+        },
+        {
+          "q": "Do you build real-money games?",
+          "a": "No. We build free-to-play games that earn through ads and in-app purchases, such as coins, themes and extra levels."
+        },
+        {
+          "q": "Can you publish the game on Google Play under my name?",
+          "a": "Yes. We publish it on your own Google Play and App Store accounts, so the game and its earnings stay yours. We prepare the listing, screenshots and store forms."
+        },
+        {
+          "q": "How long does it take to build a game?",
+          "a": "A simple casual or board game with bots takes a few weeks. Online multiplayer, tournaments and custom 3D art take longer. The quote gives a timeline for your game."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/game-development-company-navi-mumbai": {
+      "title": "Game Development Company in Navi Mumbai & Mumbai | Mobile Games | GrowWWW",
+      "description": "Game development company in Navi Mumbai and Mumbai - Android and iOS games, Ludo and board games, casual and branded games in Unity. Local team in Kalamboli. Fixed quote.",
+      "keywords": "game development company in Navi Mumbai, game development company in Mumbai, mobile game development company Navi Mumbai, game developers in Navi Mumbai, game development studio Mumbai, Ludo game development Mumbai, Unity game developer Navi Mumbai, Android game development Mumbai",
+      "h1": "Game development company in Navi Mumbai and Mumbai",
+      "intro": "Our office is in Kalamboli, Navi Mumbai. We make mobile games for Android and iOS - Ludo and board games, casual and puzzle games, and branded games for businesses across Navi Mumbai, Thane and Mumbai - and publish them under your name.",
+      "city": "Navi Mumbai",
+      "areas": [
+        "Vashi",
+        "Belapur",
+        "Kharghar",
+        "Nerul",
+        "Airoli",
+        "Panvel",
+        "Kalamboli",
+        "Thane",
+        "Mumbai"
+      ],
+      "industries": [
+        "Start-ups launching their first mobile game",
+        "Ludo, Carrom and card game apps with friends' rooms",
+        "Schools and ed-tech companies wanting learning and quiz games",
+        "Brands running a game for a festival or product launch",
+        "Game creators who need a team to finish or update a game"
+      ],
+      "service": "Game Development",
+      "serviceBase": "/services/mobile-app-development",
+      "formService": "Mobile game development",
+      "included": [
+        "Mobile games for Android and iOS built in Unity, from one codebase",
+        "Board and card games: Ludo, Snakes & Ladders, Carrom, chess and quiz games",
+        "Casual, puzzle and hyper-casual games, plus branded games for marketing campaigns",
+        "Play against the computer, pass-and-play, online multiplayer and private rooms with friends",
+        "Login, leaderboards, daily rewards, ads and in-app purchases",
+        "Admin panel to change rewards, coins and events without a new release",
+        "Publishing on Google Play and the App Store, with listing, screenshots and store review",
+        "Updates, bug fixes and new levels after launch"
+      ],
+      "faqs": [
+        {
+          "q": "Do you build Ludo and board games in Navi Mumbai and Mumbai?",
+          "a": "Yes. We build Ludo, Snakes & Ladders, Carrom, chess and other board and card games with bots, pass-and-play, online multiplayer and private rooms."
+        },
+        {
+          "q": "How much does it cost to make a mobile game?",
+          "a": "It depends on the game type, the art and whether it has online multiplayer. Try our game development cost calculator for an estimate; after a short call we send a written, fixed quote."
+        },
+        {
+          "q": "Which engine do you use?",
+          "a": "Mostly Unity, so one codebase runs on Android and iOS. Simple games can also be built for the web."
+        },
+        {
+          "q": "Do you build real-money games?",
+          "a": "No. We build free-to-play games that earn through ads and in-app purchases, such as coins, themes and extra levels."
+        },
+        {
+          "q": "Can you publish the game on Google Play under my name?",
+          "a": "Yes. We publish it on your own Google Play and App Store accounts, so the game and its earnings stay yours. We prepare the listing, screenshots and store forms."
+        },
+        {
+          "q": "How long does it take to build a game?",
+          "a": "A simple casual or board game with bots takes a few weeks. Online multiplayer, tournaments and custom 3D art take longer. The quote gives a timeline for your game."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/guides/game-development-cost-india": {
+      "title": "Game Development Cost in India (2026) + Free Game Cost Calculator | GrowWWW",
+      "description": "How much does it cost to make a mobile game in India? Use our free game development cost calculator for Ludo, board, casual and multiplayer games, and see what drives the price.",
+      "keywords": "game development cost in India, game development cost calculator, mobile game development cost India, cost to make a game app, Ludo game development cost, board game app development cost, multiplayer game development cost, Unity game development cost",
+      "h1": "Game Development Cost in India",
+      "intro": "Pick your game type, art style and features to see an estimated price and timeline in seconds. Below the calculator: what drives the cost, the running costs to plan for, and how to spend less.",
+      "topic": "guide",
+      "serviceBase": "/services/mobile-app-development",
+      "service": "Game Development",
+      "formService": "Mobile game development",
+      "widget": "game-cost",
+      "updated": "2026-12-23",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What sets the price of a game",
+          "bullets": [
+            "Game type: a single-player puzzle or board game costs far less than a real-time online multiplayer game",
+            "Art: clean 2D art is quicker than 3D models, animation and custom characters",
+            "Online play: multiplayer needs a game server, matchmaking and rooms",
+            "Earning features: ads, in-app purchases, daily rewards and tournaments",
+            "An admin panel to change rewards and events without releasing a new version",
+            "Android only, or Android and iOS - with Unity one codebase serves both"
+          ]
+        },
+        {
+          "h2": "Running costs to plan for",
+          "paras": [
+            "These are paid to other companies, not to the developer. Prices change, so check each provider's current rates."
+          ],
+          "bullets": [
+            "Google Play developer account: a one-time US$25 registration fee",
+            "Apple Developer Program: US$99 a year, needed for the App Store",
+            "Game server or cloud hosting if the game has online multiplayer",
+            "Updates when Android and iOS release new versions",
+            "Marketing to get your first players"
+          ]
+        },
+        {
+          "h2": "How to spend less",
+          "bullets": [
+            "Launch with one strong game mode and add more after you see how players respond",
+            "Start with bots and pass-and-play; add online multiplayer once players ask for it",
+            "Use clean 2D art first",
+            "Start from a ready-made base for Ludo and board games instead of building from zero"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much does it cost to make a mobile game in India?",
+          "a": "A simple puzzle or board game with bots costs much less than an online multiplayer game with tournaments and 3D art. Use the calculator above for an estimate; after a short call we send a fixed quote."
+        },
+        {
+          "q": "How much does a Ludo game app cost?",
+          "a": "A Ludo app with bots and pass-and-play sits at the lower end. Online multiplayer, private rooms, chat and tournaments add to the cost. Select those features in the calculator to see the difference."
+        },
+        {
+          "q": "Do you build real-money games?",
+          "a": "No. We build free-to-play games that earn through ads and in-app purchases."
+        },
+        {
+          "q": "How accurate is the game cost calculator?",
+          "a": "It gives a realistic range based on typical build time for the features you pick. Your exact price is confirmed in a written, fixed quote."
+        }
+      ],
+      "related": [
+        "/game-development-company-lucknow",
+        "/game-development-company-navi-mumbai",
+        "/guides/app-development-cost-india"
+      ]
+    },
+    "/tally-whatsapp-integration": {
+      "title": "Tally WhatsApp Integration | Send Invoices & Reminders from TallyPrime | GrowWWW",
+      "description": "Tally to WhatsApp integration for Indian businesses: send invoices, ledgers and payment reminders from TallyPrime on WhatsApp automatically, using the official WhatsApp Business API.",
+      "keywords": "Tally WhatsApp integration, Tally to WhatsApp, TallyPrime WhatsApp integration, send invoice from Tally on WhatsApp, Tally payment reminder on WhatsApp, Tally WhatsApp API, WhatsApp integration with Tally ERP 9, Tally automation",
+      "h1": "Tally WhatsApp Integration",
+      "intro": "Your invoices and outstanding amounts are already in Tally. We connect TallyPrime to WhatsApp so invoices, ledger statements and payment reminders reach your customers on WhatsApp - automatically, without anyone downloading PDFs and sending them one by one.",
+      "topic": "industry",
+      "serviceBase": "/services/automations",
+      "service": "Tally WhatsApp Integration",
+      "formService": "AI & business automation",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What you can send from Tally on WhatsApp",
+          "bullets": [
+            "Sales invoices as PDF as soon as the voucher is saved",
+            "Ledger statements and outstanding reports to each party",
+            "Automatic payment reminders before and after the due date",
+            "Order confirmations, dispatch details and receipts",
+            "A daily sales and collection summary to the owner's phone"
+          ]
+        },
+        {
+          "h2": "Two ways to set it up",
+          "paras": [
+            "TallyPrime 4.0 and later can share invoices and reports on WhatsApp through Tally's own WhatsApp subscription. We help you set that up and use it well.",
+            "When you need more - automatic reminders on a schedule, your own message wording, sending to many parties at once, or WhatsApp replies coming back into your system - we build a custom integration that reads data from Tally and sends it through the official WhatsApp Business API."
+          ]
+        },
+        {
+          "h2": "How we set it up",
+          "steps": [
+            {
+              "title": "Free call",
+              "text": "You show us which documents and reminders you send today and how."
+            },
+            {
+              "title": "Written plan and quote",
+              "text": "We list the messages to automate, the triggers and a fixed price."
+            },
+            {
+              "title": "Set-up and testing",
+              "text": "We connect Tally and WhatsApp, prepare the message templates and test with your real data."
+            },
+            {
+              "title": "Go live",
+              "text": "We train your accounts team and watch the first weeks."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can Tally send invoices on WhatsApp?",
+          "a": "Yes. TallyPrime 4.0 and later can share invoices on WhatsApp with Tally's WhatsApp subscription, and a custom integration can send them automatically with your own rules and wording."
+        },
+        {
+          "q": "Does this work with Tally ERP 9?",
+          "a": "Tally's built-in WhatsApp feature needs TallyPrime. For Tally ERP 9 we can build a custom integration, or help you move to TallyPrime."
+        },
+        {
+          "q": "Is it safe for my accounts data?",
+          "a": "Yes. The integration only reads what it needs to send, runs on your computer or your own server, and uses the official WhatsApp Business API."
+        },
+        {
+          "q": "Can payment reminders go out automatically?",
+          "a": "Yes. You choose the days - for example 3 days before the due date and every 7 days after - and reminders go out with the amount and a payment link."
+        }
+      ],
+      "related": [
+        "/tally-customization-tdl-development",
+        "/whatsapp-automation-for-business",
+        "/accounting-software-development"
+      ]
+    },
+    "/tally-customization-tdl-development": {
+      "title": "Tally Customization & TDL Development | Tally to Mobile App & Excel | GrowWWW",
+      "description": "Tally TDL developer for TallyPrime customization: custom invoice formats, reports, fields, Excel imports, Tally to mobile app and integrations with your website, CRM or e-commerce.",
+      "keywords": "Tally TDL developer, Tally customization, TallyPrime customization, TDL development, Tally to mobile app, Tally to Excel automation, Tally integration with website, Tally API integration, Tally TDL customization Mumbai, Tally customization Lucknow",
+      "h1": "Tally Customization & TDL Development",
+      "intro": "Tally runs your accounts, but your business has its own way of working. We write TDL for TallyPrime to add the fields, invoice formats and reports you need, and we connect Tally to mobile apps, Excel, your website and your CRM so data stops being typed twice.",
+      "topic": "industry",
+      "serviceBase": "/services/software-solutions",
+      "service": "Tally Customization",
+      "formService": "Custom software / CRM",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Tally customization we do",
+          "bullets": [
+            "Custom invoice, quotation and delivery challan formats with your logo",
+            "New fields on vouchers, stock items and ledgers",
+            "Custom reports: party-wise, item-wise, salesman-wise and MIS reports",
+            "Import from Excel: bank statements, sales, purchase and stock entries",
+            "Approval steps and user rights for your team",
+            "WhatsApp and email sending of invoices and reminders"
+          ]
+        },
+        {
+          "h2": "Tally to mobile app, Excel and your website",
+          "paras": [
+            "Owners and salespeople want outstanding amounts, stock and sales on their phone. We build a mobile app that reads from Tally, so your team sees live figures and can place orders without opening Tally.",
+            "We also connect Tally to your website or e-commerce store, your CRM and Google Sheets, so orders and payments flow into Tally automatically."
+          ]
+        },
+        {
+          "h2": "How we work",
+          "steps": [
+            {
+              "title": "Free call",
+              "text": "You show us what you do by hand in Tally today."
+            },
+            {
+              "title": "Written scope and quote",
+              "text": "We list each customization and integration with a fixed price."
+            },
+            {
+              "title": "Build and test",
+              "text": "We build on a copy of your data and test with your accounts team."
+            },
+            {
+              "title": "Install and support",
+              "text": "We install it on your Tally and fix anything that comes up."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is TDL in Tally?",
+          "a": "TDL (Tally Definition Language) is the language used to customize TallyPrime: add fields, change invoice formats, create reports and connect Tally with other software."
+        },
+        {
+          "q": "Can I see Tally data on my mobile?",
+          "a": "Yes. We can build a mobile app that shows outstanding amounts, stock and sales from your Tally, and lets your team place orders."
+        },
+        {
+          "q": "Can you import Excel or bank statements into Tally?",
+          "a": "Yes. We build imports for bank statements, sales, purchase and stock data, so entries are created in Tally without typing."
+        },
+        {
+          "q": "Do you work outside Mumbai and Lucknow?",
+          "a": "Yes. Most Tally work can be done remotely across India."
+        },
+        {
+          "q": "Do you sell Tally licences?",
+          "a": "No. We customize and integrate Tally. You buy or renew your TallyPrime licence from Tally or a Tally partner."
+        }
+      ],
+      "related": [
+        "/tally-whatsapp-integration",
+        "/accounting-software-development",
+        "/services/software-solutions"
+      ]
+    },
+    "/accounting-software-development": {
+      "title": "Custom Accounting & GST Billing Software Development | Mumbai, Lucknow | GrowWWW",
+      "description": "Custom accounting and GST billing software development for Indian businesses: invoicing, e-way bills, inventory, payments and reports, built around how you work. Mumbai, Navi Mumbai and Lucknow.",
+      "keywords": "accounting software development company, custom accounting software development, GST billing software development, billing software development company, custom billing software, accounting software development India, billing software development Mumbai, billing software development Lucknow, invoice software development",
+      "h1": "Custom Accounting & GST Billing Software Development",
+      "intro": "Ready-made billing apps work for many shops. When your business has its own pricing, branches, schemes or approval steps, we build accounting and GST billing software that fits exactly - for the web, desktop and mobile - and connects with Tally if your accountant uses it.",
+      "topic": "industry",
+      "serviceBase": "/services/software-solutions",
+      "service": "Accounting Software Development",
+      "formService": "Custom software / CRM",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What we build",
+          "bullets": [
+            "GST invoices, quotations, credit notes and delivery challans",
+            "Inventory with batches, expiry dates, barcodes and multiple godowns",
+            "Customer and supplier ledgers, outstanding amounts and payment reminders",
+            "Branch and franchise billing with one head-office view",
+            "UPI and payment links, and WhatsApp sending of bills",
+            "GST reports, and export to Tally or Excel for your accountant",
+            "Mobile app for owners and salespeople"
+          ]
+        },
+        {
+          "h2": "Built for your trade",
+          "paras": [
+            "We build billing and accounting software for jewellers (weight, purity and making charges), sweet shops and restaurants (weight billing and counters), distributors (schemes and salesman orders), clinics and pharmacies (batches and expiry), schools and coaching institutes (fees and receipts), and service businesses (recurring invoices)."
+          ]
+        },
+        {
+          "h2": "When custom software makes sense",
+          "bullets": [
+            "Your pricing, discounts or schemes don't fit a ready-made app",
+            "You have several branches or a franchise network",
+            "You need billing connected to your website, app, CRM or machines",
+            "You want to own the software instead of paying per user every year"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How much does custom billing software cost?",
+          "a": "It depends on the modules and users. A focused billing and inventory system costs much less than a full multi-branch ERP. After a free call we send a fixed quote."
+        },
+        {
+          "q": "Will it handle GST?",
+          "a": "Yes. Invoices carry GSTIN, HSN/SAC codes and tax breakups, and we build the GST reports your accountant needs."
+        },
+        {
+          "q": "Can it work with Tally?",
+          "a": "Yes. We can send sales, purchases and payments to Tally so your accountant keeps working there."
+        },
+        {
+          "q": "Do you work in Mumbai, Navi Mumbai and Lucknow?",
+          "a": "Yes. We have teams in Navi Mumbai and Lucknow and work with businesses across India."
+        }
+      ],
+      "related": [
+        "/tally-customization-tdl-development",
+        "/tally-whatsapp-integration",
+        "/jewellery-app-development"
+      ]
+    },
+    "/car-dealer-software-development": {
+      "title": "Car Dealer Software Development | Dealer Management Software for Used Car Dealers | GrowWWW",
+      "description": "Custom software for car dealers: stock and inventory, leads and test drives, sales and documents, finance and RC transfer tracking, with a website and app for buyers.",
+      "keywords": "car dealer software, dealer management software, custom software development for auto dealers, used car dealer software, car dealership software India, car showroom management software, automobile dealer software, car inventory management software",
+      "h1": "Car Dealer Software Development",
+      "intro": "Used and new car dealers juggle stock, enquiries, test drives, finance and paperwork across WhatsApp, notebooks and spreadsheets. We build dealer management software that keeps it in one place - and connects to your website and car dealer app so buyers see live stock.",
+      "topic": "industry",
+      "serviceBase": "/services/software-solutions",
+      "service": "Car Dealer Software",
+      "formService": "Custom software / CRM",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "What the software covers",
+          "bullets": [
+            "Stock with photos, purchase price, refurbishment costs and selling price",
+            "Leads from your website, app, OLX, CarDekho and walk-ins in one list",
+            "Test drives, follow-ups and WhatsApp reminders for your sales team",
+            "Bookings, payments, finance cases and delivery",
+            "Documents and RC transfer tracking for every car",
+            "Profit per car and monthly sales reports"
+          ]
+        },
+        {
+          "h2": "Website and app for your buyers",
+          "paras": [
+            "Stock you add in the software shows instantly on your website and your own car dealer app, with filters, EMI calculator and one-tap WhatsApp enquiry. We have built this for used-car dealers already."
+          ]
+        },
+        {
+          "h2": "How we work",
+          "steps": [
+            {
+              "title": "Free call",
+              "text": "You walk us through how a car comes in and goes out today."
+            },
+            {
+              "title": "Written scope and quote",
+              "text": "We list the screens and reports with a fixed price."
+            },
+            {
+              "title": "Build and test",
+              "text": "You use it with your real stock before going live."
+            },
+            {
+              "title": "Launch and support",
+              "text": "We train your team and keep improving it."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is this for used car dealers or new car showrooms?",
+          "a": "Both, but it is most useful for used car dealers and multi-brand showrooms, which don't get software from a manufacturer."
+        },
+        {
+          "q": "Can my stock show on my website automatically?",
+          "a": "Yes. When you add or sell a car, your website and app update at once."
+        },
+        {
+          "q": "Can my sales team use it on their phones?",
+          "a": "Yes. It works in a phone browser, and we can add a mobile app for the team."
+        },
+        {
+          "q": "How much does car dealer software cost?",
+          "a": "It depends on the modules you need. After a free call we send a fixed quote."
+        }
+      ],
+      "related": [
+        "/car-dealer-app-development",
+        "/accounting-software-development",
+        "/services/software-solutions"
+      ]
     }
   },
   "faqs": [
