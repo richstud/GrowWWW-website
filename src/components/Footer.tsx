@@ -93,6 +93,15 @@ export const Footer = () => {
                 );
               })}
             </div>
+            <p className="text-xs leading-relaxed text-muted-foreground">
+              Find us on{" "}
+              {(seo.site as { profiles?: { label: string; href: string }[] }).profiles?.map((p, i, all) => (
+                <span key={p.href}>
+                  <a href={p.href} target="_blank" rel="noopener noreferrer me" className="underline-offset-4 hover:text-primary hover:underline">{p.label}</a>
+                  {i < all.length - 1 ? " · " : ""}
+                </span>
+              ))}
+            </p>
             <div className="pt-1">
               <p className="mb-2 text-xs text-muted-foreground">Get the GrowWWW app</p>
               <GooglePlayBadge height={44} />

@@ -4,7 +4,7 @@
     "origin": "https://www.growwww.in",
     "name": "GrowWWW",
     "shareImage": "/images/og-image.jpg",
-    "email": "support@growwww.in",
+    "email": "anshu@growwww.in",
     "phone": "+91 84540 75281",
     "whatsapp": "918454075281",
     "locationLabel": "Mumbai · Navi Mumbai · Lucknow",
@@ -42,7 +42,11 @@
       {
         "city": "Lucknow",
         "region": "Uttar Pradesh",
-        "slug": "/web-design-company-lucknow"
+        "slug": "/web-design-company-lucknow",
+        "address": "A2/33 Anubhuti Quarters, Ram Narayan Aggarwal Marg, Ahivaranpur, Lucknow, Uttar Pradesh 226020",
+        "streetAddress": "A2/33 Anubhuti Quarters, Ram Narayan Aggarwal Marg, Ahivaranpur",
+        "locality": "Lucknow",
+        "postalCode": "226020"
       }
     ],
     "organization": {
@@ -60,7 +64,7 @@
       "image": "https://www.growwww.in/images/og-image.jpg",
       "description": "GrowWWW is a website design, mobile app and custom software development, AI automation, algo trading software and digital marketing company with offices in Mumbai, Navi Mumbai and Lucknow, serving businesses across India and worldwide since 2015.",
       "foundingDate": "2015",
-      "email": "support@growwww.in",
+      "email": "anshu@growwww.in",
       "telephone": "+91-8454075281",
       "priceRange": "₹₹",
       "address": {
@@ -161,7 +165,8 @@
             "addressLocality": "Lucknow",
             "addressRegion": "Uttar Pradesh",
             "addressCountry": "IN",
-            "streetAddress": "Triveni Nagar, Aliganj"
+            "streetAddress": "A2/33 Anubhuti Quarters, Ram Narayan Aggarwal Marg, Ahivaranpur",
+            "postalCode": "226020"
           },
           "telephone": "+91-8454075281",
           "url": "https://www.growwww.in/web-design-company-lucknow",
@@ -261,12 +266,15 @@
         "https://www.facebook.com/growwww",
         "https://www.instagram.com/growwwwonline/",
         "https://www.youtube.com/@GrowWWWonline",
-        "https://maps.google.com/?cid=3302399141880285139"
+        "https://maps.google.com/?cid=3302399141880285139",
+        "https://clutch.co/profile/growwww",
+        "https://www.justdial.com/Navi-Mumbai/GrowWWW-Near-By-Steel-Market-Kalamboli/022PXX22-XX22-241118172536-A2W6_BZDET",
+        "https://play.google.com/store/apps/developer?id=GrowWWW"
       ],
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+91-8454075281",
-        "email": "support@growwww.in",
+        "email": "anshu@growwww.in",
         "contactType": "sales",
         "areaServed": [
           "IN",
@@ -292,7 +300,18 @@
           "closes": "20:00"
         }
       ],
-      "hasMap": "https://maps.google.com/?cid=3302399141880285139"
+      "hasMap": "https://maps.google.com/?cid=3302399141880285139",
+      "founder": {
+        "@type": "Person",
+        "name": "Anshu Srivastava",
+        "jobTitle": "Founder",
+        "worksFor": {
+          "@id": "https://www.growwww.in/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/anshu-s-172124286/"
+        ]
+      }
     },
     "metros": [
       {
@@ -415,6 +434,32 @@
       "page": "/app",
       "os": "Android 8.0 or newer",
       "live": false
+    },
+    "profiles": [
+      {
+        "label": "Clutch",
+        "href": "https://clutch.co/profile/growwww",
+        "rating": "5.0"
+      },
+      {
+        "label": "Justdial",
+        "href": "https://www.justdial.com/Navi-Mumbai/GrowWWW-Near-By-Steel-Market-Kalamboli/022PXX22-XX22-241118172536-A2W6_BZDET",
+        "rating": "4.6"
+      },
+      {
+        "label": "Google",
+        "href": "https://maps.google.com/?cid=3302399141880285139",
+        "rating": "4.4"
+      },
+      {
+        "label": "Google Play",
+        "href": "https://play.google.com/store/apps/developer?id=GrowWWW"
+      }
+    ],
+    "founder": {
+      "name": "Anshu Srivastava",
+      "role": "Founder",
+      "linkedin": "https://www.linkedin.com/in/anshu-s-172124286/"
     }
   },
   "pages": {
@@ -1640,7 +1685,7 @@
       "description": "Talk to GrowWWW in Mumbai, Navi Mumbai or Lucknow about your website, app, automation or marketing project. Call or WhatsApp +91 84540 75281.",
       "keywords": "contact web design company, get website quote, hire app developer",
       "h1": "Contact GrowWWW",
-      "intro": "Call or WhatsApp +91 84540 75281, email support@growwww.in, or send the form - we reply within 24–48 hours.",
+      "intro": "Call or WhatsApp +91 84540 75281, email anshu@growwww.in, or send the form - we reply within 24–48 hours.",
       "priority": 0.8
     },
     "/software-development-company-delhi": {
@@ -3257,6 +3302,23 @@
       "intro": "There's no single price for algo trading software, because a one-alert TradingView bot and a multi-leg options system are very different builds. Here's what drives the cost, and the running costs to plan for.",
       "sections": [
         {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "What is the price of algo trading software in India?",
+              "a": "There is no fixed price. A bot that sends one TradingView alert to your broker is a small job; a multi-leg options system with backtesting and a dashboard is a much bigger build. GrowWWW sends a fixed written quote after a free call about your strategy, with the running costs listed separately. [Ask for a quote](/services/algo-trading)."
+            },
+            {
+              "q": "What does algo trading software cost every month?",
+              "a": "Most monthly costs go to other companies, not the developer: your broker's API plan if you need its data (Zerodha's full Kite Connect plan is ₹500 per app per month at the time of writing), a cloud server with a static IP, and a paid TradingView plan if you use webhook alerts. Ongoing support is optional."
+            },
+            {
+              "q": "Which algo trading software in India gives the best value for the price?",
+              "a": "Software that runs your own rules through your own broker's official API, from your own static IP, with code you own. Ready-made black-box bots can look cheaper, but you can't check their logic, and SEBI now requires third-party algo providers to be empanelled with the exchange."
+            }
+          ]
+        },
+        {
           "h2": "What sets the build price",
           "bullets": [
             "How complex the rules are: one indicator, or many conditions, filters and adjustments",
@@ -3320,7 +3382,7 @@
       "priority": 0.6,
       "topic": "guide",
       "serviceBase": "/services/algo-trading",
-      "updated": "2026-11-30",
+      "updated": "2026-12-25",
       "published": "2026-11-30"
     },
     "/guides/is-algo-trading-legal-in-india": {
@@ -3330,6 +3392,23 @@
       "h1": "Is Algo Trading Legal in India?",
       "intro": "Yes. Retail traders in India can use algorithmic trading through their broker. Since 1 April 2026, SEBI's framework for retail algo trading applies in full, and it changes how API trading is set up.",
       "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Is algo trading legal in India?",
+              "a": "Yes. Algo trading is legal for retail traders in India when orders go through a SEBI-registered broker and follow that broker's algo process. SEBI's retail algo framework, issued on 4 February 2025, has applied to all brokers since 1 April 2026."
+            },
+            {
+              "q": "Is it legal to use my own trading bot in India?",
+              "a": "Yes. You can run your own strategy on your own account through your broker's official API, from a static IP registered with your broker. Strategies placing fewer than 10 orders a second don't need separate exchange registration; your broker's own checks still apply."
+            },
+            {
+              "q": "Is it legal to sell or share an algo with other traders in India?",
+              "a": "Only with the right approvals. Companies offering algos to retail traders must be empanelled with the exchange, and providers of black-box algos face extra SEBI requirements, including registration as a research analyst."
+            }
+          ]
+        },
         {
           "h2": "The short answer",
           "paras": [
@@ -3397,7 +3476,7 @@
       "priority": 0.6,
       "topic": "guide",
       "serviceBase": "/services/algo-trading",
-      "updated": "2026-11-30",
+      "updated": "2026-12-25",
       "published": "2026-11-30"
     },
     "/guides/connect-tradingview-alerts-to-zerodha": {
@@ -4954,6 +5033,23 @@
       "service": "Car dealer app development",
       "sections": [
         {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "What is a car showroom app?",
+              "a": "Your own branded mobile app that shows buyers every car in your stock with photos, price and details. Buyers filter by budget and brand, work out the EMI, and call or WhatsApp you about a specific car. GrowWWW builds it and publishes it on Google Play and the App Store under your dealership's name."
+            },
+            {
+              "q": "How much does a car dealer app cost?",
+              "a": "It depends on the features you need and whether you want iOS as well as Android. We start from our ready-made car dealer app, so you pay for your branding and changes rather than a build from scratch, and you get a fixed quote after a short call. For an estimate, try the [app cost calculator](/guides/app-development-cost-india)."
+            },
+            {
+              "q": "Is there an app for used car dealers?",
+              "a": "Yes. Our car dealer app was first built for a multi-brand used-car dealer in Lucknow and works for new and used car showrooms anywhere in India. [See the car dealer app](/products/car-dealer-app) or message us for the demo."
+            }
+          ]
+        },
+        {
           "h2": "What your customers can do",
           "bullets": [
             "Browse every car in stock with photo galleries, price, year, fuel, kilometres and owner details",
@@ -6388,9 +6484,22 @@
       "service": "Mobile App Development",
       "formService": "Mobile app (Android / iOS)",
       "widget": "app-cost",
-      "updated": "2026-12-20",
+      "updated": "2026-12-25",
       "priority": 0.8,
       "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "What is the cost of building an app in India?",
+              "a": "It depends mainly on the screens and features, whether you need iOS as well as Android, the design, and connections such as payments or WhatsApp. Pick your features in the calculator on this page for an estimated range and timeline; we confirm the price in a fixed written quote."
+            },
+            {
+              "q": "How much does it cost to develop a stock trading app?",
+              "a": "A trading app sits at the top of the range: it needs live market data, a broker connection, secure logins and fast order handling, plus market-data and broker fees every month. If you want software that trades your own strategy rather than a public trading app, read [trading bot development cost](/guides/trading-bot-development-cost) and [algo trading software cost](/guides/algo-trading-software-cost-india)."
+            }
+          ]
+        },
         {
           "h2": "What sets the price of an app",
           "bullets": [
@@ -8209,6 +8318,10 @@
     {
       "q": "What does GrowWWW do?",
       "a": "We design and build business websites, mobile apps and custom software, set up automation for repetitive work, and run SEO and digital marketing - so one team can handle your whole online presence."
+    },
+    {
+      "q": "Who is the founder of GrowWWW?",
+      "a": "GrowWWW was founded in December 2015 by Anshu Srivastava, who still leads every project. You can reach him at anshu@growwww.in or +91 84540 75281."
     },
     {
       "q": "Where are your offices?",

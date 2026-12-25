@@ -14,6 +14,8 @@ export type TopicSectionData = {
   bullets?: string[];
   steps?: { title: string; text: string }[];
   links?: { to: string; label: string; text?: string }[];
+  /** Short direct answers to the exact questions people search, each as a question heading and one paragraph. */
+  qa?: { q: string; a: string }[];
 };
 export type FigureData = { src: string; alt: string; width: number; height: number };
 
@@ -65,6 +67,16 @@ export const TopicSection = ({ section, paper = false }: { section: TopicSection
                 </li>
               ))}
             </ul>
+          )}
+          {section.qa && (
+            <dl className={`divide-y border-y ${rule}`}>
+              {section.qa.map((x) => (
+                <div key={x.q} className="py-5">
+                  <dt><h3 className="text-lg font-semibold">{x.q}</h3></dt>
+                  <dd className={`mt-1.5 text-base leading-relaxed ${muted}`}><RichText text={x.a} /></dd>
+                </div>
+              ))}
+            </dl>
           )}
           {section.steps && (
             <ol className={`divide-y border-y ${rule}`}>

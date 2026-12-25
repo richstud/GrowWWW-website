@@ -18,10 +18,17 @@ export const Analytics = () => {
 
   useEffect(() => {
     if (!GA_ID || window.gtag) return;
-    const s = document.createElement("script");
-    s.async = true;
-    s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
-    document.head.appendChild(s);
+    // Queue calls now; download Google's script only once the page has fully loaded and the
+    // browser is idle, so analytics never competes with the page itself for speed.
+    const load = () => {
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+      document.head.appendChild(s);
+    };
+    const whenIdle = () => ("requestIdleCallback" in window ? (window as Window & { requestIdleCallback: (cb: () => void, o?: { timeout: number }) => void }).requestIdleCallback(load, { timeout: 4000 }) : setTimeout(load, 2000));
+    if (document.readyState === "complete") whenIdle();
+    else window.addEventListener("load", whenIdle, { once: true });
     window.dataLayer = window.dataLayer || [];
     window.gtag = function gtag() {
       // eslint-disable-next-line prefer-rest-params

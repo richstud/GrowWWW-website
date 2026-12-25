@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 import { InlineContactForm } from "@/components/InlineContactForm";
 import { PageHero, primaryBtn } from "@/components/PageHero";
 import { ListSection, ProcessBand } from "@/components/ServicePage";
-import { useSiteContent } from "@/lib/content";
+import { telLink, useSiteContent } from "@/lib/content";
 // Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
 import seo from "@/generated/seo-meta.json";
 import logo from "@/assets/growww-logo-full.webp";
@@ -49,6 +49,26 @@ export default function About() {
               We noticed most businesses juggle a web designer, an app developer, a marketing agency and someone who "knows WhatsApp".
               Nothing connects. So we built one team that does all of it - and makes sure the website, the app, the automation and the ads
               all work towards the same goal: more customers.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Who runs GrowWWW: plain facts, so people (and AI search tools) can find the founder. */}
+      <section className="border-t border-border px-4 py-20 md:py-24">
+        <div className="container mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+          <h2 className="font-display text-4xl leading-[1.05] md:text-5xl">Who runs GrowWWW</h2>
+          <div className="max-w-2xl space-y-5 text-lg leading-relaxed text-muted-foreground">
+            <p>
+              GrowWWW was founded in December 2015 by <strong className="font-semibold text-foreground">{seo.site.founder.name}</strong>, who still leads every
+              project. Our team of developers, designers and marketers works from our Navi Mumbai office (Kalamboli, Panvel), with offices in
+              Mumbai and Lucknow too.
+            </p>
+            <p>
+              To talk to the founder directly, email{" "}
+              <a href={`mailto:${contact.email}`} className="text-primary underline-offset-4 hover:underline">{contact.email}</a>, call or WhatsApp{" "}
+              <a href={telLink(contact.phone)} className="text-primary underline-offset-4 hover:underline">{contact.phone}</a>, or connect on{" "}
+              <a href={seo.site.founder.linkedin} target="_blank" rel="noopener noreferrer" className="text-primary underline-offset-4 hover:underline">LinkedIn</a>.
             </p>
           </div>
         </div>

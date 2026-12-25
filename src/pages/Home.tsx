@@ -17,6 +17,7 @@ import { QuoteLink } from "@/components/QuoteLink";
 import { GoldSilk } from "@/components/GoldSilk";
 import { ServiceMarquee } from "@/components/home/ServiceMarquee";
 import { NoticeTicker } from "@/components/NoticeTicker";
+import { RatingsStrip } from "@/components/RatingsStrip";
 import { PLAY_URL } from "@/components/GooglePlayBadge";
 
 // Seasonal offer bar on the home page; it disappears by itself after the offer ends.
@@ -115,7 +116,8 @@ export default function Home() {
                   <MessageCircle className="h-4 w-4" /> {hero.secondary_cta}
                 </a>
               </div>
-              <p className="mt-8 max-w-md text-sm leading-relaxed text-muted-foreground">
+              <RatingsStrip className="mt-7" />
+              <p className="mt-6 max-w-md text-sm leading-relaxed text-muted-foreground">
                 Building for businesses since 2015, from our offices in {cityText}. We reply to every enquiry within 24–48 hours.
               </p>
             </motion.div>

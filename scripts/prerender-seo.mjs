@@ -110,6 +110,7 @@ function sectionHtml(sec) {
   if (sec.intro) h += `<p>${inline(sec.intro)}</p>`;
   for (const p of sec.paras || []) h += `<p>${inline(p)}</p>`;
   if (sec.bullets) h += `<ul>${sec.bullets.map((b) => `<li>${inline(b)}</li>`).join("")}</ul>`;
+  if (sec.qa) h += sec.qa.map((x) => `<h3>${esc(x.q)}</h3><p>${inline(x.a)}</p>`).join("");
   if (sec.steps) h += `<ol>${sec.steps.map((st) => `<li><h3>${esc(st.title)}</h3><p>${inline(st.text)}</p></li>`).join("")}</ol>`;
   if (sec.links) h += `<ul>${sec.links.map((l) => `<li><a href="${l.to}">${esc(l.label)}</a>${l.text ? ` - ${esc(l.text)}` : ""}</li>`).join("")}</ul>`;
   return h;
@@ -241,9 +242,11 @@ for (const [path, page] of Object.entries(pages)) {
   if (page.figure) extra += figureHtml(page.figure);
   if (page.sections) extra += page.sections.map(sectionHtml).join("");
   if (page.topic) schemas.push(...topicSchemas(path, page));
-  if (page.faqs) {
-    schemas.push(faqLd(page.faqs));
-    extra += faqHtml(page.faqs);
+  // Quick answers in the body count as FAQs too, so Google and AI tools can match them to the question.
+  const qaFaqs = (page.sections || []).flatMap((sec) => (sec.qa || []).map((x) => ({ q: x.q, a: plain(x.a) })));
+  if (page.faqs || qaFaqs.length) {
+    schemas.push(faqLd([...qaFaqs, ...(page.faqs || [])]));
+    if (page.faqs) extra += faqHtml(page.faqs);
   }
   if (page.city) {
     // City + service pages carry their own FAQs (above); the web design city pages use the general city FAQs.

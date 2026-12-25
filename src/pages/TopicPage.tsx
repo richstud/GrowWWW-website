@@ -77,6 +77,8 @@ export default function TopicPage() {
   const live = <T extends { until?: string }>(items?: T[]) => items?.filter((x) => !isPast(x.until));
   const ticker = live(page.ticker);
   const faqs = live(page.faqs);
+  // Quick answers in the body (section.qa) also go into the FAQ schema, links reduced to plain text.
+  const qaFaqs = page.sections.flatMap((sec) => (sec.qa || []).map((x) => ({ q: x.q, a: x.a.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, "$1") })));
   const base = page.serviceBase ? PAGES[page.serviceBase] : undefined;
   const baseLabel = base?.label || base?.h1 || "Services";
   const url = ORIGIN + pathname;
@@ -125,11 +127,11 @@ export default function TopicPage() {
           publisher: ORG,
         }]
       : []),
-    ...(faqs?.length
+    ...(faqs?.length || qaFaqs.length
       ? [{
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          mainEntity: [...qaFaqs, ...(faqs || [])].map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
         }]
       : []),
   ];

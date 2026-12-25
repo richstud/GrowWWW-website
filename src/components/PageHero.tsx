@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
 import { ChevronRight } from "lucide-react";
 import { GoldSilk } from "@/components/GoldSilk";
+import { RatingsStrip } from "@/components/RatingsStrip";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -15,10 +16,12 @@ interface Props {
   actions?: ReactNode;
   aside?: ReactNode;
   children?: ReactNode;
+  /** Show the moving client-ratings band under the intro (on by default). */
+  ratings?: boolean;
 }
 
 /** Shared editorial page header: large serif title, short intro, optional visual on the right. */
-export const PageHero = ({ title, intro, trail = [], current, actions, aside, children }: Props) => {
+export const PageHero = ({ title, intro, trail = [], current, actions, aside, children, ratings = true }: Props) => {
   const reduce = useReducedMotion();
   return (
     <section className="relative overflow-hidden px-4 pb-14 pt-28 sm:pt-32 md:pb-20 lg:pt-36">
@@ -57,6 +60,7 @@ export const PageHero = ({ title, intro, trail = [], current, actions, aside, ch
               {children}
             </motion.div>
           )}
+          {ratings && <RatingsStrip className="mt-7" />}
         </div>
         {aside && (
           <motion.div initial={reduce ? false : { opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.2, ease }} className="min-w-0">
