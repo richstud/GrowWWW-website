@@ -77,11 +77,9 @@ PAGES = [
                 ("Do you work with traders outside Mumbai?",
                  "Yes. Most of our algo clients work with us over phone, WhatsApp and screen-share from anywhere in India and abroad. Our offices are in Navi Mumbai, Mumbai and Lucknow."),
             ]),
-            ("Your strategy, your code", "Discuss my strategy in confidence", [
+            ("Your strategy, your code", "Get a quote for your strategy", [
                 ("Do I get the source code?",
                  "Yes. You pay for a custom build, so the code is yours and it runs on a server and broker account you control."),
-                ("Will my strategy be kept confidential?",
-                 "Yes. We use your rules only to build your software and never share or reuse them."),
                 ("Can I test the bot before trading real money?",
                  "Yes, and you should. We backtest the rules on past data, then run the bot in paper-trading or very small size for a few weeks before you scale up."),
             ]),

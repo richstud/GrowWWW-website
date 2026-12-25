@@ -8465,15 +8465,11 @@
               "a": "Yes. You pay for a custom build, so the code is yours and it runs on a server and broker account you control."
             },
             {
-              "q": "Will my strategy be kept confidential?",
-              "a": "Yes. We use your rules only to build your software and never share or reuse them."
-            },
-            {
               "q": "Can I test the bot before trading real money?",
               "a": "Yes, and you should. We backtest the rules on past data, then run the bot in paper-trading or very small size for a few weeks before you scale up."
             }
           ],
-          "cta": "Discuss my strategy in confidence"
+          "cta": "Get a quote for your strategy"
         },
         {
           "h2": "Timelines and support",
