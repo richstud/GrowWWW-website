@@ -27,6 +27,9 @@ if "default_notification_icon" not in m:
         '        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_stat_notify" />\n'
         '        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/notify_gold" />\n'
         '        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="offers" />\n'
+        # No notification ID until the person turns notifications on (push.ts calls register() only then).
+        '        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false" />\n'
+        '        <meta-data android:name="firebase_analytics_collection_deactivated" android:value="true" />\n'
     )
     m = m.replace("</application>", meta + "    </application>", 1)
 if "POST_NOTIFICATIONS" not in m:
