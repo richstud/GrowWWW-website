@@ -8,6 +8,7 @@ import {
   ALGO_PLATFORMS, ALGO_STEPS, APPS, BUDGETS, CONTACT, DEMOS, FORM_SERVICES, OFFICES, PROCESS, SERVICES, SOCIALS, SUPABASE,
 } from "./data";
 import { activeNotices, feedData, loadSavedFeed, refreshFeed } from "./feed";
+import { checkUpdate, startPush } from "./push";
 import { ICONS } from "./icons";
 import { burst, candleChart, carousel, counters, particles, reveal, ripples, rotateWords, stopAll, tap } from "./fx";
 
@@ -493,6 +494,8 @@ refreshFeed(() => {
   const typing = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
   if (!typing) route();
 });
+startPush();
+checkUpdate();
 
 CapApp.addListener("backButton", ({ canGoBack }) => {
   const atHome = !location.hash || location.hash === "#/" || location.hash === "#";

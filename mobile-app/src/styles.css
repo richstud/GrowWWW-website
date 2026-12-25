@@ -404,3 +404,12 @@ body.no-fab .fab { transform: scale(0); pointer-events: none; transition: transf
 .notices { display: grid; gap: 8px; margin-top: 18px; }
 .notice { display: flex; gap: 10px; align-items: center; padding: 12px 14px; border-radius: 14px; background: hsl(38 65% 62% / .12); border: 1px solid hsl(38 65% 62% / .35); color: var(--text); text-decoration: none; font-size: .9rem; line-height: 1.35; }
 .notice svg { flex: none; width: 18px; height: 18px; color: var(--gold); }
+
+.push-ask, .toast { position: fixed; left: 14px; right: 14px; bottom: calc(92px + env(safe-area-inset-bottom)); z-index: 60; padding: 16px; border-radius: 18px; background: var(--surface); border: 1px solid hsl(38 65% 62% / .45); box-shadow: 0 18px 40px -12px rgba(0,0,0,.6); transform: translateY(20px); opacity: 0; transition: transform .35s ease, opacity .35s ease; }
+.push-ask.in, .toast.in { transform: none; opacity: 1; }
+.push-ask b, .toast b { display: block; font-size: 1.02rem; }
+.push-ask span, .toast span { display: block; color: var(--muted); font-size: .88rem; margin: 6px 0 12px; line-height: 1.4; }
+.toast span { margin-bottom: 0; }
+.push-ask .row { gap: 10px; }
+.update-bar { position: fixed; left: 0; right: 0; top: 0; z-index: 70; display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: calc(10px + env(safe-area-inset-top)) 16px 10px; background: hsl(38 65% 62%); color: #141008; font-size: .9rem; font-weight: 600; }
+.update-bar .btn { background: #141008; color: hsl(38 65% 62%); padding: 8px 14px; }

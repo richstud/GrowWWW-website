@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "777952661484",
+    "project_id": "gro-app-77529",
+    "storage_bucket": "gro-app-77529.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777952661484:android:895af30d792aaf57d27ac9",
+        "android_client_info": {
+          "package_name": "in.growwww.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRhKbNXeGgDhhbrUF_Yxey2PDJ9mxpE7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification icon: a white "G" (Android shows notification icons as a single colour). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2.5C6.75,2.5 2.5,6.75 2.5,12S6.75,21.5 12,21.5c4.6,0 8.4,-3.25 9.3,-7.6c0.06,-0.3 0.1,-0.65 0.1,-1V11h-9v3h5.6c-0.8,2.3 -3.05,4 -5.9,4c-3.4,0 -6.1,-2.7 -6.1,-6s2.7,-6 6.1,-6c1.55,0 2.95,0.55 4,1.5l2.15,-2.15C17.15,3.75 14.7,2.5 12,2.5z" />
+</vector>

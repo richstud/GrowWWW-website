@@ -14,6 +14,25 @@ for p in res_src.rglob("*"):
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(p, dst)
 
+# Firebase (push notifications): the Capacitor template applies the google-services plugin when this file exists.
+gs = root / "google-services.json"
+if gs.exists():
+    shutil.copyfile(gs, android / "app/google-services.json")
+
+# Small white notification icon and default channel for notifications sent from Firebase.
+manifest = android / "app/src/main/AndroidManifest.xml"
+m = manifest.read_text()
+if "default_notification_icon" not in m:
+    meta = (
+        '        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_stat_notify" />\n'
+        '        <meta-data android:name="com.google.firebase.messaging.default_notification_color" android:resource="@color/notify_gold" />\n'
+        '        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="offers" />\n'
+    )
+    m = m.replace("</application>", meta + "    </application>", 1)
+if "POST_NOTIFICATIONS" not in m:
+    m = m.replace("</manifest>", '    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />\n</manifest>', 1)
+manifest.write_text(m)
+
 version_name = os.environ.get("VERSION_NAME", "1.0.0")
 version_code = os.environ.get("VERSION_CODE", "1")
 
