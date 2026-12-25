@@ -59,7 +59,7 @@ PAGES = [
     # ---------------------------------------------------------------- ALGO: hiring
     page("/answers/hire-algo-trading-developer",
         title="Hiring an Algo Trading Developer in India: 10 Questions Answered | GrowWWW",
-        description="What to ask before hiring an algo trading developer in India: SEBI compliance, source code, confidentiality, brokers supported, static IP setup, timelines and support.",
+        description="What to ask before hiring an algo trading developer in India: SEBI compliance, source code, brokers supported, static IP setup, timelines and support.",
         keywords="algo trading developer, algo developer near me, hire algo developer India, algo trading software developer, zerodha api developer, sebi compliant algo",
         h1="Hiring an Algo Trading Developer: Your Questions Answered",
         label="Hiring an algo developer",
