@@ -5,8 +5,9 @@ import "@fontsource/hanken-grotesk/600.css";
 import "./styles.css";
 import { App as CapApp } from "@capacitor/app";
 import {
-  ALGO_PLATFORMS, ALGO_STEPS, BUDGETS, CONTACT, FORM_SERVICES, OFFICES, PROCESS, SERVICES, SOCIALS, SUPABASE,
+  ALGO_PLATFORMS, ALGO_STEPS, APPS, BUDGETS, CONTACT, DEMOS, FORM_SERVICES, OFFICES, PROCESS, SERVICES, SOCIALS, SUPABASE,
 } from "./data";
+import { activeNotices, feedData, loadSavedFeed, refreshFeed } from "./feed";
 import { ICONS } from "./icons";
 import { burst, candleChart, carousel, counters, particles, reveal, ripples, rotateWords, stopAll, tap } from "./fx";
 
@@ -24,11 +25,7 @@ const site = (path: string) => CONTACT.site + path;
 const ext = (href: string) => `href="${href}" target="_blank" rel="noopener"`;
 
 const SERVICE_ICON: Record<string, string> = { web: ICONS.globe, apps: ICONS.phone, automation: ICONS.bot, marketing: ICONS.megaphone, algo: ICONS.chart };
-const PLAY_APPS = [
-  { name: "Mood Pop", text: "A calming balloon-pop game", hue: 330 },
-  { name: "GrowBlox", text: "Block puzzle with daily challenges", hue: 200 },
-];
-const PLAY_SEARCH = "https://play.google.com/store/search?q=GrowWWW&c=apps";
+const playUrl = (id: string) => `https://play.google.com/store/apps/details?id=${encodeURIComponent(id)}`;
 
 // ---------- live data from the website's database ----------
 async function fetchTable<T>(table: string, query: string): Promise<T[] | null> {
@@ -40,7 +37,12 @@ async function fetchTable<T>(table: string, query: string): Promise<T[] | null> 
     try { localStorage.setItem(cacheKey, JSON.stringify(rows)); } catch { /* ignore */ }
     return rows;
   } catch {
-    try { return JSON.parse(localStorage.getItem(cacheKey) || "null"); } catch { return null; }
+    // Database unreachable (some mobile networks block it): use the last copy, then the website's feed.
+    try {
+      const cached = JSON.parse(localStorage.getItem(cacheKey) || "null");
+      if (cached) return cached;
+    } catch { /* ignore */ }
+    return (feedData[table as keyof typeof feedData] as T[] | null) ?? null;
   }
 }
 const loadProjects = () => fetchTable<Project>("portfolio_projects", "select=title,slug,industry,location,summary,cover_url,logo_url&is_published=eq.true&order=is_featured.desc,display_order.asc");
@@ -74,7 +76,9 @@ const bento = () => `
 
 const playRow = (withNext: boolean) => `
   <div class="play-row">
-    ${PLAY_APPS.map((a) => `<a class="play" ${ext(PLAY_SEARCH)} style="--h:${a.hue}"><span class="play-ic">${a.name[0]}</span><b>${a.name}</b><small>${a.text}</small></a>`).join("")}
+    ${APPS.filter((a) => a.id !== "in.growwww.app").map((a, i) => `<a class="play" ${ext(playUrl(a.id))} style="--h:${(i * 67 + 200) % 360}">${
+      safeUrl(a.icon) ? `<img class="play-ic img" src="${esc(safeUrl(a.icon))}=s128-rw" alt="" width="52" height="52" loading="lazy" />` : `<span class="play-ic">${esc(a.name[0])}</span>`
+    }<b>${esc(a.name.split(":")[0])}</b><small>${esc(a.kind)}</small></a>`).join("")}
     ${withNext ? `<a class="play next" href="${quoteHref("Mobile app (Android / iOS)")}"><span class="play-ic">+</span><b>Your app</b><small>Next on the Play Store</small></a>` : ""}
   </div>`;
 
@@ -125,6 +129,17 @@ const scenes = `
     <p class="sc-note">Example designs for illustration.</p>
   </div>`;
 
+const noticeStrip = () => {
+  const n = activeNotices();
+  return n.length ? `<div class="notices rv">${n.map((x) => `<a class="notice" ${ext(site(x.href || "/"))}>${ICONS.spark}<span>${esc(x.text)}</span></a>`).join("")}</div>` : "";
+};
+
+const demoList = () => DEMOS.length ? `
+  <section class="rv"><h2>Demo apps we can show you</h2>
+    <p class="muted">Ready-made bases we customise with your name, logo and features.</p>
+    ${DEMOS.map((d) => `<a class="item" href="${quoteHref("Mobile app (Android / iOS)")}"><span class="item-title">${esc(d.name)}</span><span class="item-text">${esc(d.text)}</span></a>`).join("")}
+  </section>` : "";
+
 // ---------- screens ----------
 function home() {
   return `
@@ -141,6 +156,8 @@ function home() {
       </div>
     </div>
   </header>
+
+  ${noticeStrip()}
 
   <div class="stats rv">
     <div><b data-count="11">0</b><span>years building</span></div>
@@ -284,6 +301,7 @@ function workView() {
   <header class="page-head rise"><h1>Our work</h1><p class="lede">Products you can use today, apps on the Play Store and projects for clients.</p></header>
   <section id="w-products"><h2>Products</h2><div class="skeleton"></div><div class="skeleton"></div></section>
   <section class="rv"><h2>Live on Google Play</h2>${playRow(false)}</section>
+  ${demoList()}
   <section id="w-projects"></section>
   <section class="rv cta-card">
     <h2>Want something like this?</h2>
@@ -466,7 +484,15 @@ const fab = document.getElementById("fab") as HTMLAnchorElement;
 fab.innerHTML = ICONS.whatsapp;
 fab.href = CONTACT.whatsapp;
 window.addEventListener("hashchange", route);
+loadSavedFeed();
+fab.href = CONTACT.whatsapp;
 route();
+// Newer content from growwww.in: re-draw the current screen, unless the visitor is typing in the form.
+refreshFeed(() => {
+  fab.href = CONTACT.whatsapp;
+  const typing = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+  if (!typing) route();
+});
 
 CapApp.addListener("backButton", ({ canGoBack }) => {
   const atHome = !location.hash || location.hash === "#/" || location.hash === "#";

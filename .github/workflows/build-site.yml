@@ -13,6 +13,7 @@ on:
       - ".github/keepalive.txt"
       - "**.md"
       - "mobile-app/**"
+      - "!mobile-app/content.json"   # app content is published by the website build
       - ".github/workflows/build-android.yml"
   schedule:
     - cron: "23 22 * * 0"   # Monday 03:53 IST

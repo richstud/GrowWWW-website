@@ -25,3 +25,6 @@ dist-ssr
 
 # Build-time copy of public tables
 src/generated/
+
+# Built by scripts/app-feed.mjs
+public/app-feed.json

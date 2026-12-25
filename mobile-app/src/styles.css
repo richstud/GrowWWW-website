@@ -399,3 +399,8 @@ body.no-fab .fab { transform: scale(0); pointer-events: none; transition: transf
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .rv { opacity: 1; transform: none; }
 }
+
+.play-ic.img { display: block; object-fit: cover; background: var(--surface); padding: 0; }
+.notices { display: grid; gap: 8px; margin-top: 18px; }
+.notice { display: flex; gap: 10px; align-items: center; padding: 12px 14px; border-radius: 14px; background: hsl(38 65% 62% / .12); border: 1px solid hsl(38 65% 62% / .35); color: var(--text); text-decoration: none; font-size: .9rem; line-height: 1.35; }
+.notice svg { flex: none; width: 18px; height: 18px; color: var(--gold); }

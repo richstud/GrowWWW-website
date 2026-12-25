@@ -21,6 +21,7 @@ import { lazy, Suspense } from "react";
 const WIDGETS = {
   "app-cost": lazy(() => import("@/components/AppCostCalculator")),
   "game-cost": lazy(() => import("@/components/GameCostCalculator")),
+  apps: lazy(() => import("@/components/AppShowcase")),
 };
 
 /**
@@ -35,7 +36,7 @@ type Topic = {
   /** Service preselected in the enquiry form. */
   formService?: string;
   /** An interactive tool shown under the hero, loaded only on its page. */
-  widget?: "app-cost" | "game-cost";
+  widget?: "app-cost" | "game-cost" | "apps";
   /** Messages for the scrolling bar under the hero. */
   ticker?: (TickerItem & { until?: string })[];
   /** For offers: the last day (YYYY-MM-DD, India time). After it the page says the offer has ended. */
