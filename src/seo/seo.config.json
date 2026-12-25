@@ -8466,7 +8466,7 @@
             },
             {
               "q": "Will my strategy be kept confidential?",
-              "a": "Yes. We use your rules only to build your software and never share or reuse them, and you can ask us to sign a non-disclosure agreement before you share the full strategy."
+              "a": "Yes. We use your rules only to build your software and never share or reuse them."
             },
             {
               "q": "Can I test the bot before trading real money?",
@@ -9097,12 +9097,12 @@
           "h2": "Accounts, contracts and reporting",
           "qa": [
             {
-              "q": "Who owns the Google Ads and analytics accounts?",
-              "a": "You do. Ads, Analytics, Search Console and Business Profile are set up in your name, and we work in them as managers."
+              "q": "How do you track calls and enquiries?",
+              "a": "We set up tracking for calls, WhatsApp clicks and form enquiries from your website and ads, so each report shows which channel brought each lead."
             },
             {
-              "q": "Do I need to sign a long contract?",
-              "a": "No long lock-in is needed. SEO needs a few months to show results, so we agree a starting period and a monthly plan you can review."
+              "q": "Can you help us get more Google reviews?",
+              "a": "Yes. We set up a simple review link and QR code and show you how to ask happy customers. Reviews are one of the strongest signals for local Google Maps rankings."
             },
             {
               "q": "What reports will I get?",
