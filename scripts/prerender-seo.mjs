@@ -111,6 +111,7 @@ function sectionHtml(sec) {
   for (const p of sec.paras || []) h += `<p>${inline(p)}</p>`;
   if (sec.bullets) h += `<ul>${sec.bullets.map((b) => `<li>${inline(b)}</li>`).join("")}</ul>`;
   if (sec.qa) h += sec.qa.map((x) => `<h3>${esc(x.q)}</h3><p>${inline(x.a)}</p>`).join("");
+  if (sec.cta) h += `<p><a href="/contact">${esc(sec.cta)}</a></p>`;
   if (sec.steps) h += `<ol>${sec.steps.map((st) => `<li><h3>${esc(st.title)}</h3><p>${inline(st.text)}</p></li>`).join("")}</ol>`;
   if (sec.links) h += `<ul>${sec.links.map((l) => `<li><a href="${l.to}">${esc(l.label)}</a>${l.text ? ` - ${esc(l.text)}` : ""}</li>`).join("")}</ul>`;
   return h;

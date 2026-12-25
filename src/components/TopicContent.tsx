@@ -1,6 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
+import { QuoteLink } from "@/components/QuoteLink";
 
 /**
  * Body content for config-driven pages (algo platform pages, guides and the algo service page).
@@ -16,6 +17,8 @@ export type TopicSectionData = {
   links?: { to: string; label: string; text?: string }[];
   /** Short direct answers to the exact questions people search, each as a question heading and one paragraph. */
   qa?: { q: string; a: string }[];
+  /** A "get a quote" button shown at the end of the section, with this label. */
+  cta?: string;
 };
 export type FigureData = { src: string; alt: string; width: number; height: number };
 
@@ -77,6 +80,11 @@ export const TopicSection = ({ section, paper = false }: { section: TopicSection
                 </div>
               ))}
             </dl>
+          )}
+          {section.cta && (
+            <QuoteLink className="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-[hsl(var(--primary-glow))]">
+              {section.cta} <ArrowUpRight className="h-4 w-4" />
+            </QuoteLink>
           )}
           {section.steps && (
             <ol className={`divide-y border-y ${rule}`}>
