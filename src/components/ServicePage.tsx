@@ -82,10 +82,12 @@ interface Props {
   note?: string;
   /** Shows the "GrowWWW is on Google Play" section before the enquiry form. */
   appPromo?: "algo" | "software";
+  /** Extra block shown after the "extra" list, e.g. the algo free strategy check. */
+  offer?: ReactNode;
 }
 
 /** Shared layout for the four service pages. Copy, "what's included" and FAQs come from src/seo/seo.config.json. */
-export function ServicePage({ path, title, demo, formService, formHeading, extra, note, appPromo }: Props) {
+export function ServicePage({ path, title, demo, formService, formHeading, extra, note, appPromo, offer }: Props) {
   const cfg = usePage<Cfg>(path)!;
   const contact = useSiteContent("contact");
   const others = SERVICE_LINKS.filter((s) => s.to !== path);
@@ -136,6 +138,7 @@ export function ServicePage({ path, title, demo, formService, formHeading, extra
           <ListSection {...extra} />
         </div>
       )}
+      {offer}
 
       {cfg.sections?.map((s, i) => (
         <TopicSection key={s.h2} section={s} paper={i % 2 === 1} />

@@ -6,6 +6,7 @@ import { Seo } from "@/components/Seo";
 import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
 import { QuoteLink } from "@/components/QuoteLink";
 import { InlineContactForm } from "@/components/InlineContactForm";
+import { AlgoOffer } from "@/components/AlgoOffer";
 import { PlayAppBanner } from "@/components/PlayAppBanner";
 import { ListSection, ProcessBand } from "@/components/ServicePage";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/motion";
@@ -127,7 +128,10 @@ export default function LocationPage() {
       />
 
       {isService ? (
-        <ListSection title={`What we build for ${page.city} businesses`} intro={thisService?.copy} rows={(page.included || []).map((name) => ({ name }))} paper />
+        <>
+          <ListSection title={`What we build for ${page.city} businesses`} intro={thisService?.copy} rows={(page.included || []).map((name) => ({ name }))} paper />
+          {page.serviceBase === "/services/algo-trading" && <AlgoOffer context={page.city} />}
+        </>
       ) : (
         <section className="px-4 py-16">
           <div className="container mx-auto max-w-6xl">

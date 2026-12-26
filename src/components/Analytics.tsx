@@ -36,6 +36,16 @@ export const Analytics = () => {
     };
     window.gtag("js", new Date());
     window.gtag("config", GA_ID, { send_page_view: false });
+    // Count WhatsApp, phone and email clicks as leads, with the page they came from.
+    document.addEventListener("click", (e) => {
+      const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a) return;
+      const href = a.getAttribute("href") || "";
+      const kind = href.startsWith("https://wa.me") ? "whatsapp" : href.startsWith("tel:") ? "phone" : href.startsWith("mailto:") ? "email" : "";
+      if (!kind) return;
+      window.gtag?.("event", "contact_click", { method: kind, page_path: window.location.pathname, link_text: a.textContent?.trim().slice(0, 60) });
+      window.gtag?.("event", "generate_lead", { method: kind, page_path: window.location.pathname });
+    }, { capture: true });
   }, []);
 
   useEffect(() => {

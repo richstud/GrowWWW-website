@@ -1,5 +1,6 @@
 import { ServicePage } from "@/components/ServicePage";
 import { AlgoDemo } from "@/components/home/AlgoDemo";
+import { AlgoOffer } from "@/components/AlgoOffer";
 
 export default function AlgoTrading() {
   return (
@@ -7,6 +8,7 @@ export default function AlgoTrading() {
       path="/services/algo-trading"
       demo={<AlgoDemo />}
       appPromo="algo"
+      offer={<AlgoOffer context="algo trading software" />}
       formService="Algo trading software"
       formHeading="Tell us about the strategy you want automated"
       extra={{

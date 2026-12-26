@@ -4,6 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { Seo } from "@/components/Seo";
 import { PageHero, primaryBtn, secondaryBtn } from "@/components/PageHero";
+import { AlgoOffer } from "@/components/AlgoOffer";
 import { QuoteLink } from "@/components/QuoteLink";
 import { InlineContactForm } from "@/components/InlineContactForm";
 import { PlayAppBanner } from "@/components/PlayAppBanner";
@@ -195,10 +196,13 @@ export default function TopicPage() {
         </Suspense>
       )}
 
+      {isAlgo && !isGuide && <AlgoOffer context={page.h1} />}
+
       {page.sections.map((s, i) => (
         <TopicSection key={s.h2} section={s} paper={i % 2 === 0} />
       ))}
 
+      {isAlgo && isGuide && <AlgoOffer context={page.h1} />}
       {isAlgo && <PlayAppBanner variant="algo" />}
 
       {isAlgo && <div className="px-4 pb-4 pt-2">

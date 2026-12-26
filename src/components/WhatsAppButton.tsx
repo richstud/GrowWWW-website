@@ -10,10 +10,11 @@ export const whatsappLink = (message = "Hi GrowWWW, I'd like to discuss a projec
 export const WhatsAppButton = () => {
   const { pathname } = useLocation();
   if (pathname.startsWith("/admin")) return null;
+  const algo = /algo|trading|sebi/.test(pathname);
 
   return (
     <a
-      href={whatsappLink(`Hi GrowWWW, I found you on your website (${pathname}). I'd like to discuss a project.`)}
+      href={whatsappLink(algo ? `Hi GrowWWW, I want to automate my trading strategy (${pathname}). My broker is: ` : `Hi GrowWWW, I found you on your website (${pathname}). I'd like to discuss a project.`)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with GrowWWW on WhatsApp"
@@ -21,7 +22,7 @@ export const WhatsAppButton = () => {
     >
       <span className="absolute inset-0 -z-10 rounded-full bg-[#25D366] opacity-60 animate-ping [animation-duration:2.5s]" aria-hidden />
       <MessageCircle className="h-5 w-5" />
-      <span className="hidden sm:inline">Chat on WhatsApp</span>
+      <span className={algo ? "inline" : "hidden sm:inline"}>{algo ? "Automate my strategy" : "Chat on WhatsApp"}</span>
     </a>
   );
 };

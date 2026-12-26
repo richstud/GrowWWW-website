@@ -290,6 +290,11 @@ for (const [path, page] of Object.entries(pages)) {
     const ind = ["/car-dealer-app-development", "/bus-booking-app-development", "/jewellery-app-development"].filter((r) => pages[r]);
     extra += `<h2>Ready-made apps for your industry</h2><p>Working demo apps we brand with your name and logo, then publish on Google Play and the App Store for you.</p><ul>${ind.map((r) => `<li><a href="${r}">${esc(pages[r].h1)}</a></li>`).join("")}</ul>`;
   }
+  // Free strategy check offer on every algo page (mirrors AlgoOffer.tsx).
+  if (path === "/services/algo-trading" || page.serviceBase === "/services/algo-trading") {
+    const algoLinks = Object.entries(pages).filter(([u, p]) => u.startsWith("/algo-trading/") && p.topic === "platform" && u !== path).slice(0, 40);
+    extra += `<h2>Free strategy check</h2><p>Send us your trading rules. We'll tell you if they can be automated on your broker, what it would take and a fixed price, at no cost. Custom algo bots from ₹60,000; final price in a fixed written quote.</p><ol><li>Share your rules</li><li>Backtest</li><li>Paper trade</li><li>Go live</li></ol><h3>Brokers and platforms we automate</h3><ul>${algoLinks.map(([u, p]) => `<li><a href="${u}">${esc(p.h1)}</a></li>`).join("")}</ul>`;
+  }
   const av = appVariant(path, page);
   if (av) extra += appHtml(av);
   if (page.topic === "app" && site.app) {

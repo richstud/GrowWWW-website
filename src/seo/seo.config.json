@@ -903,7 +903,12 @@
       "label": "Algo Trading Software Developer",
       "related": [
         "/answers/algo-trading-software-price",
-        "/answers/hire-algo-trading-developer"
+        "/answers/hire-algo-trading-developer",
+        "/algo-trading/dhan-api-developer",
+        "/algo-trading/upstox-api-developer",
+        "/algo-trading/angel-one-smartapi-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/algo-trading/make-trading-bot-sebi-compliant"
       ]
     },
     "/web-design-company-mumbai": {
@@ -2739,13 +2744,30 @@
       "priority": 0.7
     },
     "/algo-trading/zerodha-kite-api-developer": {
-      "title": "Zerodha Kite Connect API Developer | Algo Trading Bots for Zerodha | GrowWWW",
+      "title": "Zerodha Kite API Algo Developer (SEBI 2026 Ready) | Trading Bots | GrowWWW",
       "description": "Hire a Zerodha Kite Connect API developer. We build Python algo trading bots for Zerodha with live data, GTT orders, risk limits and Telegram alerts.",
       "keywords": "Zerodha Kite Connect API developer, Kite Connect developer, Zerodha algo trading, Zerodha API trading bot, Kite API Python, Zerodha automated trading, Kite Connect websocket, algo developer for Zerodha",
       "h1": "Zerodha Kite Connect API Developer",
       "intro": "We build algo trading bots for Zerodha on the official Kite Connect API. Your strategy reads live prices, places and manages orders in your Zerodha account and reports every trade to your Telegram.",
       "service": "Zerodha Kite Connect API Development",
       "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build a trading bot for Zerodha?",
+              "a": "Yes. We build bots on Zerodha's official Kite Connect API, running on your own account with stop-losses, daily loss limits and Telegram alerts. Custom bots start from ₹60,000."
+            },
+            {
+              "q": "Does a Zerodha bot need a static IP now?",
+              "a": "Yes. Since 1 April 2026, Kite Connect orders must come from a static IP registered in your Kite developer console. We host the bot on a server with a fixed IP and register it with you."
+            },
+            {
+              "q": "Do I need the paid Kite Connect plan?",
+              "a": "Only if the bot needs Zerodha's live or historical data (₹500 per app per month at the time of writing). For TradingView or Amibroker signals, the free personal API can be enough."
+            }
+          ]
+        },
         {
           "h2": "What we build on Kite Connect",
           "bullets": [
@@ -2798,16 +2820,34 @@
       ],
       "priority": 0.7,
       "topic": "platform",
-      "serviceBase": "/services/algo-trading"
+      "serviceBase": "/services/algo-trading",
+      "updated": "2026-12-26"
     },
     "/algo-trading/tradingview-to-zerodha-dhan-automation": {
-      "title": "TradingView to Zerodha & Dhan Automation | Webhook Trading Bot | GrowWWW",
+      "title": "TradingView to Zerodha & Dhan Auto-Trading (Webhook Bot, SEBI-Ready) | GrowWWW",
       "description": "Automate TradingView alerts to Zerodha, Dhan, Upstox or Angel One. We build the webhook server that turns your alert into a real order, with risk checks and logs.",
       "keywords": "TradingView to Zerodha automation, TradingView to Dhan, TradingView webhook to broker, TradingView alert automation, TradingView auto trading India, TradingView Upstox automation, TradingView Angel One automation, webhook trading bot",
       "h1": "TradingView to Zerodha and Dhan Automation",
       "intro": "Your TradingView alert fires, and the order is placed in your broker account within seconds. We build and host the webhook server in between, with risk checks, logs and Telegram alerts.",
       "service": "TradingView Alert Automation",
       "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can TradingView alerts place orders in Zerodha or Dhan automatically?",
+              "a": "Yes. The alert's webhook goes to your own server, which places the order through the broker's official API."
+            },
+            {
+              "q": "Is it allowed under SEBI's 2026 rules?",
+              "a": "Yes, when orders go through the official API from a static IP registered with your broker. We set that up for you."
+            },
+            {
+              "q": "How much does TradingView automation cost?",
+              "a": "Custom TradingView-to-broker bots start from ₹60,000, depending on alerts, instruments and order types."
+            }
+          ]
+        },
         {
           "h2": "How TradingView automation works",
           "steps": [
@@ -2882,16 +2922,34 @@
         "alt": "How an algo trading bot works: a signal from TradingView, Amibroker or Python goes to the bot on a cloud server, which checks risk limits, places the order through the broker API (Zerodha, Dhan, Upstox) and sends a Telegram alert",
         "width": 1200,
         "height": 520
-      }
+      },
+      "updated": "2026-12-26"
     },
     "/algo-trading/pine-script-developer": {
-      "title": "Pine Script Developer India | TradingView Indicator & Strategy Coding | GrowWWW",
+      "title": "Pine Script Developer India | TradingView Indicators, Strategies & Auto-Trading | GrowWWW",
       "description": "Hire a Pine Script developer for custom TradingView indicators and strategies, backtests and alerts that can be automated to your broker.",
       "keywords": "Pine Script developer, Pine Script developer India, TradingView indicator developer, TradingView strategy coding, Pine Script v6, convert indicator to Pine Script, TradingView alert script",
       "h1": "Pine Script Developer for TradingView",
       "intro": "We write custom TradingView indicators and strategies in Pine Script, fix scripts that repaint or misbehave, and set up alerts that can place real orders through your broker.",
       "service": "Pine Script Development",
       "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you write a TradingView indicator or strategy for me?",
+              "a": "Yes. Send the rules or a screenshot of what you want; we code it in Pine Script with alerts and backtest settings, and you own the script."
+            },
+            {
+              "q": "Can a Pine Script strategy place trades automatically?",
+              "a": "Yes. TradingView alerts can go to your own server, which places orders through your broker's API, such as Zerodha, Dhan or Upstox."
+            },
+            {
+              "q": "How much does Pine Script work cost?",
+              "a": "Small indicator jobs are quoted individually; full automated strategies with broker connection start from ₹60,000."
+            }
+          ]
+        },
         {
           "h2": "Pine Script work we do",
           "bullets": [
@@ -2939,7 +2997,8 @@
       ],
       "priority": 0.7,
       "topic": "platform",
-      "serviceBase": "/services/algo-trading"
+      "serviceBase": "/services/algo-trading",
+      "updated": "2026-12-26"
     },
     "/algo-trading/amibroker-afl-developer": {
       "title": "Amibroker AFL Developer India | AFL Coding & Auto Trading | GrowWWW",
@@ -2992,13 +3051,30 @@
       "serviceBase": "/services/algo-trading"
     },
     "/algo-trading/mt5-expert-advisor-developer": {
-      "title": "MT5 Expert Advisor Developer | MQL5 EA Programming | GrowWWW",
+      "title": "MT5 Expert Advisor Developer | Custom MQL5 EA Programming | GrowWWW",
       "description": "MT5 Expert Advisor developer for custom MQL5 EAs, indicators and scripts, tested in the MT5 Strategy Tester and hosted on a VPS.",
       "keywords": "MT5 expert advisor developer, MQL5 developer, MetaTrader 5 EA programmer, custom expert advisor, MT5 indicator developer, convert MT4 to MT5, EA developer India",
       "h1": "MT5 Expert Advisor Developer",
       "intro": "We write Expert Advisors, indicators and scripts for MetaTrader 5 in MQL5, test them in the MT5 Strategy Tester and set them up on a VPS so they run around the clock.",
       "service": "MT5 Expert Advisor Development",
       "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you code an MT5 Expert Advisor from my rules?",
+              "a": "Yes. We write it in MQL5 with your entries, exits, money management and filters, and test it in the MT5 Strategy Tester."
+            },
+            {
+              "q": "Can you convert my MT4 EA or TradingView strategy to MT5?",
+              "a": "Yes. We convert MQL4 or Pine Script logic to MQL5 and compare results so the behaviour matches."
+            },
+            {
+              "q": "How much does an MT5 EA cost?",
+              "a": "It depends on the rules and filters. Custom EAs start from ₹60,000, confirmed in a fixed quote."
+            }
+          ]
+        },
         {
           "h2": "MQL5 work we do",
           "bullets": [
@@ -3041,7 +3117,8 @@
       ],
       "priority": 0.7,
       "topic": "platform",
-      "serviceBase": "/services/algo-trading"
+      "serviceBase": "/services/algo-trading",
+      "updated": "2026-12-26"
     },
     "/algo-trading/interactive-brokers-api-developer": {
       "title": "Interactive Brokers API Developer | IBKR Trading Bots in Python | GrowWWW",
@@ -3318,7 +3395,7 @@
       "published": "2026-11-30"
     },
     "/guides/algo-trading-software-cost-india": {
-      "title": "Algo Trading Software Cost in India (2026): What You'll Pay | GrowWWW",
+      "title": "Algo Trading Software Cost in India (2026): Bots from ₹60,000 | GrowWWW",
       "description": "What algo trading software costs in India: the factors that set the build price, plus running costs like broker API fees, TradingView, data and a cloud server.",
       "keywords": "algo trading software cost India, algo trading bot price, cost to build trading bot, algo developer charges, Kite Connect price, algo trading running costs",
       "h1": "Algo Trading Software Cost in India",
@@ -3329,7 +3406,7 @@
           "qa": [
             {
               "q": "What is the price of algo trading software in India?",
-              "a": "There is no fixed price. A bot that sends one TradingView alert to your broker is a small job; a multi-leg options system with backtesting and a dashboard is a much bigger build. GrowWWW sends a fixed written quote after a free call about your strategy, with the running costs listed separately. [Ask for a quote](/services/algo-trading)."
+              "a": "Custom algo trading bots from GrowWWW start from ₹60,000. The final price depends on the strategy: a bot that sends one TradingView alert to your broker sits near the start; a multi-leg options system with backtesting and a dashboard costs more. You get a fixed written quote after a free strategy check, with running costs listed separately. [Ask for a quote](/services/algo-trading)."
             },
             {
               "q": "What does algo trading software cost every month?",
@@ -3392,8 +3469,16 @@
           "a": "Be careful. Many ready-made bots are black boxes whose logic you can't check, and SEBI now requires third-party algo providers to be empanelled with the exchange."
         },
         {
-          "q": "Why can't you give a price on this page?",
-          "a": "Because the work varies too much between strategies. A fixed quote after a short call is more honest than a range that doesn't fit your case."
+          "q": "What is the starting price for a custom algo bot?",
+          "a": "Custom bots start from ₹60,000. You get a fixed written quote after a free strategy check, so you know the full price before work starts."
+        },
+        {
+          "q": "What is the starting price for a custom algo bot?",
+          "a": "Custom bots start from ₹60,000. You get a fixed written quote after a free strategy check, so you know the full price before work starts."
+        },
+        {
+          "q": "What is the starting price for a custom algo bot?",
+          "a": "Custom bots start from ₹60,000. You get a fixed written quote after a free strategy check, so you know the full price before work starts."
         }
       ],
       "related": [
@@ -3406,7 +3491,7 @@
       "priority": 0.6,
       "topic": "guide",
       "serviceBase": "/services/algo-trading",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "published": "2026-11-30"
     },
     "/guides/is-algo-trading-legal-in-india": {
@@ -8342,7 +8427,7 @@
       ]
     },
     "/answers/algo-trading-software-price": {
-      "title": "Algo Trading Software Price in India: 10 Questions Answered | GrowWWW",
+      "title": "Algo Trading Software Price in India: From ₹60,000 – 10 Questions Answered | GrowWWW",
       "description": "Straight answers on algo trading software price in India: custom bot cost, monthly charges, TradingView, Pine Script and MT5 costs, static IP and server costs.",
       "keywords": "algo trading software price, algo trading software price India, algo trading charges, trading bot cost India, custom algo cost, pine script developer cost, mt5 ea development cost",
       "h1": "Algo Trading Software Price in India: Your Questions Answered",
@@ -8352,7 +8437,7 @@
       "serviceBase": "/services/algo-trading",
       "formService": "Algo trading software",
       "published": "2026-12-25",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "priority": 0.7,
       "sections": [
         {
@@ -8360,7 +8445,7 @@
           "qa": [
             {
               "q": "What is the price of algo trading software in India?",
-              "a": "There is no fixed price because strategies differ so much. A bot that sends one TradingView alert to your broker is a small job; a multi-leg options system with backtesting and a dashboard is a much bigger build. GrowWWW sends a fixed written quote after a free call, with running costs listed separately, so you know the full cost before any work starts."
+              "a": "Custom algo trading software from GrowWWW starts from ₹60,000. The final price depends on the strategy: a bot that sends one TradingView alert to your broker sits near the start; a multi-leg options system with backtesting and a dashboard costs more. You get a fixed written quote after a free strategy check, with running costs listed separately."
             },
             {
               "q": "How much does a custom trading bot cost compared with a ready-made one?",
@@ -9136,6 +9221,844 @@
         "/website-design-seo-company-vashi",
         "/services/digital-marketing"
       ]
+    },
+    "/algo-trading/dhan-api-developer": {
+      "title": "Dhan API Developer | Algo Trading Bots for Dhan | GrowWWW",
+      "description": "Hire a Dhan API developer. We build algo trading bots for Dhan with live orders, stop-losses, daily loss limits, Telegram alerts and SEBI-ready static IP hosting. Bots from ₹60,000.",
+      "keywords": "Dhan API developer, Dhan API, Dhan algo trading, Dhan trading bot, Dhan API Python, automated trading Dhan, DhanHQ developer, Dhan algo bot, Dhan webhook trading",
+      "h1": "Dhan API Developer",
+      "intro": "We build algo trading bots for Dhan on the official DhanHQ API. Your strategy places and manages orders in your own Dhan account and reports every trade to Telegram.",
+      "service": "Dhan API Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an algo trading bot for Dhan?",
+              "a": "Yes. We build bots on Dhan's official API, so orders go into your own Dhan account. Custom bots start from ₹60,000, confirmed in a fixed written quote after a free strategy check."
+            },
+            {
+              "q": "Is automated trading through Dhan's API allowed?",
+              "a": "Yes, through the official API and within SEBI's retail algo rules, including a static IP registered with Dhan. We set the bot up to follow Dhan's API process."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "A TradingView-alert bot is usually the quickest; a strategy that computes its own signals, with backtesting and risk limits, takes longer. You get a delivery date with the quote."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on Dhan",
+          "bullets": [
+            "Python trading bots that place market, limit and stop-loss orders",
+            "Strategies that read live prices and compute their own signals",
+            "TradingView alerts turned into orders through a webhook",
+            "Options strategies with strike selection and multi-leg orders",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts for every order, plus a daily P&L report",
+            "Super orders and forever orders where your strategy needs them"
+          ]
+        },
+        {
+          "h2": "Before you automate on Dhan",
+          "paras": [
+            "Dhan's trading API and its market-data API are set up separately, and Dhan's plans and terms change from time to time. We check the current options with you and pick what your strategy actually needs before we start.",
+            "Dhan also accepts TradingView webhooks, so traders who already have Pine Script signals can automate quickly. See [TradingView to Dhan automation](/algo-trading/tradingview-to-zerodha-dhan-automation).",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it, so it runs even when your computer is off. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can the bot trade F&O on Dhan?",
+          "a": "Yes, as long as the segment is enabled on your Dhan account."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. The bot runs on a server you control and the code is yours."
+        },
+        {
+          "q": "Can I test before using real money?",
+          "a": "Yes. We backtest on past data, then paper trade for a few weeks before going live."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/upstox-api-developer": {
+      "title": "Upstox API Developer | Algo Trading Bots for Upstox | GrowWWW",
+      "description": "Hire a Upstox API developer. We build algo trading bots for Upstox with live orders, stop-losses, daily loss limits, Telegram alerts and SEBI-ready static IP hosting. Bots from ₹60,000.",
+      "keywords": "Upstox API developer, Upstox API, Upstox algo trading, Upstox trading bot, Upstox API Python, automated trading Upstox, Upstox algo developer, Upstox API bot, Upstox websocket",
+      "h1": "Upstox API Developer",
+      "intro": "We build algo trading bots for Upstox on its official developer API, with live data, automatic orders, risk limits and Telegram alerts in your own Upstox account.",
+      "service": "Upstox API Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an algo trading bot for Upstox?",
+              "a": "Yes. We build bots on Upstox's official API, so orders go into your own Upstox account. Custom bots start from ₹60,000, confirmed in a fixed written quote after a free strategy check."
+            },
+            {
+              "q": "Is automated trading through Upstox's API allowed?",
+              "a": "Yes, through the official API and within SEBI's retail algo rules, including a static IP registered with Upstox. We set the bot up to follow Upstox's API process."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "A TradingView-alert bot is usually the quickest; a strategy that computes its own signals, with backtesting and risk limits, takes longer. You get a delivery date with the quote."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on Upstox",
+          "bullets": [
+            "Python trading bots that place market, limit and stop-loss orders",
+            "Strategies that read live prices and compute their own signals",
+            "TradingView alerts turned into orders through a webhook",
+            "Options strategies with strike selection and multi-leg orders",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts for every order, plus a daily P&L report",
+            "Live market data over the Upstox WebSocket feed for intraday strategies"
+          ]
+        },
+        {
+          "h2": "Before you automate on Upstox",
+          "paras": [
+            "You create an app in the Upstox developer console, and the bot signs in each trading day to get a fresh access token. We set up that daily login so the bot is ready before the market opens.",
+            "Upstox's API plans and limits change from time to time, so we confirm the current terms for your strategy before we start.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it, so it runs even when your computer is off. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can the bot use live Upstox market data?",
+          "a": "Yes. Strategies that compute their own signals can read live ticks from the Upstox feed."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. You pay for a custom build, so the code is yours."
+        },
+        {
+          "q": "Can you move my Zerodha bot to Upstox?",
+          "a": "Yes. We change the broker connection and test it in paper trading before going live."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/angel-one-smartapi-developer": {
+      "title": "Angel One SmartAPI Developer | Algo Trading Bots for Angel One | GrowWWW",
+      "description": "Hire a Angel One SmartAPI developer. We build algo trading bots for Angel One with live orders, stop-losses, daily loss limits, Telegram alerts and SEBI-ready static IP hosting. Bots from ₹60,000.",
+      "keywords": "Angel One API developer, Angel One SmartAPI, Angel One algo trading, Angel One trading bot, Angel One API Python, automated trading Angel One, SmartAPI developer, Angel One algo bot, Angel Broking API",
+      "h1": "Angel One SmartAPI Developer",
+      "intro": "We build algo trading bots on Angel One's SmartAPI, with automatic orders, live data, stop-losses and Telegram alerts in your own Angel One account.",
+      "service": "Angel One SmartAPI Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an algo trading bot for Angel One?",
+              "a": "Yes. We build bots on Angel One's official SmartAPI, so orders go into your own Angel One account. Custom bots start from ₹60,000, confirmed in a fixed written quote after a free strategy check."
+            },
+            {
+              "q": "Is automated trading through Angel One's API allowed?",
+              "a": "Yes, through the official API and within SEBI's retail algo rules, including a static IP registered with Angel One. We set the bot up to follow Angel One's API process."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "A TradingView-alert bot is usually the quickest; a strategy that computes its own signals, with backtesting and risk limits, takes longer. You get a delivery date with the quote."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on Angel One",
+          "bullets": [
+            "Python trading bots that place market, limit and stop-loss orders",
+            "Strategies that read live prices and compute their own signals",
+            "TradingView alerts turned into orders through a webhook",
+            "Options strategies with strike selection and multi-leg orders",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts for every order, plus a daily P&L report",
+            "Live ticks over the SmartAPI WebSocket for intraday strategies"
+          ]
+        },
+        {
+          "h2": "Before you automate on Angel One",
+          "paras": [
+            "SmartAPI uses a client code, PIN and a time-based one-time password (TOTP) to sign in. We set up a secure daily login so the bot is ready before the market opens.",
+            "Angel One's API terms change from time to time, so we confirm the current setup for your account before we start.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it, so it runs even when your computer is off. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does the SmartAPI bot need my password every day?",
+          "a": "It signs in with your client code, PIN and TOTP each day. We set this up securely on your own server."
+        },
+        {
+          "q": "Can it trade options on Angel One?",
+          "a": "Yes, as long as F&O is enabled on your Angel One account."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. The code is yours and runs on a server you control."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/fyers-api-developer": {
+      "title": "Fyers API Developer | Algo Trading Bots for Fyers | GrowWWW",
+      "description": "Hire a Fyers API developer. We build algo trading bots for Fyers with live orders, stop-losses, daily loss limits, Telegram alerts and SEBI-ready static IP hosting. Bots from ₹60,000.",
+      "keywords": "Fyers API developer, Fyers API, Fyers algo trading, Fyers trading bot, Fyers API Python, automated trading Fyers, Fyers algo developer, Fyers API v3 bot",
+      "h1": "Fyers API Developer",
+      "intro": "We build algo trading bots on the Fyers API, with live data, automatic orders, risk limits and Telegram alerts in your own Fyers account.",
+      "service": "Fyers API Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an algo trading bot for Fyers?",
+              "a": "Yes. We build bots on Fyers's official API, so orders go into your own Fyers account. Custom bots start from ₹60,000, confirmed in a fixed written quote after a free strategy check."
+            },
+            {
+              "q": "Is automated trading through Fyers's API allowed?",
+              "a": "Yes, through the official API and within SEBI's retail algo rules, including a static IP registered with Fyers. We set the bot up to follow Fyers's API process."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "A TradingView-alert bot is usually the quickest; a strategy that computes its own signals, with backtesting and risk limits, takes longer. You get a delivery date with the quote."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on Fyers",
+          "bullets": [
+            "Python trading bots that place market, limit and stop-loss orders",
+            "Strategies that read live prices and compute their own signals",
+            "TradingView alerts turned into orders through a webhook",
+            "Options strategies with strike selection and multi-leg orders",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts for every order, plus a daily P&L report",
+            "Live data over the Fyers WebSocket for intraday strategies"
+          ]
+        },
+        {
+          "h2": "Before you automate on Fyers",
+          "paras": [
+            "You create an app in the Fyers API dashboard, and the bot signs in each trading day for a fresh token. We set up that daily step so trading starts on time.",
+            "Fyers updates its API from time to time; with optional monthly support we keep your bot current.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it, so it runs even when your computer is off. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can the bot trade F&O on Fyers?",
+          "a": "Yes, as long as the segment is enabled on your account."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. The code is yours."
+        },
+        {
+          "q": "Can you connect TradingView to Fyers?",
+          "a": "Yes. Your TradingView alert goes to your own server, which places the order through the Fyers API."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/shoonya-finvasia-api-developer": {
+      "title": "Shoonya (Finvasia) API Developer | Algo Trading Bots for Shoonya (Finvasia) | GrowWWW",
+      "description": "Hire a Shoonya (Finvasia) API developer. We build algo trading bots for Shoonya (Finvasia) with live orders, stop-losses, daily loss limits, Telegram alerts and SEBI-ready static IP hosting. Bots from ₹60,000.",
+      "keywords": "Shoonya (Finvasia) API developer, Shoonya (Finvasia) API, Shoonya (Finvasia) algo trading, Shoonya (Finvasia) trading bot, Shoonya (Finvasia) API Python, automated trading Shoonya (Finvasia), Finvasia API developer, Shoonya algo bot, Noren API",
+      "h1": "Shoonya (Finvasia) API Developer",
+      "intro": "We build algo trading bots on the Shoonya API from Finvasia, with automatic orders, live data, stop-losses and Telegram alerts in your own Shoonya account.",
+      "service": "Shoonya (Finvasia) API Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an algo trading bot for Shoonya (Finvasia)?",
+              "a": "Yes. We build bots on Shoonya (Finvasia)'s official API, so orders go into your own Shoonya (Finvasia) account. Custom bots start from ₹60,000, confirmed in a fixed written quote after a free strategy check."
+            },
+            {
+              "q": "Is automated trading through Shoonya (Finvasia)'s API allowed?",
+              "a": "Yes, through the official API and within SEBI's retail algo rules, including a static IP registered with Shoonya (Finvasia). We set the bot up to follow Shoonya (Finvasia)'s API process."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "A TradingView-alert bot is usually the quickest; a strategy that computes its own signals, with backtesting and risk limits, takes longer. You get a delivery date with the quote."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on Shoonya (Finvasia)",
+          "bullets": [
+            "Python trading bots that place market, limit and stop-loss orders",
+            "Strategies that read live prices and compute their own signals",
+            "TradingView alerts turned into orders through a webhook",
+            "Options strategies with strike selection and multi-leg orders",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts for every order, plus a daily P&L report"
+          ]
+        },
+        {
+          "h2": "Before you automate on Shoonya",
+          "paras": [
+            "The Shoonya API signs in with your user ID, password and a one-time code. We set up a secure daily login on your own server so the bot is ready before the market opens.",
+            "Finvasia's API terms change from time to time, so we confirm the current setup for your account before we start.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it, so it runs even when your computer is off. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can the bot trade options on Shoonya?",
+          "a": "Yes, as long as F&O is enabled on your account."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. The code is yours."
+        },
+        {
+          "q": "Can you move my bot from another broker to Shoonya?",
+          "a": "Yes. We change the broker connection and paper trade before going live."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/icici-breeze-api-developer": {
+      "title": "ICICI Direct Breeze API Developer | Algo Trading Bots for ICICI Direct | GrowWWW",
+      "description": "Hire a ICICI Direct Breeze API developer. We build algo trading bots for ICICI Direct with live orders, stop-losses, daily loss limits, Telegram alerts and SEBI-ready static IP hosting. Bots from ₹60,000.",
+      "keywords": "ICICI Direct API developer, ICICI Direct Breeze API, ICICI Direct algo trading, ICICI Direct trading bot, ICICI Direct API Python, automated trading ICICI Direct, Breeze Connect developer, ICICI Direct algo trading, Breeze API Python",
+      "h1": "ICICI Direct Breeze API Developer",
+      "intro": "We build algo trading bots on ICICI Direct's Breeze API, with automatic orders, live data, risk limits and Telegram alerts in your own ICICI Direct account.",
+      "service": "ICICI Direct Breeze API Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an algo trading bot for ICICI Direct?",
+              "a": "Yes. We build bots on ICICI Direct's official Breeze API, so orders go into your own ICICI Direct account. Custom bots start from ₹60,000, confirmed in a fixed written quote after a free strategy check."
+            },
+            {
+              "q": "Is automated trading through ICICI Direct's API allowed?",
+              "a": "Yes, through the official API and within SEBI's retail algo rules, including a static IP registered with ICICI Direct. We set the bot up to follow ICICI Direct's API process."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "A TradingView-alert bot is usually the quickest; a strategy that computes its own signals, with backtesting and risk limits, takes longer. You get a delivery date with the quote."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on ICICI Direct",
+          "bullets": [
+            "Python trading bots that place market, limit and stop-loss orders",
+            "Strategies that read live prices and compute their own signals",
+            "TradingView alerts turned into orders through a webhook",
+            "Options strategies with strike selection and multi-leg orders",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts for every order, plus a daily P&L report",
+            "Historical data from Breeze for backtesting"
+          ]
+        },
+        {
+          "h2": "Before you automate on ICICI Direct",
+          "paras": [
+            "Breeze needs an app key and a session created each trading day. We set up that daily login so the bot is ready before the market opens.",
+            "ICICI Direct's API terms change from time to time, so we confirm the current setup for your account before we start.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it, so it runs even when your computer is off. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I backtest with Breeze data?",
+          "a": "Yes. Breeze provides historical data that we can use to test your rules before going live."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. The code is yours."
+        },
+        {
+          "q": "Can it trade F&O on ICICI Direct?",
+          "a": "Yes, as long as the segment is enabled on your account."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/kotak-neo-api-developer": {
+      "title": "Kotak Neo Trade API Developer | Algo Trading Bots for Kotak Neo | GrowWWW",
+      "description": "Hire a Kotak Neo Trade API developer. We build algo trading bots for Kotak Neo with live orders, stop-losses, daily loss limits, Telegram alerts and SEBI-ready static IP hosting. Bots from ₹60,000.",
+      "keywords": "Kotak Neo API developer, Kotak Neo Trade API, Kotak Neo algo trading, Kotak Neo trading bot, Kotak Neo API Python, automated trading Kotak Neo, Kotak Neo algo developer, Kotak Securities API bot",
+      "h1": "Kotak Neo Trade API Developer",
+      "intro": "We build algo trading bots on the Kotak Neo Trade API, with automatic orders, live data, stop-losses and Telegram alerts in your own Kotak Securities account.",
+      "service": "Kotak Neo Trade API Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an algo trading bot for Kotak Neo?",
+              "a": "Yes. We build bots on Kotak Neo's official Trade API, so orders go into your own Kotak Neo account. Custom bots start from ₹60,000, confirmed in a fixed written quote after a free strategy check."
+            },
+            {
+              "q": "Is automated trading through Kotak Neo's API allowed?",
+              "a": "Yes, through the official API and within SEBI's retail algo rules, including a static IP registered with Kotak Neo. We set the bot up to follow Kotak Neo's API process."
+            },
+            {
+              "q": "How long does it take?",
+              "a": "A TradingView-alert bot is usually the quickest; a strategy that computes its own signals, with backtesting and risk limits, takes longer. You get a delivery date with the quote."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on Kotak Neo",
+          "bullets": [
+            "Python trading bots that place market, limit and stop-loss orders",
+            "Strategies that read live prices and compute their own signals",
+            "TradingView alerts turned into orders through a webhook",
+            "Options strategies with strike selection and multi-leg orders",
+            "Daily loss limits, maximum trades per day and a kill switch",
+            "Telegram alerts for every order, plus a daily P&L report"
+          ]
+        },
+        {
+          "h2": "Before you automate on Kotak Neo",
+          "paras": [
+            "The Kotak Neo API signs in with your credentials and a one-time password. We set up a secure daily login on your own server so the bot is ready before the market opens.",
+            "Kotak's API terms change from time to time, so we confirm the current setup for your account before we start.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it, so it runs even when your computer is off. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can the bot trade options on Kotak Neo?",
+          "a": "Yes, as long as F&O is enabled on your account."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. The code is yours."
+        },
+        {
+          "q": "Can you connect TradingView to Kotak Neo?",
+          "a": "Yes. Your alert goes to your own server, which places the order through the Kotak Neo API."
+        }
+      ],
+      "related": [
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/delta-exchange-trading-bot-developer": {
+      "title": "Delta Exchange Trading Bot Developer | Crypto Algo Trading | GrowWWW",
+      "description": "Hire a Delta Exchange API developer. Crypto futures and options trading bots with stop-losses, position limits and Telegram alerts, on your own account. Bots from ₹60,000.",
+      "keywords": "Delta Exchange API developer, Delta Exchange trading bot, crypto trading bot India, crypto options bot, BTC futures bot, Delta Exchange algo trading",
+      "h1": "Delta Exchange Trading Bot Developer",
+      "intro": "We build crypto trading bots on the Delta Exchange API for futures and options, running 24x7 on your own account with stop-losses, position limits and Telegram alerts.",
+      "service": "Delta Exchange Trading Bot Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.6,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build a trading bot for Delta Exchange?",
+              "a": "Yes. We build on the official Delta Exchange API for futures and options, on your own account. Custom bots start from ₹60,000, confirmed in a fixed quote."
+            },
+            {
+              "q": "Does the bot run 24x7?",
+              "a": "Yes. Crypto markets never close, so the bot runs on a cloud server with automatic restarts and alerts if anything stops."
+            },
+            {
+              "q": "What about tax on crypto profits in India?",
+              "a": "Crypto gains are taxed at a flat 30% with 1% TDS on transfers; speak to your accountant. The bot's trade log makes record-keeping easier."
+            }
+          ]
+        },
+        {
+          "h2": "What we build on Delta Exchange",
+          "bullets": [
+            "Futures and perpetual bots for BTC, ETH and other contracts",
+            "Options strategies with strike selection and hedges",
+            "Grid, breakout and indicator-based strategies",
+            "Leverage caps, position limits, daily loss limits and a kill switch",
+            "Telegram alerts for every order and a daily P&L report"
+          ]
+        },
+        {
+          "h2": "Crypto risk, plainly",
+          "paras": [
+            "Crypto is volatile and leverage magnifies losses as well as gains. We build the bot with hard limits you set, and we backtest and paper trade before going live. We build software; we don't give investment advice or promise returns."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. The code is yours and runs on a server you control."
+        },
+        {
+          "q": "Can you move my Binance strategy to Delta Exchange?",
+          "a": "Yes. We change the exchange connection and test it before going live."
+        }
+      ],
+      "related": [
+        "/algo-trading/crypto-trading-bot-developer",
+        "/algo-trading/vps-cloud-server-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/static-ip-for-algo-trading": {
+      "title": "Static IP for Algo Trading in India (SEBI 2026): Setup Service | GrowWWW",
+      "description": "Need a static IP for algo trading under SEBI's 2026 rules? We set up a cloud server with a fixed IP, register it with your broker and move your bot onto it.",
+      "keywords": "static IP for algo trading, static IP algo trading India, SEBI static IP rule, broker static IP whitelist, Zerodha static IP, algo trading static IP setup",
+      "h1": "Static IP for Algo Trading: Setup Service",
+      "intro": "Since 1 April 2026, orders placed through a broker API must come from a static IP registered with your broker. We set up the server, the IP and the registration, and move your bot onto it.",
+      "service": "Static IP for Algo Trading: Setup Service",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Do I need a static IP for algo trading in India?",
+              "a": "Yes, if your orders go through a broker API. Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, each API key is linked to a static IP registered with your broker, and orders from other addresses are rejected."
+            },
+            {
+              "q": "Can I use my home internet?",
+              "a": "Usually not: most home and mobile connections change their IP. Some internet providers sell a static IP, but a small cloud server with a fixed IP is simpler and keeps the bot running when your computer is off."
+            },
+            {
+              "q": "What does the setup include?",
+              "a": "A cloud server with a fixed IP, the bot installed and scheduled, the IP registered in your broker's developer console with you, and Telegram alerts if anything stops."
+            },
+            {
+              "q": "How much does it cost?",
+              "a": "The server is a small monthly fee to the hosting company. Our setup is quoted with your bot, or as a small fixed job if you already have one."
+            }
+          ]
+        },
+        {
+          "h2": "How we set it up",
+          "steps": [
+            {
+              "title": "Pick the location",
+              "text": "A server close to the exchange, in Mumbai, for low delay."
+            },
+            {
+              "title": "Create the server",
+              "text": "A cloud server with a fixed public IP, in your own account."
+            },
+            {
+              "title": "Register the IP",
+              "text": "You add the IP in your broker's API settings, with us on a call."
+            },
+            {
+              "title": "Move the bot",
+              "text": "We install your bot and schedule the daily broker login."
+            },
+            {
+              "title": "Test and go live",
+              "text": "We test an order in paper or small size and turn on Telegram alerts."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I use one static IP for two brokers?",
+          "a": "Yes. The same server IP can be registered with each broker you use."
+        },
+        {
+          "q": "What if my IP changes?",
+          "a": "A cloud server's fixed IP doesn't change. If you ever move servers, you update the IP with your broker."
+        },
+        {
+          "q": "Do you set it up for Zerodha, Dhan, Upstox and Angel One?",
+          "a": "Yes, and for other brokers with an official API."
+        }
+      ],
+      "related": [
+        "/algo-trading/vps-cloud-server-for-algo-trading",
+        "/algo-trading/make-trading-bot-sebi-compliant",
+        "/guides/is-algo-trading-legal-in-india",
+        "/algo-trading/zerodha-kite-api-developer"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/vps-cloud-server-for-algo-trading": {
+      "title": "VPS / Cloud Server for Algo Trading in India: Setup and Hosting | GrowWWW",
+      "description": "Run your trading bot on a cloud server (VPS) close to the exchange, with a static IP, automatic restarts, daily login and Telegram alerts. Set up by GrowWWW.",
+      "keywords": "VPS for algo trading India, cloud server for trading bot, algo trading VPS Mumbai, trading bot hosting, AWS for algo trading, VPS static IP trading",
+      "h1": "Cloud Server (VPS) for Algo Trading",
+      "intro": "Your bot should run on a server, not your laptop. We set up a cloud server close to the exchange, with a fixed IP, automatic restarts and alerts, so it trades every day without you watching.",
+      "service": "Cloud Server (VPS) for Algo Trading",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Why run an algo on a VPS instead of my computer?",
+              "a": "A server stays on, has a stable internet connection and a fixed IP that SEBI's rules require for API orders. Your laptop can sleep, update or lose Wi-Fi in the middle of a trade."
+            },
+            {
+              "q": "Which location is best?",
+              "a": "A data centre in Mumbai, close to NSE and BSE, keeps delay low for Indian markets."
+            },
+            {
+              "q": "What does a VPS cost?",
+              "a": "A small server for one or two bots costs a modest monthly fee to the hosting company; you pay them directly, so the server stays in your control."
+            }
+          ]
+        },
+        {
+          "h2": "What we set up",
+          "bullets": [
+            "A cloud server in Mumbai with a fixed public IP",
+            "Your bot installed, with the daily broker login scheduled before market open",
+            "Automatic restart if the bot or server stops",
+            "Daily logs and a Telegram alert if anything fails",
+            "Secure access: keys stored safely and only you and we can sign in"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can several bots run on one server?",
+          "a": "Yes, as long as the server is sized for them."
+        },
+        {
+          "q": "Who pays the hosting company?",
+          "a": "You do, directly, so the server and its data stay yours."
+        },
+        {
+          "q": "Can you manage the server for me?",
+          "a": "Yes, on an optional monthly support plan."
+        }
+      ],
+      "related": [
+        "/algo-trading/static-ip-for-algo-trading",
+        "/algo-trading/make-trading-bot-sebi-compliant",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/algo-id-exchange-registration-help": {
+      "title": "Algo ID and Exchange Registration for Algo Trading (SEBI 2026) | GrowWWW",
+      "description": "Does your trading bot need exchange registration or an Algo ID under SEBI's 2026 rules? What applies to your own strategy, and how we prepare your bot for your broker's process.",
+      "keywords": "algo ID SEBI, algo registration exchange, SEBI algo framework 2026, register algo with broker, white box black box algo, algo trading approval India",
+      "h1": "Algo ID and Exchange Registration Help",
+      "intro": "SEBI's retail algo framework tags algo orders and asks brokers to register certain strategies with the exchange. Here's what applies to your own bot, and how we prepare it for your broker's process.",
+      "service": "Algo ID and Exchange Registration Help",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Does my own trading bot need exchange registration?",
+              "a": "Under SEBI's framework, strategies that place fewer than 10 orders a second don't need separate exchange registration; they still go through your broker's API with a registered static IP. Faster strategies are registered with the exchange through your broker."
+            },
+            {
+              "q": "What is an Algo ID?",
+              "a": "Exchanges identify algo orders with a unique identifier so they can be traced. Your broker handles the tagging for orders placed through its API; we make sure your bot follows the broker's process."
+            },
+            {
+              "q": "What are white-box and black-box algos?",
+              "a": "A white-box algo's logic is disclosed; a black-box algo's logic is hidden. Providers who offer algos to other traders must be empanelled with the exchange, and black-box providers face extra SEBI requirements, including research analyst registration."
+            }
+          ]
+        },
+        {
+          "h2": "How we help",
+          "bullets": [
+            "Check whether your strategy's order rate needs registration",
+            "Build or adjust the bot to follow your broker's algo process",
+            "Set up the static IP and server the rules require",
+            "Prepare the documents your broker asks for, if registration is needed"
+          ]
+        },
+        {
+          "h2": "Please note",
+          "paras": [
+            "This page is general information, not legal advice. Rules and broker processes change; we confirm the current requirements with your broker for your case."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I sell my algo to other traders?",
+          "a": "Only with the right approvals: providers offering algos to other traders must be empanelled with the exchange, and black-box providers need further SEBI registration."
+        }
+      ],
+      "related": [
+        "/guides/is-algo-trading-legal-in-india",
+        "/algo-trading/make-trading-bot-sebi-compliant",
+        "/algo-trading/static-ip-for-algo-trading"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/make-trading-bot-sebi-compliant": {
+      "title": "Make Your Trading Bot SEBI-Compliant (2026 Rules) | GrowWWW",
+      "description": "Already running a trading bot? We move it onto your broker's official API with a registered static IP, add risk limits and logs, and follow your broker's algo process under SEBI's 2026 rules.",
+      "keywords": "SEBI compliant trading bot, make algo SEBI compliant, SEBI algo rules 2026, update trading bot static IP, algo trading compliance India",
+      "h1": "Make Your Trading Bot SEBI-Compliant",
+      "intro": "If your bot was built before the 2026 rules, it may stop working or break your broker's terms. We review it, move it onto the official API with a registered static IP and add the risk controls the rules expect.",
+      "service": "Make Your Trading Bot SEBI-Compliant",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "My bot worked last year. Why update it now?",
+              "a": "Since 1 April 2026, brokers accept API orders only from a static IP registered to your API key, and they follow SEBI's algo process. Bots running from home internet or unofficial connections can be blocked."
+            },
+            {
+              "q": "What do you change?",
+              "a": "We move the bot onto your broker's official API, host it on a server with a registered static IP, add order-rate limits, daily loss limits and logs, and follow your broker's algo process."
+            },
+            {
+              "q": "Do I need to rewrite the strategy?",
+              "a": "Usually not. The trading rules stay the same; we change how and where the bot connects and add safety checks."
+            },
+            {
+              "q": "How much does it cost?",
+              "a": "It depends on the current code and broker. A review is free in our strategy check; full rebuilds start from ₹60,000."
+            }
+          ]
+        },
+        {
+          "h2": "What we check",
+          "bullets": [
+            "Is the bot using the broker's official API?",
+            "Do orders come from a static IP registered with the broker?",
+            "Is the order rate within the limit for unregistered strategies?",
+            "Are there daily loss limits, maximum orders and a kill switch?",
+            "Is every order logged so you can review it later?"
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you update a bot someone else wrote?",
+          "a": "Yes, if you have the code. We review it first and tell you whether to update it or rebuild it."
+        },
+        {
+          "q": "Do you handle unofficial browser-automation bots?",
+          "a": "We move them onto the broker's official API instead, which is the supported route."
+        }
+      ],
+      "related": [
+        "/algo-trading/static-ip-for-algo-trading",
+        "/algo-trading/algo-id-exchange-registration-help",
+        "/guides/is-algo-trading-legal-in-india"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
     }
   },
   "faqs": [
