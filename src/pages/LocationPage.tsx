@@ -65,7 +65,7 @@ export default function LocationPage() {
   const faqs = isService ? [...(page.faqs || []), { q: "How soon will you respond?", a: "We reply to every enquiry within 24–48 hours. For anything urgent, call or WhatsApp us." }] : cityFaqs(page.city);
   const thisService = services.find((s) => s.href === page.serviceBase);
   // Other cities with a page for the same service (offices first, then metros served remotely)
-  const otherCities = [...seo.site.offices.map((o) => ({ city: o.city, slug: o.slug })), ...(seo.site.metros || []).map((m) => ({ city: m.city, slug: "" }))]
+  const otherCities = [...seo.site.offices.map((o) => ({ city: o.city, slug: o.slug })), ...(seo.site.metros || []).map((m) => ({ city: m.city, slug: "" })), ...((seo.site as { algoCities?: { city: string }[] }).algoCities || []).map((m) => ({ city: m.city, slug: "" }))]
     .filter((o) => o.city !== page.city);
   const title = page.h1.charAt(0).toUpperCase() + page.h1.slice(1);
   const platformLinks = baseCfg?.sections?.find((s) => s.links && s.h2.includes("platform"));

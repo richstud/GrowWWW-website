@@ -206,10 +206,10 @@ export const Footer = () => {
           ] as const).map(([label, prefix]) => (
             <p key={prefix}>
               <span className="font-medium text-foreground">{label} </span>
-              {seo.site.metros.map((m, i) => (
+              {(prefix === "algo-trading-software-developer" ? [...seo.site.metros, ...((seo.site as { algoCities?: { city: string; slug: string }[] }).algoCities || [])] : seo.site.metros).map((m, i, all) => (
                 <span key={m.slug}>
                   <Link to={`/${prefix}-${m.slug}`} className="hover:text-primary">{m.city}</Link>
-                  {i < seo.site.metros.length - 1 ? ", " : ""}
+                  {i < all.length - 1 ? ", " : ""}
                 </span>
               ))}
             </p>

@@ -460,7 +460,49 @@
       "name": "Anshu Srivastava",
       "role": "Founder",
       "linkedin": "https://www.linkedin.com/in/anshu-s-172124286/"
-    }
+    },
+    "algoCities": [
+      {
+        "city": "Jaipur",
+        "slug": "jaipur"
+      },
+      {
+        "city": "Indore",
+        "slug": "indore"
+      },
+      {
+        "city": "Surat",
+        "slug": "surat"
+      },
+      {
+        "city": "Kochi",
+        "slug": "kochi"
+      },
+      {
+        "city": "Chandigarh",
+        "slug": "chandigarh"
+      },
+      {
+        "city": "Nagpur",
+        "slug": "nagpur"
+      },
+      {
+        "city": "Vadodara",
+        "slug": "vadodara"
+      },
+      {
+        "city": "Coimbatore",
+        "slug": "coimbatore"
+      },
+      {
+        "city": "Bhopal",
+        "slug": "bhopal"
+      },
+      {
+        "city": "Kanpur",
+        "slug": "kanpur"
+      }
+    ]
   },
   "pages": {
     "/": {
@@ -908,7 +950,10 @@
         "/algo-trading/upstox-api-developer",
         "/algo-trading/angel-one-smartapi-developer",
         "/algo-trading/static-ip-for-algo-trading",
-        "/algo-trading/make-trading-bot-sebi-compliant"
+        "/algo-trading/make-trading-bot-sebi-compliant",
+        "/algo-trading/nifty-banknifty-options-algo-bot",
+        "/algo-trading/option-selling-algo-bot",
+        "/algo-trading/copy-trading-multi-account-software"
       ]
     },
     "/web-design-company-mumbai": {
@@ -2993,7 +3038,9 @@
         "/algo-trading/tradingview-to-zerodha-dhan-automation",
         "/algo-trading/backtesting-software-development",
         "/algo-trading/amibroker-afl-developer",
-        "/guides/connect-tradingview-alerts-to-zerodha"
+        "/guides/connect-tradingview-alerts-to-zerodha",
+        "/algo-trading/pine-script-to-python-mt5-conversion",
+        "/algo-trading/supertrend-ema-strategy-bot"
       ],
       "priority": 0.7,
       "topic": "platform",
@@ -3044,7 +3091,8 @@
         "/algo-trading/backtesting-software-development",
         "/algo-trading/zerodha-kite-api-developer",
         "/algo-trading/pine-script-developer",
-        "/guides/how-to-choose-algo-developer-india"
+        "/guides/how-to-choose-algo-developer-india",
+        "/algo-trading/amibroker-afl-to-python-conversion"
       ],
       "priority": 0.7,
       "topic": "platform",
@@ -3113,7 +3161,8 @@
         "/algo-trading/interactive-brokers-api-developer",
         "/algo-trading/backtesting-software-development",
         "/algo-trading/pine-script-developer",
-        "/guides/how-to-choose-algo-developer-india"
+        "/guides/how-to-choose-algo-developer-india",
+        "/algo-trading/pine-script-to-python-mt5-conversion"
       ],
       "priority": 0.7,
       "topic": "platform",
@@ -3218,7 +3267,9 @@
         "/algo-trading/zerodha-kite-api-developer",
         "/algo-trading/backtesting-software-development",
         "/guides/is-algo-trading-legal-in-india",
-        "/guides/algo-trading-software-cost-india"
+        "/guides/algo-trading-software-cost-india",
+        "/algo-trading/nifty-banknifty-options-algo-bot",
+        "/algo-trading/option-selling-algo-bot"
       ],
       "priority": 0.7,
       "topic": "platform",
@@ -3275,7 +3326,8 @@
         "/algo-trading/options-trading-bot-developer",
         "/algo-trading/zerodha-kite-api-developer",
         "/algo-trading/pine-script-developer",
-        "/algo-trading/amibroker-afl-developer"
+        "/algo-trading/amibroker-afl-developer",
+        "/algo-trading/excel-to-algo-trading-automation"
       ],
       "priority": 0.7,
       "topic": "platform",
@@ -10059,6 +10111,1023 @@
       ],
       "published": "2026-12-26",
       "updated": "2026-12-26"
+    },
+    "/algo-trading/nifty-banknifty-options-algo-bot": {
+      "title": "Nifty & Bank Nifty Options Algo Bot Developer | Custom F&O Bots | GrowWWW",
+      "description": "Custom Nifty and Bank Nifty options algo bots: time-based entries, strike selection by premium or delta, per-leg stop-loss, re-entry and Telegram alerts, on your own broker account. Bots from ₹60,000.",
+      "keywords": "Nifty options algo, Bank Nifty algo bot, Nifty options trading bot, BankNifty algo trading, Nifty 9:20 straddle algo, Sensex options algo, F&O algo bot India, index options automation",
+      "h1": "Nifty & Bank Nifty Options Algo Bot",
+      "intro": "We turn your Nifty, Bank Nifty and Sensex options strategy into a bot that enters, manages and exits trades on your own broker account, with hard risk limits and a Telegram message for every order.",
+      "service": "Index Options Algo Bot Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.8,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you automate my Nifty or Bank Nifty options strategy?",
+              "a": "Yes. Share your rules: entry time or signal, strike selection, stop-loss, target and exit time. We code, backtest and paper trade it, then run it on your broker's API. Custom bots start from ₹60,000."
+            },
+            {
+              "q": "Which expiries does the bot trade?",
+              "a": "Whatever your strategy needs. Expiry days and lot sizes change from time to time, so the bot reads them from the exchange's instrument list each day instead of hard-coding them."
+            },
+            {
+              "q": "Which brokers work?",
+              "a": "Zerodha, Dhan, Upstox, Angel One, Fyers, Shoonya, ICICI Breeze, Kotak Neo and other brokers with an official API."
+            }
+          ]
+        },
+        {
+          "h2": "Index options strategies we automate",
+          "bullets": [
+            "Time-based straddles and strangles (for example a 9:20 entry)",
+            "Signal-based option buying from Supertrend, EMA or VWAP",
+            "Strike selection by premium, delta or distance from spot (ATM, OTM, ITM)",
+            "Per-leg and combined stop-loss, trailing stop and re-entry rules",
+            "Hedge-first order placement to keep margin lower",
+            "Exit at a fixed time, at a target, or at a daily loss limit"
+          ]
+        },
+        {
+          "h2": "Built for how index options really trade",
+          "paras": [
+            "Large orders are split into slices within the exchange's freeze quantity, and multi-leg orders are checked for partial fills so the bot never leaves you with a naked leg by mistake.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I run the same strategy on Nifty and Sensex?",
+          "a": "Yes. The bot can trade NSE and BSE index options from one setup, with separate limits for each."
+        },
+        {
+          "q": "Can I test it before using real money?",
+          "a": "Yes. We backtest on past data, then paper trade live for a few weeks before going live."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "related": [
+        "/algo-trading/option-selling-algo-bot",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/backtesting-software-development",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/option-selling-algo-bot": {
+      "title": "Option Selling Algo Bot | Straddle, Strangle & Iron Condor Automation | GrowWWW",
+      "description": "Option selling algo bots for Nifty, Bank Nifty and Sensex: short straddles, strangles, iron condors and credit spreads with hedges, adjustments and daily loss limits. Bots from ₹60,000.",
+      "keywords": "option selling algo, option selling bot, short straddle algo, short strangle bot, iron condor algo India, credit spread bot, theta decay strategy automation, option writing algo",
+      "h1": "Option Selling Algo Bot",
+      "intro": "Option selling needs discipline more than speed. We build bots that sell premium by your rules, buy the hedge first, adjust when the market moves and stop for the day when your loss limit is hit.",
+      "service": "Option Selling Bot Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build an option selling bot?",
+              "a": "Yes: short straddles, strangles, iron condors, iron flies and credit spreads on index or stock options, with your entry, adjustment and exit rules. Custom bots start from ₹60,000."
+            },
+            {
+              "q": "How does the bot control risk?",
+              "a": "Hedges are bought before the short legs, every leg has a stop-loss, and the whole strategy has a daily loss limit and a kill switch you can trigger from Telegram."
+            },
+            {
+              "q": "Does it handle adjustments?",
+              "a": "Yes. Rolling a leg, shifting strikes, adding a hedge or closing one side are coded exactly as you define them, and every adjustment is backtested."
+            }
+          ]
+        },
+        {
+          "h2": "What we automate",
+          "bullets": [
+            "Short straddle and strangle with fixed-time or signal entries",
+            "Iron condor and iron fly with defined risk",
+            "Bull put and bear call credit spreads",
+            "Adjustments by premium ratio, spot move or delta",
+            "Move stop-loss to cost after one leg exits",
+            "Margin check before every entry"
+          ]
+        },
+        {
+          "h2": "Why plain rules matter here",
+          "paras": [
+            "Option selling looks steady until a big move. We backtest your rules on past expiries, including fast-moving days, so you can see the worst drawdown before any real money goes in.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can the bot run on more than one account?",
+          "a": "Yes, on accounts you own or are authorised to trade, each with its own API and limits. Our multi-account trading software handles this."
+        },
+        {
+          "q": "Do I get the code?",
+          "a": "Yes. You pay for a custom build, so the code is yours."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "related": [
+        "/algo-trading/nifty-banknifty-options-algo-bot",
+        "/algo-trading/options-trading-bot-developer",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/guides/algo-trading-software-cost-india"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/supertrend-ema-strategy-bot": {
+      "title": "Supertrend & EMA Crossover Trading Bot | Indicator Strategy Automation | GrowWWW",
+      "description": "Automate your Supertrend, EMA crossover, RSI or VWAP strategy: a bot that calculates the indicator on live data and places orders on Zerodha, Dhan, Upstox or Angel One. Bots from ₹60,000.",
+      "keywords": "Supertrend algo, Supertrend trading bot, EMA crossover bot, EMA crossover algo trading, RSI trading bot, VWAP strategy algo, indicator based trading bot, automate indicator strategy India",
+      "h1": "Supertrend & EMA Strategy Trading Bot",
+      "intro": "If your strategy is built on indicators such as Supertrend, EMA crossovers, RSI or VWAP, we can turn it into a bot that calculates them on live data and trades on your own broker account.",
+      "service": "Indicator Strategy Bot Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you automate my Supertrend or EMA crossover strategy?",
+              "a": "Yes. The bot calculates the indicator on live candles, places the order when your condition is met, and manages the stop-loss and exit. Custom bots start from ₹60,000."
+            },
+            {
+              "q": "Will the bot's signals match my TradingView chart?",
+              "a": "We match the indicator settings, candle timeframe and data source, then compare the bot's signals with your chart side by side before going live."
+            },
+            {
+              "q": "Can it trade stocks, futures and options?",
+              "a": "Yes. The same signal can trade the stock, the future, or an ATM or OTM option, depending on your rules."
+            }
+          ]
+        },
+        {
+          "h2": "Indicator strategies we automate",
+          "bullets": [
+            "Supertrend flips with ATR-based stop-loss",
+            "EMA or SMA crossovers with a trend filter",
+            "RSI, MACD and Bollinger Band rules",
+            "VWAP and opening range breakouts",
+            "Multi-timeframe confirmation (for example 15-minute trend, 5-minute entry)",
+            "Signal on the index, trade in its options"
+          ]
+        },
+        {
+          "h2": "Two ways to run it",
+          "paras": [
+            "Keep the signal in TradingView and send alerts to your own server, or let a Python bot calculate the indicator itself. The second needs no TradingView subscription and keeps everything in one place. See [TradingView automation](/algo-trading/tradingview-to-zerodha-dhan-automation).",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you backtest my indicator strategy first?",
+          "a": "Yes. You see the trades, win rate and drawdown on past data before deciding to go live."
+        },
+        {
+          "q": "Can I change the settings later?",
+          "a": "Yes. Indicator periods, multipliers and risk limits are kept in a settings file you can edit."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "related": [
+        "/algo-trading/pine-script-developer",
+        "/algo-trading/tradingview-to-zerodha-dhan-automation",
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/nifty-banknifty-options-algo-bot"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/copy-trading-multi-account-software": {
+      "title": "Copy Trading & Multi-Account Order Software for Indian Brokers | GrowWWW",
+      "description": "Place one trade and copy it to several of your own or family accounts across Zerodha, Dhan, Upstox and Angel One, with per-account quantity and limits. Custom software from ₹60,000.",
+      "keywords": "copy trading software India, multi account trading software, trade copier Zerodha, multi broker order placement, family account trading automation, copy trade Dhan Upstox, basket order multiple accounts",
+      "h1": "Copy Trading & Multi-Account Order Software",
+      "intro": "Trade once and place the same order in several accounts at the same moment, across brokers, with a quantity and risk limit set for each account.",
+      "service": "Multi-Account Trading Software Development",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you build software to copy my trades to other accounts?",
+              "a": "Yes. When you place a trade in the main account, or the bot generates a signal, the software sends matching orders to each linked account through that broker's official API. Custom builds start from ₹60,000."
+            },
+            {
+              "q": "Can it work across different brokers?",
+              "a": "Yes. One account can be on Zerodha and another on Dhan or Upstox; each connects through its own API and static IP setup."
+            },
+            {
+              "q": "Can I trade for clients with it?",
+              "a": "Only if you hold the SEBI registration that allows it. Trading in other people's accounts is regulated; we build the software, and you make sure your use of it is permitted."
+            }
+          ]
+        },
+        {
+          "h2": "What it does",
+          "bullets": [
+            "Mirror orders from a master account or from a strategy signal",
+            "Quantity per account: fixed lots, a multiplier or a share of capital",
+            "Separate stop-loss and daily loss limit for each account",
+            "One-click square-off across all accounts",
+            "Daily login for every account before the market opens",
+            "Telegram report showing fills and P&L per account"
+          ]
+        },
+        {
+          "h2": "Who it suits",
+          "paras": [
+            "Traders running the same strategy in their own and family accounts, and SEBI-registered professionals who need reliable order placement across accounts they are authorised to manage.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How fast are the copied orders?",
+          "a": "Orders go out in parallel from a server in Mumbai, so the accounts are filled within moments of each other; exact fills depend on the market."
+        },
+        {
+          "q": "What happens if one account's order fails?",
+          "a": "You get a Telegram alert straight away, with the reason the broker gave, so you can act."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "related": [
+        "/algo-trading/option-selling-algo-bot",
+        "/algo-trading/static-ip-for-algo-trading",
+        "/algo-trading/make-trading-bot-sebi-compliant",
+        "/algo-trading/zerodha-kite-api-developer"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/amibroker-afl-to-python-conversion": {
+      "title": "Amibroker AFL to Python Conversion | Move Your Strategy to a Python Bot | GrowWWW",
+      "description": "Convert your Amibroker AFL strategy to a Python trading bot that runs on a cloud server and trades through your broker's API, with signals matched to your AFL. Custom bots from ₹60,000.",
+      "keywords": "AFL to Python, Amibroker to Python conversion, convert AFL to Python, Amibroker strategy Python bot, AFL code conversion, Amibroker auto trading alternative",
+      "h1": "Amibroker AFL to Python Conversion",
+      "intro": "Your AFL strategy works, but it ties you to a Windows PC and a bridge. We convert it to a Python bot that runs on a cloud server and trades directly through your broker's API.",
+      "service": "AFL to Python Conversion",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you convert my Amibroker AFL to Python?",
+              "a": "Yes. We rewrite the AFL logic in Python, check that the Python signals match your Amibroker signals on the same data, then connect it to your broker. Custom bots start from ₹60,000."
+            },
+            {
+              "q": "Why move from AFL to Python?",
+              "a": "A Python bot runs on a cloud server with a static IP, as SEBI's 2026 rules require for API orders, and doesn't need your PC or a third-party bridge to stay on."
+            },
+            {
+              "q": "Will the results be the same?",
+              "a": "We compare signals bar by bar on the same history and explain any difference, such as how Amibroker handles the last candle, before going live."
+            }
+          ]
+        },
+        {
+          "h2": "What the conversion includes",
+          "steps": [
+            {
+              "title": "Read your AFL",
+              "text": "We go through the logic with you and list every rule, filter and setting."
+            },
+            {
+              "title": "Rewrite in Python",
+              "text": "Indicators and conditions coded in Python on the same timeframe."
+            },
+            {
+              "title": "Match the signals",
+              "text": "Python and Amibroker signals compared on the same data."
+            },
+            {
+              "title": "Connect the broker",
+              "text": "Orders through your broker's official API, with risk limits."
+            },
+            {
+              "title": "Paper trade, then go live",
+              "text": "A few weeks of paper trading before real money."
+            }
+          ]
+        },
+        {
+          "h2": "Prefer to stay on Amibroker?",
+          "paras": [
+            "That's fine too. We also write and fix AFL code and connect Amibroker signals to brokers. See [Amibroker AFL developer](/algo-trading/amibroker-afl-developer).",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I need to share my AFL code?",
+          "a": "Yes, to convert it. We use it only to build your software and don't share it."
+        },
+        {
+          "q": "Can you convert AFL to Pine Script as well?",
+          "a": "Yes, if you want the strategy on TradingView charts too."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "related": [
+        "/algo-trading/amibroker-afl-developer",
+        "/algo-trading/pine-script-to-python-mt5-conversion",
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/vps-cloud-server-for-algo-trading"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/pine-script-to-python-mt5-conversion": {
+      "title": "Pine Script to Python or MT5 Conversion | TradingView Strategy to Bot | GrowWWW",
+      "description": "Convert your TradingView Pine Script strategy to a Python trading bot for Indian brokers, or to an MT5 Expert Advisor (MQL5), with signals matched to your chart. Custom bots from ₹60,000.",
+      "keywords": "Pine Script to Python, convert Pine Script to Python, Pine Script to MT5, Pine Script to MQL5, TradingView strategy to Python bot, Pine Script conversion service, Pine to MT4 EA",
+      "h1": "Pine Script to Python or MT5 Conversion",
+      "intro": "Move your TradingView strategy off alerts and into a bot of its own: Python for Indian brokers, or an MT5 Expert Advisor for forex and CFD brokers, with the signals checked against your chart.",
+      "service": "Pine Script Conversion",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you convert my Pine Script strategy to Python?",
+              "a": "Yes. We rewrite the logic in Python, compare its signals with your TradingView chart on the same data, and connect it to your broker's API. Custom bots start from ₹60,000."
+            },
+            {
+              "q": "Can you convert Pine Script to MT5 or MT4?",
+              "a": "Yes. We write it as an MQL5 Expert Advisor (or MQL4 for MT4) and test it in the MetaTrader Strategy Tester."
+            },
+            {
+              "q": "Why not keep using TradingView alerts?",
+              "a": "Alerts work well for many traders. A standalone bot removes the dependency on alerts and webhooks, and can use data and position checks TradingView alerts can't see."
+            }
+          ]
+        },
+        {
+          "h2": "What we convert",
+          "bullets": [
+            "Pine Script v4, v5 and v6 strategies and indicators",
+            "Entries, exits, stop-loss and take-profit logic",
+            "request.security multi-timeframe calls",
+            "Custom indicators written in Pine",
+            "Position sizing and pyramiding rules",
+            "Session and time filters"
+          ]
+        },
+        {
+          "h2": "Matching the chart",
+          "paras": [
+            "Pine Script runs on closed bars, intrabar or on every tick, depending on settings. We confirm how your strategy fires and match it, then show you both sets of signals side by side.",
+            "Under SEBI's retail algo framework, in force for all brokers since 1 April 2026, orders through a broker API must come from a static IP registered with your broker. We host your bot on a cloud server with a fixed IP and help you register it. Read [static IP for algo trading](/algo-trading/static-ip-for-algo-trading)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I keep my Pine Script?",
+          "a": "Yes. You can keep using it on TradingView alongside the new bot."
+        },
+        {
+          "q": "Can you add features during conversion?",
+          "a": "Yes, such as a daily loss limit, re-entry rules or Telegram alerts."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "related": [
+        "/algo-trading/pine-script-developer",
+        "/algo-trading/mt5-expert-advisor-developer",
+        "/algo-trading/amibroker-afl-to-python-conversion",
+        "/algo-trading/tradingview-to-zerodha-dhan-automation"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading/excel-to-algo-trading-automation": {
+      "title": "Excel to Algo Trading: Automate Your Excel Trading Strategy | GrowWWW",
+      "description": "Trading from an Excel sheet? We turn your formulas and rules into a Python bot that reads live prices and trades on your broker's API, or connect your sheet to live orders. Custom bots from ₹60,000.",
+      "keywords": "Excel algo trading, Excel to algo trading, automate Excel trading strategy, Excel trading bot India, Excel to Python trading, live market data in Excel, Zerodha Excel automation",
+      "h1": "Excel to Algo Trading Automation",
+      "intro": "Many good strategies live in an Excel sheet. We take your formulas and rules and turn them into a bot that reads live prices, decides like your sheet does and places the orders for you.",
+      "service": "Excel Strategy Automation",
+      "topic": "platform",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "priority": 0.7,
+      "sections": [
+        {
+          "h2": "Quick answers",
+          "qa": [
+            {
+              "q": "Can you automate my Excel trading strategy?",
+              "a": "Yes. Send the sheet and tell us how you use it. We turn the formulas into code, check the results match your sheet, and connect it to your broker's API. Custom bots start from ₹60,000."
+            },
+            {
+              "q": "Do I have to stop using Excel?",
+              "a": "No. The bot can write its trades and P&L back to a Google Sheet or Excel file, so you keep the view you're used to."
+            },
+            {
+              "q": "Why not just run Excel with a broker plug-in?",
+              "a": "Excel on a home PC can freeze, update or lose its connection mid-trade. A bot on a cloud server with a static IP is steadier and meets SEBI's 2026 rules for API orders."
+            }
+          ]
+        },
+        {
+          "h2": "What we can take from your sheet",
+          "bullets": [
+            "Entry and exit conditions written as formulas",
+            "Position sizing and capital rules",
+            "Watchlists and scanners",
+            "Option chain calculations and strike selection",
+            "Daily P&L and trade journal",
+            "Lookup tables and manual overrides"
+          ]
+        },
+        {
+          "h2": "How it works",
+          "steps": [
+            {
+              "title": "Walk us through the sheet",
+              "text": "We note every formula and the order you use them in."
+            },
+            {
+              "title": "Code the rules",
+              "text": "The logic is rewritten in Python and checked against your sheet."
+            },
+            {
+              "title": "Connect the broker",
+              "text": "Live data and orders through your broker's official API."
+            },
+            {
+              "title": "Paper trade",
+              "text": "The bot runs without real orders while you compare it to your sheet."
+            },
+            {
+              "title": "Go live",
+              "text": "Real orders, with a trade log written back to your sheet."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is my sheet kept private?",
+          "a": "Yes. We use it only to build your software and don't share it."
+        },
+        {
+          "q": "Can you also build a dashboard?",
+          "a": "Yes, a simple web dashboard for positions, P&L and on/off controls."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "related": [
+        "/algo-trading/backtesting-software-development",
+        "/algo-trading/zerodha-kite-api-developer",
+        "/algo-trading/vps-cloud-server-for-algo-trading",
+        "/answers/algo-trading-software-price"
+      ],
+      "published": "2026-12-26",
+      "updated": "2026-12-26"
+    },
+    "/algo-trading-software-developer-jaipur": {
+      "title": "Algo Trading Software Developer in Jaipur | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Jaipur traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Jaipur, algo trading developer in Jaipur, algorithmic trading software Jaipur, trading bot developer Jaipur, Zerodha API developer Jaipur, TradingView automation Jaipur, options trading bot Jaipur, Python trading bot Jaipur, algo trading Jaipur",
+      "h1": "Algo trading software developer for Jaipur traders",
+      "intro": "For Jaipur traders we turn trading rules into bots on official broker APIs: strategy coded and backtested, TradingView alerts automated, and every order reported on Telegram.",
+      "city": "Jaipur",
+      "remote": true,
+      "areas": [
+        "Malviya Nagar",
+        "Vaishali Nagar",
+        "C-Scheme",
+        "Mansarovar",
+        "Raja Park",
+        "Tonk Road",
+        "Jagatpura",
+        "Sitapura"
+      ],
+      "industries": [
+        "Full-time F&O traders",
+        "Business owners who trade alongside their business",
+        "Sub-brokers and authorised persons",
+        "Analysts who want their calls automated",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Jaipur?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Jaipur. How do we work together?",
+          "a": "We work with Jaipur clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-indore": {
+      "title": "Algo Trading Software Developer in Indore | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Indore traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Indore, algo trading developer in Indore, algorithmic trading software Indore, trading bot developer Indore, Zerodha API developer Indore, TradingView automation Indore, options trading bot Indore, Python trading bot Indore, algo trading Indore",
+      "h1": "Algo trading software developer for Indore traders",
+      "intro": "Indore has one of India's busiest trading communities. We build bots for Indore traders on official broker APIs, with backtesting, risk limits and a Telegram message for every order.",
+      "city": "Indore",
+      "remote": true,
+      "areas": [
+        "Vijay Nagar",
+        "Palasia",
+        "AB Road",
+        "Bhawarkua",
+        "Scheme 54",
+        "Sapna Sangeeta",
+        "Rau",
+        "Super Corridor"
+      ],
+      "industries": [
+        "Active intraday and options traders",
+        "Trading teams and small prop desks",
+        "Traders moving from Excel to code",
+        "Educators who want to automate their strategies",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Indore?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Indore. How do we work together?",
+          "a": "We work with Indore clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-surat": {
+      "title": "Algo Trading Software Developer in Surat | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Surat traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Surat, algo trading developer in Surat, algorithmic trading software Surat, trading bot developer Surat, Zerodha API developer Surat, TradingView automation Surat, options trading bot Surat, Python trading bot Surat, algo trading Surat",
+      "h1": "Algo trading software developer for Surat traders",
+      "intro": "For Surat traders and business families we build trading bots on official broker APIs, including software that places one trade across several family accounts, with risk limits and Telegram alerts.",
+      "city": "Surat",
+      "remote": true,
+      "areas": [
+        "Adajan",
+        "Vesu",
+        "Athwa",
+        "Piplod",
+        "Citylight",
+        "Ring Road",
+        "Varachha",
+        "Katargam"
+      ],
+      "industries": [
+        "Diamond and textile business owners who trade",
+        "Full-time F&O traders",
+        "Family offices trading several accounts",
+        "Traders automating chart indicators",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Surat?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Surat. How do we work together?",
+          "a": "We work with Surat clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Can the bot trade in several family accounts?",
+          "a": "Yes, in accounts you own or are authorised to trade, each through its own broker API with its own limits."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-kochi": {
+      "title": "Algo Trading Software Developer in Kochi | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Kochi traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Kochi, algo trading developer in Kochi, algorithmic trading software Kochi, trading bot developer Kochi, Zerodha API developer Kochi, TradingView automation Kochi, options trading bot Kochi, Python trading bot Kochi, algo trading Kochi",
+      "h1": "Algo trading software developer for Kochi traders",
+      "intro": "For Kochi traders we build bots that run on a cloud server and trade through your broker's API while you're at work, with backtesting first and a Telegram alert for every order.",
+      "city": "Kochi",
+      "remote": true,
+      "areas": [
+        "Kakkanad",
+        "Infopark",
+        "Edappally",
+        "Kaloor",
+        "Vyttila",
+        "Panampilly Nagar",
+        "Marine Drive",
+        "Aluva"
+      ],
+      "industries": [
+        "IT professionals who trade on the side",
+        "Full-time options traders",
+        "Small trading teams",
+        "Traders automating TradingView strategies",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Kochi?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Kochi. How do we work together?",
+          "a": "We work with Kochi clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-chandigarh": {
+      "title": "Algo Trading Software Developer in Chandigarh | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Chandigarh traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Chandigarh, algo trading developer in Chandigarh, algorithmic trading software Chandigarh, trading bot developer Chandigarh, Zerodha API developer Chandigarh, TradingView automation Chandigarh, options trading bot Chandigarh, Python trading bot Chandigarh, algo trading Chandigarh",
+      "h1": "Algo trading software developer for Chandigarh and Tricity traders",
+      "intro": "For traders across Chandigarh, Mohali and Panchkula we build bots on official broker APIs: strategy coded and backtested, TradingView alerts automated, and every order on Telegram.",
+      "city": "Chandigarh",
+      "remote": true,
+      "areas": [
+        "Sector 17",
+        "Sector 35",
+        "IT Park",
+        "Industrial Area",
+        "Mohali",
+        "Panchkula",
+        "Zirakpur",
+        "Manimajra"
+      ],
+      "industries": [
+        "Full-time and part-time F&O traders",
+        "Business owners who trade",
+        "Small trading teams in the Tricity",
+        "Traders moving from Amibroker or Excel to Python",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Chandigarh?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Chandigarh. How do we work together?",
+          "a": "We work with Chandigarh clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-nagpur": {
+      "title": "Algo Trading Software Developer in Nagpur | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Nagpur traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Nagpur, algo trading developer in Nagpur, algorithmic trading software Nagpur, trading bot developer Nagpur, Zerodha API developer Nagpur, TradingView automation Nagpur, options trading bot Nagpur, Python trading bot Nagpur, algo trading Nagpur",
+      "h1": "Algo trading software developer for Nagpur traders",
+      "intro": "For Nagpur traders we turn rules into trading bots on official broker APIs, with backtesting before real money, strict risk limits and Telegram alerts. We work in English, Hindi and Marathi.",
+      "city": "Nagpur",
+      "remote": true,
+      "areas": [
+        "Dharampeth",
+        "Sitabuldi",
+        "Civil Lines",
+        "Ramdaspeth",
+        "Sadar",
+        "Manish Nagar",
+        "Wardha Road",
+        "MIHAN"
+      ],
+      "industries": [
+        "Full-time F&O traders",
+        "Professionals who trade on the side",
+        "Analysts and educators",
+        "Traders automating chart indicators",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Nagpur?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Nagpur. How do we work together?",
+          "a": "We work with Nagpur clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-vadodara": {
+      "title": "Algo Trading Software Developer in Vadodara | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Vadodara traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Vadodara, algo trading developer in Vadodara, algorithmic trading software Vadodara, trading bot developer Vadodara, Zerodha API developer Vadodara, TradingView automation Vadodara, options trading bot Vadodara, Python trading bot Vadodara, algo trading Vadodara",
+      "h1": "Algo trading software developer for Vadodara traders",
+      "intro": "For Vadodara traders we build bots on official broker APIs: your strategy coded and backtested, TradingView alerts turned into orders, and every trade reported on Telegram.",
+      "city": "Vadodara",
+      "remote": true,
+      "areas": [
+        "Alkapuri",
+        "Akota",
+        "Gotri",
+        "Sayajigunj",
+        "Manjalpur",
+        "Vasna Road",
+        "Fatehgunj",
+        "Karelibaug"
+      ],
+      "industries": [
+        "Full-time F&O traders",
+        "Business owners who trade",
+        "Family accounts traded together",
+        "Traders automating TradingView strategies",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Vadodara?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Vadodara. How do we work together?",
+          "a": "We work with Vadodara clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-coimbatore": {
+      "title": "Algo Trading Software Developer in Coimbatore | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Coimbatore traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Coimbatore, algo trading developer in Coimbatore, algorithmic trading software Coimbatore, trading bot developer Coimbatore, Zerodha API developer Coimbatore, TradingView automation Coimbatore, options trading bot Coimbatore, Python trading bot Coimbatore, algo trading Coimbatore",
+      "h1": "Algo trading software developer for Coimbatore traders",
+      "intro": "For Coimbatore traders we build bots that run on a cloud server and trade through your broker's API, with backtesting, daily loss limits and a Telegram message for every order.",
+      "city": "Coimbatore",
+      "remote": true,
+      "areas": [
+        "RS Puram",
+        "Gandhipuram",
+        "Peelamedu",
+        "Saibaba Colony",
+        "Race Course",
+        "Saravanampatti",
+        "Singanallur",
+        "Avinashi Road"
+      ],
+      "industries": [
+        "Business owners who trade alongside their business",
+        "Full-time options traders",
+        "IT professionals who trade on the side",
+        "Traders moving from Excel to code",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Coimbatore?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Coimbatore. How do we work together?",
+          "a": "We work with Coimbatore clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-bhopal": {
+      "title": "Algo Trading Software Developer in Bhopal | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Bhopal traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Bhopal, algo trading developer in Bhopal, algorithmic trading software Bhopal, trading bot developer Bhopal, Zerodha API developer Bhopal, TradingView automation Bhopal, options trading bot Bhopal, Python trading bot Bhopal, algo trading Bhopal",
+      "h1": "Algo trading software developer for Bhopal traders",
+      "intro": "For Bhopal traders we turn trading rules into bots on official broker APIs: coded, backtested and paper traded first, then live with risk limits and Telegram alerts.",
+      "city": "Bhopal",
+      "remote": true,
+      "areas": [
+        "MP Nagar",
+        "Arera Colony",
+        "New Market",
+        "Kolar Road",
+        "Hoshangabad Road",
+        "Shahpura",
+        "Bairagarh",
+        "Ayodhya Bypass"
+      ],
+      "industries": [
+        "Full-time and part-time F&O traders",
+        "Professionals who trade on the side",
+        "Analysts who want their calls automated",
+        "Traders automating chart indicators",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Bhopal?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Bhopal. How do we work together?",
+          "a": "We work with Bhopal clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
+    },
+    "/algo-trading-software-developer-kanpur": {
+      "title": "Algo Trading Software Developer in Kanpur | Trading Bots from ₹60K | GrowWWW",
+      "description": "Algo trading software developer for Kanpur traders: custom bots on Zerodha, Dhan, Upstox and Angel One APIs, TradingView automation, backtesting and SEBI-ready static IP setup. Bots from ₹60,000.",
+      "keywords": "algo trading software developer Kanpur, algo trading developer in Kanpur, algorithmic trading software Kanpur, trading bot developer Kanpur, Zerodha API developer Kanpur, TradingView automation Kanpur, options trading bot Kanpur, Python trading bot Kanpur, algo trading Kanpur",
+      "h1": "Algo trading software developer for Kanpur traders",
+      "intro": "For Kanpur traders we build bots on official broker APIs, with backtesting, risk limits and Telegram alerts, supported by our Lucknow team nearby.",
+      "city": "Kanpur",
+      "remote": true,
+      "areas": [
+        "Swaroop Nagar",
+        "Civil Lines",
+        "Kakadeo",
+        "Kidwai Nagar",
+        "Govind Nagar",
+        "Arya Nagar",
+        "Mall Road",
+        "Kalyanpur"
+      ],
+      "industries": [
+        "Business owners who trade",
+        "Full-time F&O traders",
+        "Traders moving from Excel or Amibroker to Python",
+        "Analysts and educators",
+        "Crypto traders"
+      ],
+      "service": "Algo Trading Software Development",
+      "serviceBase": "/services/algo-trading",
+      "formService": "Algo trading software",
+      "faqs": [
+        {
+          "q": "Can you build a trading bot for my strategy in Kanpur?",
+          "a": "Yes. Share your entry, exit and risk rules, in plain words, Excel or as a TradingView indicator, and we write, backtest and deploy them on your broker's API. Custom bots start from ₹60,000."
+        },
+        {
+          "q": "You don't have an office in Kanpur. How do we work together?",
+          "a": "We work with Kanpur clients over video calls, WhatsApp and screen-sharing, from our teams in Mumbai, Navi Mumbai and Lucknow. You get the same fixed quote, weekly progress updates and support as local clients."
+        },
+        {
+          "q": "Which brokers do you work with?",
+          "a": "Zerodha Kite Connect, Upstox, Angel One SmartAPI, Dhan, Fyers and other brokers with an official API, plus Interactive Brokers and crypto exchanges."
+        },
+        {
+          "q": "Can we meet in person?",
+          "a": "Our Lucknow team is close by, so an in-person meeting can be arranged when needed. Most of the work happens over video calls and WhatsApp."
+        },
+        {
+          "q": "Do you give trading tips or guarantee returns?",
+          "a": "No. We build and maintain the software; the strategy and decisions are yours, and trading always carries risk."
+        }
+      ],
+      "priority": 0.7
     }
   },
   "faqs": [
