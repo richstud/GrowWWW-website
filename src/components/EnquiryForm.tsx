@@ -5,6 +5,7 @@ import { CheckCircle2, Loader2, MessageCircle, Send } from "lucide-react";
 import { invokeFunction } from "@/lib/snapshot";
 import { useSiteContent, waLink } from "@/lib/content";
 import { cn } from "@/lib/utils";
+import { INTL_BUDGETS, INTL_COUNTRIES, defaultFormCountry, intlCountry } from "@/lib/intl";
 
 export const SERVICES = [
   "Website design & development",
@@ -37,6 +38,8 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
   const copy = useSiteContent("form");
   const contact = useSiteContent("contact");
   const startedAt = useRef(Date.now());
+  const intl = !!intlCountry(pathname);
+  const [country, setCountry] = useState(() => defaultFormCountry(pathname));
   const [state, setState] = useState<"idle" | "sending" | "done">("idle");
   const [error, setError] = useState("");
   const [sendFailed, setSendFailed] = useState(false);
@@ -67,7 +70,8 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
     // Some Indian networks block the form server; give up after 12 s and offer WhatsApp instead.
     let result: { ok: boolean; data: { ok?: boolean; error?: string } | null } = { ok: false, data: null };
     try {
-      result = await invokeFunction("submit-enquiry", { ...form, source_page: pathname, elapsed_ms: Date.now() - startedAt.current });
+      const payload = intl && country ? { ...form, message: `Country: ${country}${form.message ? `\n${form.message}` : ""}` } : form;
+      result = await invokeFunction("submit-enquiry", { ...payload, source_page: pathname, elapsed_ms: Date.now() - startedAt.current });
     } catch {
       /* network blocked, offline or timed out */
     }
@@ -138,7 +142,7 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
               </div>
               <div>
                 <label htmlFor={id("phone")} className="sr-only">Phone / WhatsApp</label>
-                <input id={id("phone")} className={field} placeholder="Phone / WhatsApp *" type="tel" inputMode="tel" autoComplete="tel" value={form.phone} onChange={set("phone")} />
+                <input id={id("phone")} className={field} placeholder={intl ? "WhatsApp with country code *" : "Phone / WhatsApp *"} type="tel" inputMode="tel" autoComplete="tel" value={form.phone} onChange={set("phone")} />
               </div>
               <div>
                 <label htmlFor={id("email")} className="sr-only">Email</label>
@@ -161,11 +165,22 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
                 <label htmlFor={id("budget")} className="sr-only">Budget</label>
                 <select id={id("budget")} className={cn(field, !form.budget && "text-muted-foreground/70")} value={form.budget} onChange={set("budget")}>
                   <option value="">Budget (optional)</option>
-                  {BUDGETS.map((b) => (
+                  {(intl ? INTL_BUDGETS : BUDGETS).map((b) => (
                     <option key={b} value={b}>{b}</option>
                   ))}
                 </select>
               </div>
+              {intl && (
+                <div className="sm:col-span-2">
+                  <label htmlFor={id("country")} className="sr-only">Country</label>
+                  <select id={id("country")} className={cn(field, !country && "text-muted-foreground/70")} value={country} onChange={(e) => setCountry(e.target.value)}>
+                    <option value="">Your country</option>
+                    {INTL_COUNTRIES.map((c) => (
+                      <option key={c} value={c}>{c}</option>
+                    ))}
+                  </select>
+                </div>
+              )}
             </div>
             <div>
               <label htmlFor={id("message")} className="sr-only">Project details</label>
@@ -187,6 +202,7 @@ export function EnquiryForm({ service, compact, className, idPrefix = "enq" }: P
                   [
                     "Hi GrowWWW, I'd like to discuss a project.",
                     `Name: ${form.name}`,
+                    intl && country && `Country: ${country}`,
                     form.phone && `Phone: ${form.phone}`,
                     form.email && `Email: ${form.email}`,
                     form.company && `Company: ${form.company}`,

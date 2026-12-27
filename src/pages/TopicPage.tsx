@@ -11,6 +11,7 @@ import { PlayAppBanner } from "@/components/PlayAppBanner";
 import { Figure, TopicSection, type FigureData, type TopicSectionData } from "@/components/TopicContent";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { useSiteContent, waLink } from "@/lib/content";
+import { intlWhatsAppMessage } from "@/lib/intl";
 // Small copy of the SEO config (site details and page titles) - see scripts/seo-meta.mjs.
 import seo from "@/generated/seo-meta.json";
 import { usePage } from "@/lib/pageContent";
@@ -158,7 +159,7 @@ export default function TopicPage() {
                 {isGuide && isAlgo ? "Talk to an algo developer" : "Get a free quote"} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </QuoteLink>
             )}
-            <a href={waLink(contact.whatsapp, isApp ? "Hi GrowWWW, I found you through your app. I'd like to discuss a project." : isAlgo ? `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my strategy.` : `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my project.`)} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+            <a href={waLink(contact.whatsapp, intlWhatsAppMessage(pathname) ?? (isApp ? "Hi GrowWWW, I found you through your app. I'd like to discuss a project." : isAlgo ? `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my strategy.` : `Hi GrowWWW, I read "${page.h1}" and I'd like to discuss my project.`))} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
               <MessageCircle className="h-4 w-4" /> WhatsApp us
             </a>
           </>
