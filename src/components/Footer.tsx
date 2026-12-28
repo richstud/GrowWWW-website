@@ -13,6 +13,8 @@ const quickLinks = [
   { to: "/products", label: "Products" },
   { to: "/portfolio", label: "Portfolio" },
   { to: "/our-apps", label: "Our Apps" },
+  { to: "/tools", label: "Free Trading Tools" },
+  { to: "/algo-updates", label: "Algo Trading Updates" },
   { to: "/offers/startup-small-business", label: "Startup & Small Business Offers" },
   { to: "/contact", label: "Contact Us" },
 ];

@@ -24,6 +24,9 @@ const WIDGETS = {
   "app-cost": lazy(() => import("@/components/AppCostCalculator")),
   "game-cost": lazy(() => import("@/components/GameCostCalculator")),
   apps: lazy(() => import("@/components/AppShowcase")),
+  "fno-calendar": lazy(() => import("@/components/tools/FnoCalendar")),
+  "position-size": lazy(() => import("@/components/tools/PositionSizeCalculator")),
+  "option-payoff": lazy(() => import("@/components/tools/OptionPayoffCalculator")),
 };
 
 /**
@@ -32,13 +35,13 @@ const WIDGETS = {
  * scripts/prerender-seo.mjs writes the same content into the page's HTML for search engines.
  */
 type Topic = {
-  topic: "platform" | "guide" | "region" | "area" | "app" | "industry";
+  topic: "platform" | "guide" | "region" | "area" | "app" | "industry" | "tool";
   h1: string; intro: string; description: string; keywords?: string;
   service?: string; serviceBase?: string; label?: string;
   /** Service preselected in the enquiry form. */
   formService?: string;
   /** An interactive tool shown under the hero, loaded only on its page. */
-  widget?: "app-cost" | "game-cost" | "apps";
+  widget?: keyof typeof WIDGETS;
   /** Messages for the scrolling bar under the hero. */
   ticker?: (TickerItem & { until?: string })[];
   /** For offers: the last day (YYYY-MM-DD, India time). After it the page says the offer has ended. */
@@ -69,7 +72,8 @@ export default function TopicPage() {
   const isGuide = page.topic === "guide";
   const isApp = page.topic === "app";
   // Platform pages and guides are about algo trading unless they belong to another service.
-  const isAlgo = (page.topic === "platform" || isGuide) && (!page.serviceBase || page.serviceBase === "/services/algo-trading");
+  const isTool = page.topic === "tool";
+  const isAlgo = isTool || ((page.topic === "platform" || isGuide) && (!page.serviceBase || page.serviceBase === "/services/algo-trading"));
   const Widget = page.widget ? WIDGETS[page.widget] : undefined;
   // Time-limited content (see scripts/expiry.mjs): the build drops it after its date, and this
   // does the same for pages built before the date.
@@ -112,6 +116,20 @@ export default function TopicPage() {
           keywords: page.keywords,
         }]
       : []),
+    ...(isTool && page.widget
+      ? [{
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          name: page.h1,
+          description: page.description,
+          url,
+          applicationCategory: "FinanceApplication",
+          operatingSystem: "Any (web browser)",
+          isAccessibleForFree: true,
+          offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+          publisher: ORG,
+        }]
+      : []),
     ...(isApp && APP
       ? [{
           "@context": "https://schema.org",
@@ -147,7 +165,7 @@ export default function TopicPage() {
         title={page.h1}
         intro={page.intro}
         trail={page.serviceBase ? [{ label: baseLabel, to: page.serviceBase }] : []}
-        current={isGuide ? "Guide" : isApp ? "Android app" : page.service}
+        current={isGuide ? "Guide" : isApp ? "Android app" : isTool ? (page.widget ? "Free tool" : undefined) : page.service}
         actions={
           <>
             {isApp && APP ? (

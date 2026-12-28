@@ -38,7 +38,7 @@ RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^(.+)$ /$1.html [L]
 
 # 6. App routes without a pre-built page (product pages, admin) -> app shell
-RewriteRule ^(products/.+|portfolio/.+|admin(/.*)?)$ /_spa.html [L]
+RewriteRule ^(products/.+|portfolio/.+|algo-updates/.+|admin(/.*)?)$ /_spa.html [L]
 
 # 7. Everything else is a real 404 (no more "soft 404s")
 ErrorDocument 404 /404.html

@@ -1,9 +1,9 @@
 # Builds the website and puts the finished files on the `deploy` branch.
 # Serverbyt's Git Version Control pulls that branch into public_html.
 #
-# Runs when code changes on main, every Monday (so products / portfolio added in
-# admin get their own Google-friendly page and sitemap entry), or by hand from
-# the Actions tab ("Run workflow").
+# Runs when code changes on main, every night (so posts, products and portfolio
+# added in admin get their own Google-friendly page and sitemap entry), or by hand
+# from the Actions tab ("Run workflow").
 name: Build website
 
 on:
@@ -16,7 +16,7 @@ on:
       - "!mobile-app/content.json"   # app content is published by the website build
       - ".github/workflows/build-android.yml"
   schedule:
-    - cron: "23 22 * * 0"   # Monday 03:53 IST
+    - cron: "23 22 * * *"   # every day 03:53 IST
   workflow_dispatch: {}
 
 permissions:

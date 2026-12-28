@@ -352,3 +352,17 @@ All colors MUST be HSL.
   .logo-tile::after { animation: none; display: none; }
   .marquee-secondary { display: none; }
 }
+
+/* Algo update posts (formatted by src/lib/markdown.js) */
+.post-body { font-size: 1.0625rem; line-height: 1.8; color: hsl(var(--foreground) / 0.9); }
+.post-body > * + * { margin-top: 1.25rem; }
+.post-body h2 { font-family: "Bodoni Moda", Didot, "Times New Roman", serif; font-size: 1.875rem; line-height: 1.25; margin-top: 2.75rem; color: hsl(var(--foreground)); }
+.post-body h3 { font-size: 1.25rem; font-weight: 600; margin-top: 2rem; color: hsl(var(--foreground)); }
+.post-body ul { list-style: disc; padding-left: 1.5rem; }
+.post-body ol { list-style: decimal; padding-left: 1.5rem; }
+.post-body li + li { margin-top: 0.4rem; }
+.post-body a { color: hsl(var(--primary)); text-decoration: underline; text-underline-offset: 3px; }
+.post-body strong { color: hsl(var(--foreground)); }
+.post-body code { font-size: 0.9em; background: hsl(var(--muted)); padding: 0.1em 0.35em; border-radius: 0.3em; }
+.post-body blockquote { border-left: 2px solid hsl(var(--primary)); padding-left: 1.25rem; color: hsl(var(--muted-foreground)); }
+.post-body img { border-radius: 1rem; width: 100%; height: auto; }

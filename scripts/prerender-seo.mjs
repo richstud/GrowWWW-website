@@ -15,6 +15,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { pruneExpired } from "./expiry.mjs";
+import { mdToHtml } from "../src/lib/markdown.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(root, process.argv[2] || "dist");
@@ -141,6 +142,18 @@ function topicSchemas(path, page) {
     author: { "@id": site.organization["@id"] },
     publisher: { "@id": site.organization["@id"] },
     keywords: page.keywords,
+  });
+  if (page.topic === "tool" && page.widget) list.push({
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: page.h1,
+    description: page.description,
+    url: site.origin + path,
+    applicationCategory: "FinanceApplication",
+    operatingSystem: "Any (web browser)",
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+    publisher: { "@id": site.organization["@id"] },
   });
   return list;
 }
@@ -356,6 +369,48 @@ for (const p of products) {
   );
   extraUrls.push({ path, priority: 0.6, lastmod: (p.updated_at || "").slice(0, 10) });
 }
+
+// Algo update posts (written in admin, table public.posts): one page each, a list page and a
+// public list file (/data/posts.json) for the site's list when *.supabase.co can't be reached.
+const posts = await fetchRows("posts", "select=*&is_published=eq.true&order=published_at.desc");
+const postFile = (p) => SB_URL && p.cover_url && !/^https?:/.test(p.cover_url) ? `${SB_URL}/storage/v1/object/public/posts/${p.cover_url}` : p.cover_url || undefined;
+for (const p of posts) {
+  const path = `/algo-updates/${p.slug}`;
+  const image = postFile(p);
+  const data = JSON.stringify(p).replace(/</g, "\\u003c");
+  const extra =
+    (image ? `<figure><img src="${esc(image)}" alt="" width="1200" height="675" /></figure>` : "") +
+    `<p><time datetime="${esc(p.published_at)}">${esc((p.published_at || "").slice(0, 10))}</time> · GrowWWW algo team</p>` +
+    mdToHtml(p.body) +
+    `<p>General information, not investment, legal or tax advice. Trading involves risk.</p>` +
+    `<h2>Automate your strategy</h2><p>Send us your trading rules for a free strategy check. Custom algo bots from ₹60,000. <a href="/contact">Get a free strategy check</a> | <a href="/algo-updates">All algo updates</a> | <a href="/tools">Free trading tools</a></p>`;
+  write(
+    join(DIST, path.slice(1) + ".html"),
+    render({
+      path,
+      page: { title: p.seo_title || `${p.title} | GrowWWW`, description: (p.excerpt || "").slice(0, 160), h1: p.title, intro: p.excerpt || "", image, keywords: (p.tags || []).join(", ") },
+      schemas: [
+        { "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.excerpt, url: site.origin + path, mainEntityOfPage: site.origin + path, image, datePublished: p.published_at, dateModified: p.updated_at, author: { "@id": site.organization["@id"] }, publisher: { "@id": site.organization["@id"] }, keywords: (p.tags || []).join(", ") },
+        { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: site.origin + "/" },
+          { "@type": "ListItem", position: 2, name: "Algo updates", item: site.origin + "/algo-updates" },
+          { "@type": "ListItem", position: 3, name: p.title, item: site.origin + path },
+        ] },
+      ],
+      extra,
+    }).replace(/<\/head>/i, `<script id="post-data" type="application/json">${data}</script>\n  </head>`)
+  );
+  extraUrls.push({ path, priority: 0.7, lastmod: (p.updated_at || "").slice(0, 10) });
+}
+if (pages["/algo-updates"]) {
+  const list = posts.map((p) => `<li><a href="/algo-updates/${p.slug}">${esc(p.title)}</a> - ${esc((p.published_at || "").slice(0, 10))}<br />${esc(p.excerpt)}</li>`).join("");
+  write(
+    join(DIST, "algo-updates.html"),
+    render({ path: "/algo-updates", page: pages["/algo-updates"], extra: list ? `<h2>Latest posts</h2><ul>${list}</ul>` : "" })
+  );
+}
+mkdirSync(join(DIST, "data"), { recursive: true });
+writeFileSync(join(DIST, "data", "posts.json"), JSON.stringify(posts.map(({ body, ...rest }) => ({ ...rest, cover_url: postFile(rest) || null }))));
 
 // Shell for dynamic routes such as /products/<slug>. The page sets its own tags at runtime.
 write(

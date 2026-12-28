@@ -31,6 +31,7 @@ export const Navbar = () => {
     { name: "Services", href: "/services" },
     { name: "Products", href: "/products", hasDropdown: true },
     { name: "Portfolio", href: "/portfolio" },
+    { name: "Free tools", href: "/tools" },
     { name: "Contact", href: "/contact" },
   ];
 

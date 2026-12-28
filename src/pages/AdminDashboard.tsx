@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { Briefcase, ExternalLink, FileText, Image as ImageIcon, Inbox, LogOut, Package, Settings } from "lucide-react";
+import { Briefcase, ExternalLink, FileText, Image as ImageIcon, Inbox, LogOut, Newspaper, Package, Settings } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { Seo } from "@/components/Seo";
 import { Button } from "@/components/ui/button";
@@ -10,11 +10,13 @@ import { PortfolioPanel } from "@/components/admin/PortfolioPanel";
 import { LogosPanel, ProductsPanel } from "@/components/admin/CatalogPanels";
 import { ContentPanel } from "@/components/admin/ContentPanel";
 import { SettingsPanel } from "@/components/admin/SettingsPanel";
+import { PostsPanel } from "@/components/admin/PostsPanel";
 import logo from "@/assets/growww-logo-full.webp";
 import { cn } from "@/lib/utils";
 
 const TABS = [
   { id: "inbox", label: "Enquiries", icon: Inbox },
+  { id: "posts", label: "Posts", icon: Newspaper },
   { id: "portfolio", label: "Portfolio", icon: Briefcase },
   { id: "products", label: "Products", icon: Package },
   { id: "logos", label: "Client logos", icon: ImageIcon },
@@ -122,6 +124,7 @@ export default function AdminDashboard() {
 
       <main className="mx-auto max-w-7xl px-4 py-6 pb-[calc(2rem+env(safe-area-inset-bottom))] sm:py-8">
         {tab === "inbox" && <InboxPanel />}
+        {tab === "posts" && <PostsPanel />}
         {tab === "portfolio" && <PortfolioPanel />}
         {tab === "products" && <ProductsPanel />}
         {tab === "logos" && <LogosPanel />}

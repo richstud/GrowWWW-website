@@ -30,6 +30,8 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 const PortfolioDetail = lazy(() => import("./pages/PortfolioDetail"));
 const LocationPage = lazy(() => import("./pages/LocationPage"));
 const TopicPage = lazy(() => import("./pages/TopicPage"));
+const AlgoUpdates = lazy(() => import("./pages/AlgoUpdates"));
+const PostPage = lazy(() => import("./pages/PostPage"));
 
 /** Every city page in the SEO config (web design + one page per service per city). */
 const CITY_PAGES = Object.entries(seo.pages as Record<string, { city?: string }>).filter(([, p]) => p.city).map(([path]) => path);
@@ -73,6 +75,8 @@ const App = () => (
           <Route path="/services/algo-trading" element={<AlgoTrading />} />
           <Route path="/products" element={<Products />} />
           <Route path="/products/:slug" element={<ProductDetail />} />
+          <Route path="/algo-updates" element={<AlgoUpdates />} />
+          <Route path="/algo-updates/:slug" element={<PostPage />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/admin" element={<Admin />} />
           <Route path="/admin/dashboard" element={<AdminDashboard />} />
