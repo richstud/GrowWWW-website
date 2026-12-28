@@ -28,7 +28,7 @@ pages[SERVICE] = {
     "sections": [
         {"h2": "Quick answers", "qa": qa(
             ("Does my medical store need a website in UP?", "Yes. The UP FSDA order dated 1 October 2026, in force from 1 November 2026, asks every retail pharmacy, including hospital pharmacies, to keep a public website. Read our [guide to the FSDA pharmacy website rule](/guides/up-fsda-pharmacy-website-rule)."),
-            ("What does it cost?", "Medical store website from ₹4,999 + GST, renewal ₹2,999 a year. Hospital pharmacy website, with the PTR/PTC price list, from ₹14,999 + GST, renewal ₹7,999 a year. Domain and hosting are charged separately. You get a fixed quote before we start."),
+            ("What does it cost?", "Medical store website from ₹4,999 + GST, renewal ₹4,999 + GST a year. Hospital pharmacy website, with the PTR/PTC price list, from ₹14,999 + GST, renewal ₹14,999 + GST a year. Domain and hosting are charged separately. You get a fixed quote before we start."),
             ("How fast can it be ready?", "Usually within 2 to 3 working days of getting your licence copy, pharmacist details and photo, and stock list."),
             ("How do I update stock every week?", "Upload your stock as an Excel file, or the export from your billing software. No technical work needed."),
         )},
@@ -173,7 +173,7 @@ def city_page(slug, name, areas, local, visit):
         "sections": [
             {"h2": "Quick answers", "qa": qa(
                 (f"Do medical stores in {name} need a website?", f"Yes. The UP FSDA order dated 1 October 2026 covers every retail pharmacy in Uttar Pradesh, including {name}. Read the [full guide to the rule](/guides/up-fsda-pharmacy-website-rule)."),
-                ("What does it cost?", "Medical store website from ₹4,999 + GST (renewal ₹2,999 a year). Hospital pharmacy website with the PTR/PTC price list from ₹14,999 + GST (renewal ₹7,999 a year). Domain and hosting are charged separately."),
+                ("What does it cost?", "Medical store website from ₹4,999 + GST (renewal ₹4,999 + GST a year). Hospital pharmacy website with the PTR/PTC price list from ₹14,999 + GST (renewal ₹14,999 + GST a year). Domain and hosting are charged separately."),
                 ("How do we get started?", f"WhatsApp {WA}. We show you a live demo, you send your licence copy, pharmacist details and stock list, and your site goes live, usually within 2 to 3 working days." + (" We can also visit your store." if visit else "")),
             )},
             {"h2": f"Areas we cover in {name}", "bullets": [", ".join(areas) + f", and every other part of {name}."]},
@@ -207,8 +207,8 @@ keep = [s for s in main["sections"] if s["h2"] not in ("Plans and prices", "Docu
 idx = next(i for i, s in enumerate(keep) if s["h2"] == "How it works")
 keep[idx:idx] = [
     {"h2": "Plans and prices", "qa": qa(
-        ("Medical store: from ₹4,999 + GST", "Licence, pharmacist and weekly stock pages, counter QR poster and support for the first year. Renewal ₹2,999 a year. Domain and hosting are charged separately."),
-        ("Hospital pharmacy: from ₹14,999 + GST", "Everything above plus the PTR/PTC price list (manufacturer, brand, generic name, PTR and PTC), with a bulk upload from your billing software. Renewal ₹7,999 a year. Domain and hosting are charged separately."),
+        ("Medical store: from ₹4,999 + GST", "Licence, pharmacist and weekly stock pages, counter QR poster and support for the first year. Renewal ₹4,999 + GST a year. Domain and hosting are charged separately."),
+        ("Hospital pharmacy: from ₹14,999 + GST", "Everything above plus the PTR/PTC price list (manufacturer, brand, generic name, PTR and PTC), with a bulk upload from your billing software. Renewal ₹14,999 + GST a year. Domain and hosting are charged separately."),
         ("Chains and associations", "Many stores on one set-up with a single upload process. Ask for a group price."),
     )},
     {"h2": "Documents you need", "bullets": [
