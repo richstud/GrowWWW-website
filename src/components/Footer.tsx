@@ -26,6 +26,7 @@ const serviceLinks = [
   { to: "/services/automations", label: "AI & Business Automation" },
   { to: "/services/digital-marketing", label: "SEO & Digital Marketing" },
   { to: "/services/algo-trading", label: "Algo Trading Software" },
+  { to: "/pharmacy-website-up-fsda", label: "UP Pharmacy Websites (FSDA)" },
 ];
 
 const socialIcon = (label: string) => {

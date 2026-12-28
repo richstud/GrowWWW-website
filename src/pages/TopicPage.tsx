@@ -27,6 +27,7 @@ const WIDGETS = {
   "fno-calendar": lazy(() => import("@/components/tools/FnoCalendar")),
   "position-size": lazy(() => import("@/components/tools/PositionSizeCalculator")),
   "option-payoff": lazy(() => import("@/components/tools/OptionPayoffCalculator")),
+  "pharmacy-check": lazy(() => import("@/components/tools/PharmacyCheck")),
 };
 
 /**

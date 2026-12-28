@@ -126,3 +126,113 @@ for page in ["/services/web-design", "/web-design-company-lucknow"]:
 
 json.dump(d, open(P, "w"), ensure_ascii=False, indent=2)
 print("pharmacy pages ok", "/web-design-company-lucknow" in pages)
+
+# ---------- Richer main page, guide image and city pages ----------
+d = json.load(open(P))
+pages = d["pages"]
+FIG = {"src": "/images/pharmacy-website-up.webp", "alt": "Sample UP pharmacy website on a phone showing licence, pharmacist and weekly stock, next to a counter QR code poster", "width": 1200, "height": 900}
+
+CITIES = [
+    ("lucknow", "Lucknow", ["Aminabad", "Aliganj", "Gomti Nagar", "Indira Nagar", "Hazratganj", "Chowk", "Alambagh", "Charbagh", "Rajajipuram", "Jankipuram"],
+     "Lucknow is where enforcement started: on 27 November 2026 the FSDA acted against 13 hospital pharmacies in the city and suspended 9 licences. Our Lucknow team can visit your store, take the pharmacist's photo and set everything up on the spot.", True),
+    ("kanpur", "Kanpur", ["Swaroop Nagar", "Kakadeo", "Kidwai Nagar", "Govind Nagar", "Civil Lines", "Kalyanpur", "Arya Nagar", "Shyam Nagar", "Barra", "Panki"],
+     "Kanpur is about two hours from our Lucknow team, so we can visit for set-up when needed. Most stores send their details on WhatsApp and are live within days.", True),
+    ("noida", "Noida", ["Sector 18", "Sector 62", "Sector 50", "Sector 76", "Sector 110", "Sector 12", "Sector 22", "Sector 137", "Greater Noida West", "Greater Noida"],
+     "Noida has a large number of pharmacies in housing societies and near hospitals. We set up Noida and Greater Noida stores remotely: you send the details on WhatsApp and we send back a live website and a print-ready QR poster.", False),
+    ("ghaziabad", "Ghaziabad", ["Indirapuram", "Vaishali", "Vasundhara", "Raj Nagar Extension", "Kavi Nagar", "Crossings Republik", "Raj Nagar", "Sahibabad", "Mohan Nagar", "Govindpuram"],
+     "We set up Ghaziabad pharmacies remotely over WhatsApp, from Indirapuram to Raj Nagar Extension, with the same weekly stock upload as our Lucknow clients.", False),
+    ("prayagraj", "Prayagraj", ["Civil Lines", "Katra", "George Town", "Allahpur", "Tagore Town", "Kareli", "Naini", "Jhunsi", "Phaphamau", "Chowk"],
+     "We set up Prayagraj medical stores and hospital pharmacies over WhatsApp and phone, with a print-ready QR poster for your counter.", False),
+    ("varanasi", "Varanasi", ["Lanka", "Sigra", "Godowlia", "Mahmoorganj", "Bhelupur", "Cantt", "Lahurabir", "Pandeypur", "Sarnath", "Maldahiya"],
+     "Varanasi has many pharmacies near its big hospitals, which face the strictest checks under the order. We set them up remotely, including the PTR/PTC price list for hospital pharmacies.", False),
+    ("agra", "Agra", ["Sanjay Place", "Kamla Nagar", "Dayalbagh", "Sikandra", "Tajganj", "Shahganj", "Lohamandi", "Khandari", "Belanganj", "Fatehabad Road"],
+     "We set up Agra pharmacies over WhatsApp, with the website, weekly stock page and counter QR code ready within days.", False),
+    ("meerut", "Meerut", ["Begum Bridge", "Shastri Nagar", "Abu Lane", "Pallavpuram", "Ganga Nagar", "Sadar", "Garh Road", "Modipuram", "Saket", "Brahmpuri"],
+     "We set up Meerut medical stores and hospital pharmacies remotely, with one simple weekly stock upload from Excel or your billing software.", False),
+    ("gorakhpur", "Gorakhpur", ["Golghar", "Medical College Road", "Betiahata", "Asuran", "Taramandal", "Rapti Nagar", "Shahpur", "Bichhiya", "Mohaddipur", "Humayunpur"],
+     "We set up Gorakhpur pharmacies over WhatsApp and phone, including stores near the medical college that serve admitted patients and need the price list.", False),
+    ("bareilly", "Bareilly", ["Civil Lines", "Rajendra Nagar", "DD Puram", "Prem Nagar", "Izzatnagar", "Kutubkhana", "Subhash Nagar", "Pilibhit Bypass", "Rampur Garden", "Cantt"],
+     "We set up Bareilly pharmacies remotely, with the licence, pharmacist and weekly stock pages and a counter QR poster.", False),
+    ("moradabad-amroha", "Moradabad and Amroha", ["Civil Lines Moradabad", "Budh Bazar", "Kanth Road", "Ram Ganga Vihar", "Majhola", "Amroha town", "Gajraula", "Dhanaura", "Hasanpur", "Naugawan Sadat"],
+     "In Amroha, 34 private hospital medical stores received notices in early December 2026 with a week to reply. If you've had a notice, we can usually get your website live within 2 to 3 working days.", False),
+]
+
+def city_page(slug, name, areas, local, visit):
+    url = f"/pharmacy-website-{slug}"
+    return url, {
+        "topic": "platform", "serviceBase": SERVICE, "priority": 0.8, "widget": "pharmacy-check",
+        "formService": "Website design & development",
+        "title": f"Pharmacy Website in {name} for the UP FSDA Order | Medical Store Website | GrowWWW",
+        "description": f"Medical store and hospital pharmacy websites in {name} for the UP FSDA order: licence, pharmacist, weekly stock and counter QR code. From ₹4,999 + GST. Demo on WhatsApp.",
+        "keywords": f"pharmacy website {name}, medical store website {name}, FSDA website {name}, chemist website {name}, hospital pharmacy website {name}, medical store QR code {name}, pharmacy website developer {name}",
+        "h1": f"Pharmacy Website in {name} for the UP FSDA Order",
+        "label": f"Pharmacy website {name}",
+        "intro": f"Websites for medical stores and hospital pharmacies in {name}, with everything the UP FSDA order asks for: licence details, pharmacist details and photo, weekly stock and a QR code for your counter. {local}",
+        "service": f"Pharmacy website in {name}",
+        "figure": FIG,
+        "sections": [
+            {"h2": "Quick answers", "qa": qa(
+                (f"Do medical stores in {name} need a website?", f"Yes. The UP FSDA order dated 1 October 2026 covers every retail pharmacy in Uttar Pradesh, including {name}. Read the [full guide to the rule](/guides/up-fsda-pharmacy-website-rule)."),
+                ("What does it cost?", "Medical store website from ₹4,999 + GST (renewal ₹2,999 a year). Hospital pharmacy website with the PTR/PTC price list from ₹14,999 + GST (renewal ₹7,999 a year)."),
+                ("How do we get started?", f"WhatsApp {WA}. We show you a live demo, you send your licence copy, pharmacist details and stock list, and your site goes live, usually within 2 to 3 working days." + (" We can also visit your store." if visit else "")),
+            )},
+            {"h2": f"Areas we cover in {name}", "bullets": [", ".join(areas) + f", and every other part of {name}."]},
+            {"h2": "What you get", "bullets": [
+                "Licence, pharmacist and weekly stock pages, as the order asks",
+                "PTR/PTC price list for hospital pharmacies",
+                "Weekly stock upload from Excel or your billing software",
+                "Print-ready QR poster for the counter",
+                "English and Hindi, fast on any phone",
+                "Hosting and support for the first year"]},
+        ],
+        "faqs": qa(
+            ("Is it FSDA approved?", "No website is \"FSDA approved\". The order lists what the website must show, and your drug inspector checks compliance. We build it to show everything the order lists."),
+            ("Kya hospital ke bahar wale medical store ko bhi website chahiye?", "Haan. Order har retail pharmacy ke liye hai. Price list (PTR/PTC) sirf hospital pharmacy aur admitted patients ko dawa dene wale stores ke liye zaroori hai."),
+        ),
+        "related": [SERVICE, GUIDE, "/web-design-company-lucknow"],
+        "published": TODAY, "updated": TODAY,
+    }
+
+city_urls = []
+for c in CITIES:
+    u, cfg = city_page(*c)
+    pages[u] = cfg
+    city_urls.append((u, c[1]))
+
+main = pages[SERVICE]
+main["figure"] = FIG
+main["widget"] = "pharmacy-check"
+main["title"] = "Pharmacy Website for UP Medical Stores (FSDA Order) | From ₹4,999 | Lucknow | GrowWWW"
+keep = [s for s in main["sections"] if s["h2"] not in ("Plans and prices", "Documents you need", "UP cities we cover", "Hinglish mein jawab")]
+idx = next(i for i, s in enumerate(keep) if s["h2"] == "How it works")
+keep[idx:idx] = [
+    {"h2": "Plans and prices", "qa": qa(
+        ("Medical store: from ₹4,999 + GST", "Licence, pharmacist and weekly stock pages, counter QR poster, hosting and support for the first year. Renewal ₹2,999 a year."),
+        ("Hospital pharmacy: from ₹14,999 + GST", "Everything above plus the PTR/PTC price list (manufacturer, brand, generic name, PTR and PTC), with a bulk upload from your billing software. Renewal ₹7,999 a year."),
+        ("Chains and associations", "Many stores on one set-up with a single upload process. Ask for a group price."),
+    )},
+    {"h2": "Documents you need", "bullets": [
+        "Drug licence copy (Form 20/21 or as issued)",
+        "Pharmacist's name, registration number and a clear photo",
+        "Current stock list: an Excel sheet or your billing software's export",
+        "For hospital pharmacies: price list with PTR and PTC",
+        "Store timings and phone number"]},
+]
+keep.append({"h2": "UP cities we cover", "links": [{"to": u, "label": f"Pharmacy website {n}", "text": ""} for u, n in city_urls]})
+keep.append({"h2": "Hinglish mein jawab", "qa": qa(
+    ("Kya mere medical store ko website banana zaroori hai?", "Haan. UP FSDA ke 1 October 2026 ke order ke hisaab se har retail pharmacy ki apni public website honi chahiye, jisme licence, pharmacist aur weekly stock dikhe."),
+    ("Website kitne din mein ban jayegi?", "Documents milne ke baad aam taur par 2–3 working days mein."),
+    ("Stock har hafte kaise update hoga?", "Aap apni Excel ya billing software ki file upload kijiye. Koi technical kaam nahi."),
+)})
+main["sections"] = keep
+main["intro"] = "Uttar Pradesh's FSDA has asked every retail pharmacy to run a public website with its licence, pharmacist and weekly stock, and to show a QR code at the counter. We set it up for you in 2 to 3 working days, with a simple weekly stock upload from Excel or your billing software. Our team is in Lucknow and works across UP."
+main["related"] = [GUIDE] + [u for u, _ in city_urls[:3]]
+
+pages[GUIDE]["figure"] = FIG
+gl = pages[GUIDE]["related"]
+for u, _ in city_urls[:3]:
+    if u not in gl:
+        gl.append(u)
+
+json.dump(d, open(P, "w"), ensure_ascii=False, indent=2)
+print("cities:", len(city_urls))
