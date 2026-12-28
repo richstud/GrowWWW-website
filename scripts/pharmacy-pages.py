@@ -28,7 +28,7 @@ pages[SERVICE] = {
     "sections": [
         {"h2": "Quick answers", "qa": qa(
             ("Does my medical store need a website in UP?", "Yes. The UP FSDA order dated 1 October 2026, in force from 1 November 2026, asks every retail pharmacy, including hospital pharmacies, to keep a public website. Read our [guide to the FSDA pharmacy website rule](/guides/up-fsda-pharmacy-website-rule)."),
-            ("What does it cost?", "Medical store website from ₹4,999 + GST, renewal ₹2,999 a year. Hospital pharmacy website, with the PTR/PTC price list, from ₹14,999 + GST, renewal ₹7,999 a year. You get a fixed quote before we start."),
+            ("What does it cost?", "Medical store website from ₹4,999 + GST, renewal ₹2,999 a year. Hospital pharmacy website, with the PTR/PTC price list, from ₹14,999 + GST, renewal ₹7,999 a year. Domain and hosting are charged separately. You get a fixed quote before we start."),
             ("How fast can it be ready?", "Usually within 2 to 3 working days of getting your licence copy, pharmacist details and photo, and stock list."),
             ("How do I update stock every week?", "Upload your stock as an Excel file, or the export from your billing software. No technical work needed."),
         )},
@@ -40,7 +40,7 @@ pages[SERVICE] = {
             "PTR/PTC price list for hospital pharmacies",
             "A QR code poster for your counter that opens the website",
             "Mobile-friendly, fast pages in English and Hindi",
-            "Hosting and support for the first year"]},
+            "Support for the first year (domain and hosting charged separately)"]},
         {"h2": "Who it's for", "bullets": [
             "Medical stores: licence, pharmacist, weekly stock and counter QR code",
             "Hospital pharmacies: everything above, plus the PTR/PTC price list the order asks for",
@@ -59,7 +59,7 @@ pages[SERVICE] = {
     ],
     "faqs": qa(
         ("Do you work outside Lucknow?", "Yes. We set up pharmacy websites across Uttar Pradesh, including Lucknow, Kanpur, Noida, Ghaziabad, Prayagraj, Varanasi, Agra and Meerut, over WhatsApp and phone."),
-        ("Can I use my own domain name?", "Yes. We can set the site up on your own domain, or arrange one for you; it's shown in your quote."),
+        ("Are domain and hosting included?", "No, they're charged separately, so you only pay for what you need. If you already have a domain, we can use it; if not, we arrange one for you. Both are shown in your quote."),
         ("Is this FSDA approved?", "No website is \"FSDA approved\": the order sets what the website must show, and the drug inspector checks compliance. We build it to show everything the order lists."),
         ("Do separate medical stores need to publish prices online?", "The order's website price list (PTR/PTC) is for hospital pharmacies and pharmacies serving a hospital's admitted patients. All pharmacies must still display the manufacturer's price list in the shop."),
     ),
@@ -173,7 +173,7 @@ def city_page(slug, name, areas, local, visit):
         "sections": [
             {"h2": "Quick answers", "qa": qa(
                 (f"Do medical stores in {name} need a website?", f"Yes. The UP FSDA order dated 1 October 2026 covers every retail pharmacy in Uttar Pradesh, including {name}. Read the [full guide to the rule](/guides/up-fsda-pharmacy-website-rule)."),
-                ("What does it cost?", "Medical store website from ₹4,999 + GST (renewal ₹2,999 a year). Hospital pharmacy website with the PTR/PTC price list from ₹14,999 + GST (renewal ₹7,999 a year)."),
+                ("What does it cost?", "Medical store website from ₹4,999 + GST (renewal ₹2,999 a year). Hospital pharmacy website with the PTR/PTC price list from ₹14,999 + GST (renewal ₹7,999 a year). Domain and hosting are charged separately."),
                 ("How do we get started?", f"WhatsApp {WA}. We show you a live demo, you send your licence copy, pharmacist details and stock list, and your site goes live, usually within 2 to 3 working days." + (" We can also visit your store." if visit else "")),
             )},
             {"h2": f"Areas we cover in {name}", "bullets": [", ".join(areas) + f", and every other part of {name}."]},
@@ -183,7 +183,7 @@ def city_page(slug, name, areas, local, visit):
                 "Weekly stock upload from Excel or your billing software",
                 "Print-ready QR poster for the counter",
                 "English and Hindi, fast on any phone",
-                "Hosting and support for the first year"]},
+                "Support for the first year (domain and hosting charged separately)"]},
         ],
         "faqs": qa(
             ("Is it FSDA approved?", "No website is \"FSDA approved\". The order lists what the website must show, and your drug inspector checks compliance. We build it to show everything the order lists."),
@@ -207,8 +207,8 @@ keep = [s for s in main["sections"] if s["h2"] not in ("Plans and prices", "Docu
 idx = next(i for i, s in enumerate(keep) if s["h2"] == "How it works")
 keep[idx:idx] = [
     {"h2": "Plans and prices", "qa": qa(
-        ("Medical store: from ₹4,999 + GST", "Licence, pharmacist and weekly stock pages, counter QR poster, hosting and support for the first year. Renewal ₹2,999 a year."),
-        ("Hospital pharmacy: from ₹14,999 + GST", "Everything above plus the PTR/PTC price list (manufacturer, brand, generic name, PTR and PTC), with a bulk upload from your billing software. Renewal ₹7,999 a year."),
+        ("Medical store: from ₹4,999 + GST", "Licence, pharmacist and weekly stock pages, counter QR poster and support for the first year. Renewal ₹2,999 a year. Domain and hosting are charged separately."),
+        ("Hospital pharmacy: from ₹14,999 + GST", "Everything above plus the PTR/PTC price list (manufacturer, brand, generic name, PTR and PTC), with a bulk upload from your billing software. Renewal ₹7,999 a year. Domain and hosting are charged separately."),
         ("Chains and associations", "Many stores on one set-up with a single upload process. Ask for a group price."),
     )},
     {"h2": "Documents you need", "bullets": [
