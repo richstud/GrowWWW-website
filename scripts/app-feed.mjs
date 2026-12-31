@@ -19,6 +19,23 @@ try {
   const products = pick(snap.products?.filter?.((p) => p.is_active !== false), ["name", "slug", "short_description", "thumbnail_url", "price_label"]);
   const portfolio_projects = pick(snap.portfolio_projects?.filter?.((p) => p.is_published !== false), ["title", "slug", "industry", "location", "summary", "cover_url", "logo_url"]);
 
+  // App icons: copy Google Play icons onto growwww.in, so the app never depends on Google's image
+  // server (some phones and networks fail to load it inside the app). The trailing "?" keeps the app's
+  // "=s128-rw" size suffix harmless (it becomes a query string).
+  mkdirSync("public/images/apps", { recursive: true });
+  for (const a of content.apps || []) {
+    if (!a.icon || !/^https:\/\/play-lh\.googleusercontent\.com\//.test(a.icon)) continue;
+    const file = `public/images/apps/${a.id}.webp`;
+    try {
+      const res = await fetch(`${a.icon}=s192-rw`, { signal: AbortSignal.timeout(15000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      writeFileSync(file, Buffer.from(await res.arrayBuffer()));
+    } catch (e) {
+      if (!existsSync(file)) { console.warn(`app-feed: icon for ${a.id} not copied - ${e.message}`); continue; }
+    }
+    a.icon = `https://www.growwww.in/images/apps/${a.id}.webp?`;
+  }
+
   const body = { ...content, products, portfolio_projects };
   const version = createHash("sha1").update(JSON.stringify(body)).digest("hex").slice(0, 12);
   mkdirSync("public", { recursive: true });
